@@ -114,28 +114,28 @@ decisión de diseño: un valor honesto debería recibir al comercio antes de que
 nada, para que la cuenta responda a *¿cómo vamos?* de un vistazo.
 
 <div class="fz-kpi-pin" data-fz-kpi>
-  <div class="fz-kpi">
+  <dl class="fz-kpi">
     <div class="fz-kpi__card">
-      <span class="fz-kpi__label">Revenue this month</span>
-      <span class="fz-kpi__value" data-fz-count data-count-to="12480.5" data-count-dec="2" data-count-euro="1">€ 12.480,50</span>
-      <span class="fz-kpi__sub">+8.3% vs last month</span>
+      <dt class="fz-kpi__label">Revenue this month</dt>
+      <dd class="fz-kpi__value" data-fz-count data-count-to="12480.5" data-count-dec="2" data-count-euro="1">€ 12.480,50</dd>
+      <dd class="fz-kpi__sub">+8.3% vs last month</dd>
     </div>
     <div class="fz-kpi__card">
-      <span class="fz-kpi__label">Transactions today</span>
-      <span class="fz-kpi__value" data-fz-count data-count-to="47" data-count-dec="0">47</span>
-      <span class="fz-kpi__sub">€1,240.00 total</span>
+      <dt class="fz-kpi__label">Transactions today</dt>
+      <dd class="fz-kpi__value" data-fz-count data-count-to="47" data-count-dec="0">47</dd>
+      <dd class="fz-kpi__sub">€1,240.00 total</dd>
     </div>
     <div class="fz-kpi__card">
-      <span class="fz-kpi__label">Active discount</span>
-      <span class="fz-kpi__value" data-fz-count data-count-to="3.5" data-count-dec="1" data-count-suffix="%">3.5%</span>
-      <span class="fz-kpi__sub">First purchase: 5%</span>
+      <dt class="fz-kpi__label">Active discount</dt>
+      <dd class="fz-kpi__value" data-fz-count data-count-to="3.5" data-count-dec="1" data-count-suffix="%">3.5%</dd>
+      <dd class="fz-kpi__sub">First purchase: 5%</dd>
     </div>
     <div class="fz-kpi__card">
-      <span class="fz-kpi__label">New customers (30d)</span>
-      <span class="fz-kpi__value" data-fz-count data-count-to="89" data-count-dec="0">89</span>
-      <span class="fz-kpi__sub">Via discount incentive</span>
+      <dt class="fz-kpi__label">New customers (30d)</dt>
+      <dd class="fz-kpi__value" data-fz-count data-count-to="89" data-count-dec="0">89</dd>
+      <dd class="fz-kpi__sub">Via discount incentive</dd>
     </div>
-  </div>
+  </dl>
   <p class="fz-kpi-note">Los valores de muestra son cifras de placeholder del archivo de diseño, no resultados de negocio.</p>
 </div>
 
@@ -148,24 +148,24 @@ transacciones funciona con un solo sistema de estados y un mapeo de color fijo, 
 modo que un estado significa lo mismo cada vez que lo ves: verde liquidado, ámbar
 esperando, rojo fallido, gris detenido.
 
-<div class="fz-status" data-fz-in>
+<dl class="fz-status" data-fz-in>
   <div class="fz-status__card">
-    <span class="fz-pill fz-pill--done">Completed</span>
-    <p>Pago procesado con éxito y liquidado en tu cuenta.</p>
+    <dt class="fz-pill fz-pill--done">Completed</dt>
+    <dd>Pago procesado con éxito y liquidado en tu cuenta.</dd>
   </div>
   <div class="fz-status__card">
-    <span class="fz-pill fz-pill--pending">Pending</span>
-    <p>Pago iniciado, a la espera de la confirmación del banco.</p>
+    <dt class="fz-pill fz-pill--pending">Pending</dt>
+    <dd>Pago iniciado, a la espera de la confirmación del banco.</dd>
   </div>
   <div class="fz-status__card">
-    <span class="fz-pill fz-pill--failed">Failed</span>
-    <p>El pago no se pudo procesar. Revisa los detalles de la transacción.</p>
+    <dt class="fz-pill fz-pill--failed">Failed</dt>
+    <dd>El pago no se pudo procesar. Revisa los detalles de la transacción.</dd>
   </div>
   <div class="fz-status__card">
-    <span class="fz-pill fz-pill--canceled">Canceled</span>
-    <p>Transacción cancelada por el usuario o el sistema.</p>
+    <dt class="fz-pill fz-pill--canceled">Canceled</dt>
+    <dd>Transacción cancelada por el usuario o el sistema.</dd>
   </div>
-</div>
+</dl>
 
 <p class="note">04 · Configurar el descuento</p>
 

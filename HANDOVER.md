@@ -1308,3 +1308,21 @@ rewrites, a language addition, and a factual correction.
 cd "04 Website & portfolio/witty-wolf-portfolio"
 npm run dev   # http://localhost:4321
 ```
+
+## AI visibility audit, 12 November 2026
+Full audit run against the live site (all 30 sitemap URLs, 13 bot user
+agents, raw OAI-SearchBot HTML diffed against a headless render). Gates:
+access PASS, rendering PASS. Only rendered-only text is the live clock,
+the "Look closer" zoom labels and Witty's language offer.
+Changed in code (markup only, computed styles verified identical against
+the live site at 1440 and 360): "In short" label on every case is now an
+h2; Urbiqo's two persona labels are h3; FLIZpay's KPI strip and status
+legend are dl/dt/dd instead of div/span/p (all three locales); the sitemap
+no longer stamps every URL with the build time, case pages carry their own
+dateModified and the other pages carry no lastmod.
+OPEN, needs Marco: the Capman proposal deck at /clients/capman/ is publicly
+readable (200, no auth) because DNS is still at Google Domains, so the
+Cloudflare Worker gate never runs. Copy proposals (FAQ Q1 translation
+flips the meaning in NL and ES, EVVO comparison alt text describes the
+wrong image, service paragraphs for the unanswered questions) are in that
+session's report, not applied.

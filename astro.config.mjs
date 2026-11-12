@@ -1,11 +1,25 @@
 // @ts-check
 import { defineConfig } from 'astro/config';
 import sitemap from '@astrojs/sitemap';
+import { readdirSync, readFileSync } from 'node:fs';
 import { slug } from './src/scripts/slug.mjs';
 
-/* Fixed once at config load (build start), so every URL in the generated
-   sitemap shares the same lastmod: the moment this build ran. */
-const buildDate = new Date().toISOString();
+/* Real lastmod per case study, read from each case's own dateModified front
+   matter (per locale, keyed "<locale>/<slug>"). Pages without a date of their
+   own (home, /work, /about, /contact) get no lastmod at all: a build
+   timestamp on every URL told crawlers that everything changed on every
+   deploy, which teaches them to ignore the field. */
+const caseDates = Object.fromEntries(
+  ['en', 'nl', 'es'].flatMap((loc) => {
+    const dir = new URL(`./src/content/work/${loc}/`, import.meta.url);
+    return readdirSync(dir)
+      .filter((f) => f.endsWith('.md'))
+      .map((f) => {
+        const m = readFileSync(new URL(f, dir), 'utf8').match(/^dateModified:\s*"?(\d{4}-\d{2}-\d{2})"?/m);
+        return [`${loc}/${f.replace(/\.md$/, '')}`, m ? m[1] : null];
+      });
+  })
+);
 
 /* Stamp a stable id onto every <p class="note"> in case-study markdown, keyed
    off its text via the shared slug(). This runs at build so the section-index
@@ -70,7 +84,10 @@ export default defineConfig({
       },
       filter: (page) => !page.includes('/404') && !page.includes('/clients/'),
       serialize(item) {
-        item.lastmod = buildDate;
+        const m = item.url.match(/^https:\/\/wittywolf\.design\/(?:(nl|es)\/)?work\/([^/]+)\/$/);
+        const date = m ? caseDates[`${m[1] || 'en'}/${m[2]}`] : null;
+        if (date) item.lastmod = date;
+        else delete item.lastmod;
         return item;
       },
     }),

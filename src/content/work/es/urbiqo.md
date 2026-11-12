@@ -77,14 +77,14 @@ Urbiqo tiene que sostener dos realidades a la vez.
 
 <div class="board">
   <div>
-    <p class="persona__k">EL INQUILINO · freelancer, solvente, sin nómina</p>
+    <h3 class="persona__k">EL INQUILINO · freelancer, solvente, sin nómina</h3>
     <p>Ingresos anuales estables, sin contrato mensual fijo. Se atasca en
     la pantalla de subida porque el formulario espera una nómina que no
     existe. Necesita que las pruebas alternativas cuenten como evidencia
     legítima.</p>
   </div>
   <div>
-    <p class="persona__k">EL HOST · un mes vacío vs un mes sin cobrar</p>
+    <h3 class="persona__k">EL HOST · un mes vacío vs un mes sin cobrar</h3>
     <p>Un mes vacío cuesta dinero; un mes sin cobrar cuesta más. El papeleo
     es su medida de fiabilidad porque no hay nada mejor. Necesita una
     señal que no filtre a buenos inquilinos por los motivos equivocados.</p>

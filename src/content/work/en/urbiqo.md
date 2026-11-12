@@ -75,13 +75,13 @@ Urbiqo has to hold two realities at once.
 
 <div class="board">
   <div>
-    <p class="persona__k">THE TENANT · freelancer, solvent, no payslip</p>
+    <h3 class="persona__k">THE TENANT · freelancer, solvent, no payslip</h3>
     <p>Stable annual income, no fixed monthly contract. They stall at the
     upload screen because the form expects a payslip that does not exist.
     They need alternative proofs read as legitimate evidence.</p>
   </div>
   <div>
-    <p class="persona__k">THE HOST · one empty month vs one unpaid month</p>
+    <h3 class="persona__k">THE HOST · one empty month vs one unpaid month</h3>
     <p>An empty month costs money; an unpaid month costs more. Paperwork is
     their proxy for reliability because nothing better is on offer. They
     need a signal that does not filter out good tenants for the wrong

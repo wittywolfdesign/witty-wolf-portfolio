@@ -221,7 +221,7 @@ const article = {
     {d.problem && d.outcome && (
       <section class="section--tight">
         <div class="wrap">
-          <p class="mono in-short__label">{T.caseUi.inShort}</p>
+          <h2 class="mono in-short__label">{T.caseUi.inShort}</h2>
           <p class="in-short__p">{d.problem}</p>
           <p class="in-short__p">{d.outcome}</p>
         </div>
@@ -437,7 +437,12 @@ const article = {
   /* "In short": a margin note that grew up, not a summary panel. Hairline
      rule above the label only, no fill, no border box. */
   .in-short__label {
+    /* an h2 for the outline (non-rendering fetchers read it as a section
+       boundary); these resets keep the original small mono label look */
     font-size: 0.72rem;
+    font-weight: 400;
+    line-height: 1.6;
+    text-wrap: pretty;
     letter-spacing: 0.03em;
     color: var(--text-muted);
     border-top: 1px solid var(--line);
@@ -821,11 +826,17 @@ const article = {
     box-shadow: 0 1px 2px rgba(0, 0, 0, 0.35);
   }
   .prose :global(.board .persona__k) {
+    /* an h3 under "Two sides, one problem"; resets undo the global and
+       .prose heading styles so the label looks exactly as the old <p> did */
     font-family: var(--font-mono);
     font-size: 0.72rem;
     font-weight: 600;
+    line-height: 1.6;
     letter-spacing: 0.05em;
+    text-wrap: pretty;
     color: var(--ink);
+    margin-top: 0;
+    max-width: none;
     margin-bottom: 0.55rem;
   }
   .prose :global(.board p) {
@@ -1198,7 +1209,8 @@ const article = {
     border: 1px solid color-mix(in srgb, var(--fz-navy) 62%, #fff 38%);
     border-radius: 12px;
   }
-  .prose :global(.fz-status__card p) {
+  .prose :global(.fz-status__card p),
+  .prose :global(.fz-status__card dd) {
     margin: 0;
     font-size: 0.82rem;
     line-height: 1.5;

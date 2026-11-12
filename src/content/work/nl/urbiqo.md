@@ -76,14 +76,14 @@ Urbiqo moet twee werkelijkheden tegelijk vasthouden.
 
 <div class="board">
   <div>
-    <p class="persona__k">DE HUURDER · freelancer, solvent, geen loonstrook</p>
+    <h3 class="persona__k">DE HUURDER · freelancer, solvent, geen loonstrook</h3>
     <p>Stabiel jaarinkomen, geen vast maandcontract. Ze stranden bij het
     uploadscherm omdat het formulier een loonstrook verwacht die niet
     bestaat. Ze hebben alternatieve bewijzen nodig die als volwaardig
     gelden.</p>
   </div>
   <div>
-    <p class="persona__k">DE HOST · één lege maand vs één onbetaalde maand</p>
+    <h3 class="persona__k">DE HOST · één lege maand vs één onbetaalde maand</h3>
     <p>Een lege maand kost geld; een onbetaalde maand kost meer. Papierwerk
     is hun maatstaf voor betrouwbaarheid omdat er niets beters is. Ze
     hebben een signaal nodig dat goede huurders niet om de verkeerde
