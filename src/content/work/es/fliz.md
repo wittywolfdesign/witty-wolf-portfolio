@@ -114,6 +114,7 @@ decisión de diseño: un valor honesto debería recibir al comercio antes de que
 nada, para que la cuenta responda a *¿cómo vamos?* de un vistazo.
 
 <div class="fz-kpi-pin" data-fz-kpi>
+  <p class="fz-kpi-note">Los valores de muestra son cifras de placeholder del archivo de diseño, no resultados de negocio.</p>
   <dl class="fz-kpi">
     <div class="fz-kpi__card">
       <dt class="fz-kpi__label">Revenue this month</dt>
@@ -136,7 +137,6 @@ nada, para que la cuenta responda a *¿cómo vamos?* de un vistazo.
       <dd class="fz-kpi__sub">Via discount incentive</dd>
     </div>
   </dl>
-  <p class="fz-kpi-note">Los valores de muestra son cifras de placeholder del archivo de diseño, no resultados de negocio.</p>
 </div>
 
 <p class="note">03 · Estados</p>

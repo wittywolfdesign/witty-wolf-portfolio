@@ -110,6 +110,7 @@ ontwerpkeuze: één eerlijk getal moet de merchant begroeten voor hij iets doet,
 zodat het account meteen antwoordt op *hoe gaat het?*
 
 <div class="fz-kpi-pin" data-fz-kpi>
+  <p class="fz-kpi-note">De getoonde voorbeeldwaarden zijn placeholder-cijfers uit het designbestand, geen bedrijfsresultaten.</p>
   <dl class="fz-kpi">
     <div class="fz-kpi__card">
       <dt class="fz-kpi__label">Revenue this month</dt>
@@ -132,7 +133,6 @@ zodat het account meteen antwoordt op *hoe gaat het?*
       <dd class="fz-kpi__sub">Via discount incentive</dd>
     </div>
   </dl>
-  <p class="fz-kpi-note">De getoonde voorbeeldwaarden zijn placeholder-cijfers uit het designbestand, geen bedrijfsresultaten.</p>
 </div>
 
 <p class="note">03 · Status</p>

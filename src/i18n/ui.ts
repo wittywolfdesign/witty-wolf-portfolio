@@ -330,11 +330,11 @@ const nl: typeof en = {
     faqLabel: "Veelgestelde vragen",
     faq: [
       {
-        q: "Waarvoor kan je mij inhuren?",
+        q: "Waarvoor kan ik je inhuren?",
         a: "Product design van begin tot eind: research, interfaceontwerp, design systems, en de front-end code om het te lanceren. Dat was tot nu toe een two-sided verhuurplatform, een merchant-dashboard voor betalingen, een e-commerce herontwerp en een habit-app. Klant- en freelanceprojecten via Witty Wolf Design. Open voor early-stage SaaS- en marketplace-rollen, remote of in Madrid.",
       },
       {
-        q: "Ontwerp je ook, of bouw je het zelf ook?",
+        q: "Bouw je het ook, naast het ontwerpen?",
         a: "Ja. Ik ontwierp Urbiqo en bouwde het daarna zelf op Next.js, en de site die je nu leest is een Astro-build die ik op dezelfde manier heb geleid en gelanceerd. Eén persoon die beide doet betekent geen overdracht, geen heen-en-weer tussen het bestand van een designer en de interpretatie van een developer. Wat je ziet ontworpen is ook wat er gebouwd wordt, en dat gaat meestal sneller. Niet elk project heeft dat nodig, maar waar het helpt, stopt het ontwerp niet bij een overdrachtsdocument.",
       },
       {
@@ -503,7 +503,7 @@ const es: typeof en = {
     faqLabel: "Preguntas frecuentes",
     faq: [
       {
-        q: "¿Para qué puedes contratarme?",
+        q: "¿Para qué puedo contratarte?",
         a: "Product design de principio a fin: research, diseño de interfaz, design systems y el código front-end para lanzarlo. Hasta ahora eso ha sido un marketplace de alquiler two-sided, un panel de pagos para comercios, un rediseño de e-commerce y una app de hábitos. Proyectos de cliente y freelance a través de Witty Wolf Design. Abierto a puestos en SaaS o marketplaces en fase inicial, en remoto o en Madrid.",
       },
       {

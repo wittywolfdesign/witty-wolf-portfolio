@@ -1326,3 +1326,20 @@ Cloudflare Worker gate never runs. Copy proposals (FAQ Q1 translation
 flips the meaning in NL and ES, EVVO comparison alt text describes the
 wrong image, service paragraphs for the unanswered questions) are in that
 session's report, not applied.
+
+## Follow-up fixes, 12 November 2026 (later)
+Client decks are off the public site: capman and human-office moved from
+public/clients/ to the repo-root _clients-private/ (every file kept, folder
+gitignored, as is public/clients/), capman untracked with git rm --cached.
+The live /clients/capman/ URL goes 404 once this is pushed. Never put a
+client deck in public/ again: GitHub Pages serves it to anyone, and the
+Cloudflare auth gate only works if DNS moves to Cloudflare.
+robots.txt is now one User-agent: * / Allow: / block plus the Sitemap line.
+Shelly: the five app-screen strings (Hi. I'm Shelly., Set my routine,
+Loading...., 15 minutes of walking, The harvest) are p.sj-h, not h3, in
+all three locales; computed styles, size and position verified identical
+to live at 1440 and 360 (30 of 30). FLIZpay: the "sample values" note now
+sits above the KPI dl. Contact FAQ: NL Q1/Q2 and ES Q1 question strings
+corrected (answers untouched); the FAQPage JSON-LD follows automatically.
+cloudflare/human-office-auth-gate/ is gitignored too (Marco: neither
+client proposal may be published, not even its auth-gate Worker).

@@ -18,3 +18,8 @@ npm-debug.log*
 # local reference / scratch, never shipped
 shelly-concepts.html
 _to_delete/
+
+# private client decks, never deployed (moved out of public/ 12 Nov 2026)
+_clients-private/
+public/clients/
+cloudflare/human-office-auth-gate/

@@ -110,6 +110,7 @@ the design decision: a single, honest value should greet the merchant before the
 do anything, so the account answers *how are we doing?* on sight.
 
 <div class="fz-kpi-pin" data-fz-kpi>
+  <p class="fz-kpi-note">The sample values shown are the placeholder figures from the design file, not business results.</p>
   <dl class="fz-kpi">
     <div class="fz-kpi__card">
       <dt class="fz-kpi__label">Revenue this month</dt>
@@ -132,7 +133,6 @@ do anything, so the account answers *how are we doing?* on sight.
       <dd class="fz-kpi__sub">Via discount incentive</dd>
     </div>
   </dl>
-  <p class="fz-kpi-note">The sample values shown are the placeholder figures from the design file, not business results.</p>
 </div>
 
 <p class="note">03 · Status</p>
