@@ -1343,3 +1343,5 @@ sits above the KPI dl. Contact FAQ: NL Q1/Q2 and ES Q1 question strings
 corrected (answers untouched); the FAQPage JSON-LD follows automatically.
 cloudflare/human-office-auth-gate/ is gitignored too (Marco: neither
 client proposal may be published, not even its auth-gate Worker).
+
+Work-list cursor stamp fix, 12 November 2026: the stamp cursor on /work/ and the home list went blank because the slug was parsed from the href, which gained a trailing slash in e39caaf. Rows now carry data-slug and the script reads that; a row without a matching stamp keeps the normal pointer (cursor: none now only applies to rows marked data-has-stamp). No other script in src/ parses a slug from an href.

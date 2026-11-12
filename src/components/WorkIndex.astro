@@ -64,6 +64,7 @@ const stamps = work
         <a
           href={`${prefix}/work/${w.slug.split("/").pop()}/`}
           class="row"
+          data-slug={w.slug.split("/").pop()}
           data-reveal
           data-accent={w.data.accent}
         >
@@ -141,7 +142,12 @@ const stamps = work
         if (!raf) raf = requestAnimationFrame(place);
       };
       root.querySelectorAll<HTMLAnchorElement>(".row").forEach((row) => {
-        const slug = (row.getAttribute("href") || "").split("/").pop();
+        // slug comes from data-slug, never parsed from the href (a trailing
+        // slash once made that return "" and hid every stamp). A row with
+        // no matching stamp keeps the normal pointer and never shows .is-on.
+        const slug = row.dataset.slug;
+        if (!slug || !stamps.some((s) => s.dataset.cursorStamp === slug)) return;
+        row.dataset.hasStamp = "";
         row.addEventListener("pointerenter", (e) => {
           stamps.forEach((s) => s.toggleAttribute("hidden", s.dataset.cursorStamp !== slug));
           x = e.clientX; y = e.clientY; place();
@@ -248,7 +254,7 @@ const stamps = work
 
   /* ---------- the cursor stamp ---------- */
   /* only once the script has taken over does the native pointer go away */
-  .windex[data-stamp-cursor] .row { cursor: none; }
+  .windex[data-stamp-cursor] .row[data-has-stamp] { cursor: none; }
   .windex-cursor {
     position: fixed;
     left: 0; top: 0;
