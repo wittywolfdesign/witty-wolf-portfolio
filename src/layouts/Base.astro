@@ -20,6 +20,9 @@ interface Props {
   image?: string;
   schema?: object[];
   breadcrumbLabel?: string;
+  /* a hidden case: noindex, nofollow, no hreflang alternates, no JSON-LD,
+     and only its own locale in the switcher (it exists in English only) */
+  hidden?: boolean;
 }
 
 /* locale comes from the URL via Astro's built-in i18n routing */
@@ -33,6 +36,7 @@ const {
   image = "/brand/og-image.png",
   schema = [],
   breadcrumbLabel,
+  hidden = false,
 } = Astro.props;
 
 /* Absolute URLs for canonical + social cards. Astro.site is set in
@@ -49,7 +53,7 @@ const alternates = locales.map((l) => ({
 ---
 
 <!doctype html>
-<html lang={locale} data-theme={theme}>
+<html lang={locale} data-theme={theme} data-locale-only={hidden ? "" : undefined}>
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -75,18 +79,19 @@ const alternates = locales.map((l) => ({
         document.addEventListener("astro:after-swap", apply);
       })();
     </script>
+    {hidden && <meta name="robots" content="noindex, nofollow" />}
     <title>{title}</title>
     <meta name="description" content={description} />
     <link rel="canonical" href={canonical} />
-    {alternates.map((a) => (
+    {!hidden && alternates.map((a) => (
       <link rel="alternate" hreflang={a.lang} href={a.href} />
     ))}
-    <link rel="alternate" hreflang="x-default" href={alternates[0].href} />
+    {!hidden && <link rel="alternate" hreflang="x-default" href={alternates[0].href} />}
     <meta property="og:title" content={title} />
     <meta property="og:description" content={description} />
     <meta property="og:type" content="website" />
     <meta property="og:locale" content={ogLocale[locale]} />
-    {locales.filter((l) => l !== locale).map((l) => (
+    {!hidden && locales.filter((l) => l !== locale).map((l) => (
       <meta property="og:locale:alternate" content={ogLocale[l]} />
     ))}
     <meta property="og:url" content={canonical} />
@@ -96,14 +101,14 @@ const alternates = locales.map((l) => ({
     <meta name="twitter:title" content={title} />
     <meta name="twitter:description" content={description} />
     <meta name="twitter:image" content={ogImage} />
-    <Schema
+    {!hidden && <Schema
       base={base}
       canonical={canonical}
       locale={locale}
       pathname={Astro.url.pathname}
       breadcrumbLabel={breadcrumbLabel}
       extra={schema}
-    />
+    />}
     <ClientRouter />
   </head>
 
@@ -112,7 +117,7 @@ const alternates = locales.map((l) => ({
     <!-- Accent wash: a colour curtain that sweeps through when navigating
          into a case study, tinted with that case's accent (see script) -->
     <div class="wash" aria-hidden="true"></div>
-    <Nav />
+    <Nav onlyLocale={hidden} />
     <!-- Field-notes meta line: role, location, live Madrid time -->
     <div class="metaline mono">
       <div class="wrap metaline__inner">

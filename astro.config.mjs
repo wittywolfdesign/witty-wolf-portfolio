@@ -21,6 +21,18 @@ const caseDates = Object.fromEntries(
   })
 );
 
+/* Hidden cases (front matter hidden: true): reachable by URL only, so they
+   never go into the sitemap. Read from the en files, the only locale a
+   hidden case is required to have. */
+const hiddenSlugs = new Set(
+  readdirSync(new URL('./src/content/work/en/', import.meta.url))
+    .filter((f) => f.endsWith('.md'))
+    .filter((f) => /^hidden:\s*true\s*$/m.test(
+      readFileSync(new URL(`./src/content/work/en/${f}`, import.meta.url), 'utf8')
+    ))
+    .map((f) => f.replace(/\.md$/, ''))
+);
+
 /* Stamp a stable id onto every <p class="note"> in case-study markdown, keyed
    off its text via the shared slug(). This runs at build so the section-index
    anchors resolve even with JavaScript disabled; the runtime scroll-spy re-uses
@@ -82,7 +94,10 @@ export default defineConfig({
         defaultLocale: 'en',
         locales: { en: 'en', nl: 'nl', es: 'es' },
       },
-      filter: (page) => !page.includes('/404') && !page.includes('/clients/'),
+      filter: (page) =>
+        !page.includes('/404') &&
+        !page.includes('/clients/') &&
+        ![...hiddenSlugs].some((s) => page.includes(`/work/${s}/`)),
       serialize(item) {
         const m = item.url.match(/^https:\/\/wittywolf\.design\/(?:(nl|es)\/)?work\/([^/]+)\/$/);
         const date = m ? caseDates[`${m[1] || 'en'}/${m[2]}`] : null;

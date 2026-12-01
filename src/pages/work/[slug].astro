@@ -136,7 +136,7 @@ const article = {
 };
 ---
 
-<Base title={baseTitle} description={d.summary} schema={[article]} breadcrumbLabel={d.title}>
+<Base title={baseTitle} description={d.summary || d.problem} schema={[article]} breadcrumbLabel={d.title} hidden={d.hidden}>
   {isShelly && <style set:html={sjFontCSS}></style>}
   <!-- Case hero. Two accents, kept separate:
        --case-accent is MY brand accent (var(--accent), theme-aware) and drives
@@ -186,7 +186,7 @@ const article = {
           </svg>
         </div>
         <a href={`${prefix}/work/`} class="case-back ul">&larr; {T.caseUi.back}</a>
-        <p class="mono muted case-kicker">{d.client} · {d.year}</p>
+        <p class="mono muted case-kicker">{d.client}{d.clientLocation && `, ${d.clientLocation}`} · {d.year}</p>
         <h1 class="case-title">
           <TypeLine segments={[{ text: d.tagline }]} />
         </h1>
@@ -198,18 +198,21 @@ const article = {
             if (s) s.style.visibility = "hidden";
           }
         </script>
-        <p class="case-summary lead">{d.summary}</p>
+        {d.summary && <p class="case-summary lead">{d.summary}</p>}
 
         <dl class="case-meta">
           <div><dt>{T.caseUi.role}</dt><dd>{d.role}</dd></div>
           <div><dt>{T.caseUi.discipline}</dt><dd>{d.discipline.join(" · ")}</dd></div>
           <div><dt>{T.caseUi.year}</dt><dd><time datetime={yearIso}>{d.year}</time>{isShelly && <span class="year-sharpie" aria-hidden="true"><svg viewBox="0 0 64 28"><path d="M62 15 Q36 3 16 13" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/><path d="M16 13 L25 9 M16 13 L24 20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>{{ en: "redrawn, 2026", nl: "herschetst, 2026", es: "redibujado, 2026" }[locale]}</span>}</dd></div>
+          {d.duration && <div><dt>{T.caseUi.duration}</dt><dd>{d.duration}</dd></div>}
+          {d.projectStatus && <div><dt>{T.caseUi.status}</dt><dd>{d.projectStatus}</dd></div>}
+          {d.audience && <div><dt>{T.caseUi.audience}</dt><dd>{d.audience}</dd></div>}
         </dl>
 
         {/* live-site CTA, URL read from frontmatter (single source, see liveUrl) */}
         {d.liveUrl && (
           <a class="live-cta" href={d.liveUrl} target="_blank" rel="noopener noreferrer">
-            {T.caseUi.liveCta} <span class="live-cta__arrow">&rarr;</span>
+            {d.liveLabel ?? T.caseUi.liveCta} <span class="live-cta__arrow">&rarr;</span>
           </a>
         )}
       </div>
@@ -259,7 +262,7 @@ const article = {
           {/* same live-site CTA at the end of "Status and next steps" */}
           {d.liveUrl && (
             <a class="live-cta live-cta--foot" href={d.liveUrl} target="_blank" rel="noopener noreferrer">
-              {T.caseUi.liveCta} <span class="live-cta__arrow">&rarr;</span>
+              {d.liveLabel ?? T.caseUi.liveCta} <span class="live-cta__arrow">&rarr;</span>
             </a>
           )}
         </div>

@@ -9,7 +9,7 @@ export const prerender = true;
 
 export const GET: APIRoute = async () => {
   const cases = (await getCollection("work"))
-    .filter((e) => e.slug.startsWith("en/") && e.data.status === "published")
+    .filter((e) => e.slug.startsWith("en/") && e.data.status === "published" && !e.data.hidden)
     .sort((a, b) => a.data.order - b.data.order);
 
   const caseLines = cases.map((e) => {

@@ -98,6 +98,9 @@ const en = {
     close: "Close",
     sectionsLabel: "Sections",
     inShort: "In short",
+    duration: "Duration",
+    status: "Status",
+    audience: "Audience",
   },
   about: {
     hero: "Sixteen years of making sense of messy systems.",
@@ -276,6 +279,9 @@ const nl: typeof en = {
     close: "Sluiten",
     sectionsLabel: "Secties",
     inShort: "Kort samengevat",
+    duration: "Duur",
+    status: "Status",
+    audience: "Publiek",
   },
   about: {
     hero: "Zestien jaar orde scheppen in rommelige systemen.",
@@ -449,6 +455,9 @@ const es: typeof en = {
     close: "Cerrar",
     sectionsLabel: "Secciones",
     inShort: "En resumen",
+    duration: "Duración",
+    status: "Estado",
+    audience: "Público",
   },
   about: {
     hero: "Dieciséis años poniendo orden en sistemas caóticos.",

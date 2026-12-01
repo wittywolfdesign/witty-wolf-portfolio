@@ -12,7 +12,10 @@ const links = [
   { href: `${prefix}/contact/`, label: T.nav.contact },
 ];
 /* the same page in each locale: slugs are shared, so only the prefix moves */
-const switcher = locales.map((l) => ({
+/* a hidden case exists in its own locale only, so the switcher shows just
+   that one instead of linking to pages that are never built */
+const { onlyLocale = false } = Astro.props as { onlyLocale?: boolean };
+const switcher = locales.filter((l) => !onlyLocale || l === locale).map((l) => ({
   code: l,
   href: localePath(path, l),
   active: l === locale,

@@ -18,6 +18,18 @@ const work = defineCollection({
     order: z.number(),
     featured: z.boolean().default(true),
     status: z.enum(["published", "draft"]).default("published"),
+    /* hidden: the page builds and is reachable by its URL, but it is left out
+       of every list (home, /work, next-case ring, sitemap, llms.txt, schema),
+       carries noindex, nofollow and no hreflang alternates. Do NOT add it to
+       robots.txt: a Disallow line would advertise the URL. To make a hidden
+       case public: set hidden to false and add its nl/ and es/ files. */
+    hidden: z.boolean().default(false),
+    /* optional extras, used by human-office first; other cases leave them out */
+    clientLocation: z.string().optional(),  // shown after the client in the kicker
+    duration: z.string().optional(),        // extra case-meta rows, render only when set
+    projectStatus: z.string().optional(),
+    audience: z.string().optional(),
+    liveLabel: z.string().optional(),       // overrides T.caseUi.liveCta for this case
     liveUrl: z.string().url().optional(), // staging/production URL for the "See it live" CTA
     // optional structured case-study data
     context: z.string().optional(),

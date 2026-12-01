@@ -224,6 +224,8 @@ const offers = Object.fromEntries(
 
   function offerLocaleFor(): string | null {
     if (store(OFFER_DONE)) return null;
+    /* a page that exists in one locale only (a hidden case) has nowhere to send them */
+    if (document.documentElement.hasAttribute("data-locale-only")) return null;
     let prefs: string[] = [];
     try {
       prefs = (navigator.languages && navigator.languages.length
