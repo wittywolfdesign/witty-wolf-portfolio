@@ -122,7 +122,7 @@ During the kick-off my contact described the work as the space between the roman
 The pragmatic part is never smaller and never tucked away in a grey box. It gets the same care, just lower on the page. One reader comes for the image, the other for the evidence, and both find what they need on the same page.
 
 <figure class="fig">
-  <img src="/work/human-office/ho-two-layers.webp" alt="The project page for the Government Office Eindhoven from top to stats: a wide photo of a yellow kitchen and work area first, then client, location and floor area, three short facts and the figures 3,200, 1,000 and 20,000 m2 underneath." width="1600" height="2653" loading="lazy" />
+  <img src="/work/human-office/ho-two-layers.webp" alt="The project page for the Government Office Eindhoven from top to stats: a wide photo of a yellow kitchen and work area first, then client, location and floor area, three short facts and the figures 3,200, 1,000 and 20,000 m2 underneath." width="1600" height="2645" loading="lazy" />
 </figure>
 
 <p class="note">06 · Evidence on the page</p>
@@ -185,7 +185,7 @@ Afterwards I mirrored the live site back into Figma: a design system with variab
 **Build 03 · One logo, two places.** A change to the logo in the header quietly scaled the one in the footer as well. Since then, every change to a shared component starts with a search for every place it appears, in both languages, with screenshots before and after.
 
 <figure class="fig fig--mid fig--pin">
-  <img src="/work/human-office/ho-edge-repair.webp" alt="Before and after of the edge repair on stop-motion frame 13, on the cream background: the white chair in full, then three zoomed crops of its outline. Before, a thin dark line runs along the edge; after, the edge blends cleanly into the background." width="1148" height="1628" loading="lazy" />
+  <img src="/work/human-office/ho-edge-repair.webp" alt="Before and after of the edge repair on stop-motion frame 15, on the cream background: the white chair in full, then three zoomed crops of its outline. Before, a thin dark line runs along the edge; after, the edge blends cleanly into the background." width="1148" height="1628" loading="lazy" />
 </figure>
 
 <figure class="fig fig--bleed">
