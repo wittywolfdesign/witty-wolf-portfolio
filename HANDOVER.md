@@ -1388,8 +1388,14 @@ images never resolves, cap it with a timeout.
 Also fixed site-wide the same day: with JavaScript off every [data-reveal]
 element (case metrics, home blocks) stayed at opacity 0; a noscript style
 in Base now resets it.
-OPEN, Marco: four placeholders (positioning map, archetypes, edge repair
-before/after, Figma overview); TODO MARCO on the CTA (swap to
+Later the same day the four placeholders were replaced with real images:
+positioning map (Figma 2092:79), the four archetype cards (section
+2124:792), the Design system v5 page (3494:2) and the frame-13 edge repair
+from v5/_screenshots/261123 rand stopmotion. The old homepage was
+recaptured at 1844 wide; its hero is Marco's own screenshot, because the
+Vimeo hero refuses headless browsers. Duration corrected to 2.5 months;
+Audience lists all four archetypes.
+OPEN, Marco: TODO MARCO on the CTA (swap to
 https://www.humanoffice.nl/en/ at launch), the Live date, the Copy credit
 wording, the three metric labels (written by Claude from the case text)
 and the missing hero lead line.
