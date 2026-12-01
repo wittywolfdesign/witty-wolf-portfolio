@@ -11,7 +11,7 @@ publishDate: "2026-12-01"
 dateModified: "2026-12-01"
 role: "Lead designer and developer, project lead"
 discipline: ["Research", "Strategy", "UX", "UI", "Design system", "Front-end"]
-duration: "4 months, from kick-off to production"
+duration: "2.5 months, from kick-off to production"
 projectStatus: "Built and on staging, launch ahead"
 audience: "Architects first, public-sector buyers second"
 thumb: "/work/human-office/ho-hero-desktop.webp"
@@ -34,7 +34,7 @@ outcome: "I led the project from research to production code. The new site shows
 # mine, taken from the case text. Confirm or replace.
 metrics:
   - value: "Research → production"
-    label: "4 months, from kick-off to production"
+    label: "2.5 months, from kick-off to production"
   - value: "Dutch and English"
     label: "Every page exists in Dutch and English"
   - value: "No framework"
