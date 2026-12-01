@@ -686,6 +686,30 @@ const article = {
   @media (max-width: 680px) {
     .prose :global(.fig--duo) { grid-template-columns: 1fr; }
   }
+  /* duo variants (first used by human-office). --devices: a desktop capture
+     beside a phone capture, columns sized to the two aspect ratios (16:10 and
+     390:844) so both prints land at the same height; stays side by side on
+     phones too, the phone print would otherwise fill the screen. --trio:
+     three equal frames in a row. */
+  .prose :global(.fig--duo.fig--devices) { grid-template-columns: 3.46fr 1fr; }
+  .prose :global(.fig--duo.fig--trio) { grid-template-columns: repeat(3, 1fr); gap: 0.75rem; }
+  @media (max-width: 680px) {
+    .prose :global(.fig--duo.fig--devices) { grid-template-columns: 3.46fr 1fr; gap: 0.6rem; }
+    .prose :global(.fig--duo.fig--trio) { grid-template-columns: 1fr; }
+  }
+  /* --long: a full-page capture far taller than a screen. The print keeps its
+     full width in a frame capped under a screen and scrolls inside it, never
+     squeezed to a sliver; the lightbox still opens the whole image */
+  .prose :global(.fig--long) { max-width: min(620px, 100%); }
+  .prose :global(.fig--long .fig__tile) {
+    display: block; max-height: 70vh; overflow-y: auto;
+  }
+  /* no nested scroll on narrow, touch-first screens: a frame the full width
+     of a phone would trap the finger, so there the capture simply runs long */
+  @media (max-width: 680px) {
+    .prose :global(.fig--long .fig__tile) { max-height: none; overflow: visible; }
+  }
+  .prose :global(.fig--long img) { width: 100%; max-height: none; height: auto; }
   /* floats to the container's right edge, which on wide screens is the
      whitespace beside the 62ch text column */
   .prose :global(.fig--margin) {
