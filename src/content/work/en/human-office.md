@@ -55,7 +55,7 @@ On paper the brief was a new website. In the kick-off it turned out to be someth
 The old site showed nothing of this. The evidence that a refurbished chair or desk outperforms a new one did exist, in a chain analysis and a CO₂ policy, but only as PDF downloads that almost nobody opens. The company had the evidence and the craft, but the site showed neither.
 
 <figure class="fig fig--long">
-  <span class="fig__tile"><img src="/work/human-office/ho-old-home.webp" alt="The old humanoffice.nl homepage captured as one full page: a black banner reading Circulaire kantoorinrichting, client logos, project tiles, a blue and pink diagram of the furniture chain and a contact form, all in Dutch." width="1440" height="7041" loading="lazy" /></span>
+  <span class="fig__tile"><img src="/work/human-office/ho-old-home.webp" alt="The old humanoffice.nl homepage captured as one full page: a black banner reading Circulaire kantoorinrichting, client logos, project tiles, a blue and pink diagram of the furniture chain and a contact form, all in Dutch." width="1440" height="5733" loading="lazy" /></span>
   <figcaption>Baseline: the old homepage, captured as one full page.</figcaption>
 </figure>
 
@@ -75,9 +75,13 @@ The positioning map showed the gap. Every player in this market offers either ev
 
 Partway through I dropped the fictional personas. Names, ages and personality sliders felt invented for a market where the buyer is a role. The archetypes describe what someone actually does, such as "the architect" or "the public-sector buyer", and nothing more.
 
-<div class="ph">PLACEHOLDER · positioning map · the map with the open position marked<br />TODO MARCO: export from the Figma research file</div>
+<figure class="fig fig--paper">
+  <img src="/work/human-office/ho-positioning-map.webp" alt="Positioning map from the Figma research file: verifiable evidence on the vertical axis, visibility of the range on the horizontal axis. Competitors such as Ahrend, Gispen, Rype Office, Morentz, Looops and THO are plotted, Human Office today sits low on both, and the top-right corner is marked in amber as the open position the new site has to claim." width="2053" height="1235" loading="lazy" />
+</figure>
 
-<div class="ph">PLACEHOLDER · archetypes · the four archetypes with journey headers<br />TODO MARCO: export from the Figma research file</div>
+<figure class="fig fig--paper">
+  <img src="/work/human-office/ho-archetypes.webp" alt="The four archetypes from the Figma research file as numbered cards: 01 the architect, 02 the public-sector buyer, 03 the facility manager and 04 the property developer, each with a quote, goals, behaviour and channels, motivations, pain points and what convinces them." width="2400" height="1245" loading="lazy" />
+</figure>
 
 <p class="note">03 · A day in Terborg</p>
 
@@ -180,9 +184,13 @@ Afterwards I mirrored the live site back into Figma: a design system with variab
 
 **Build 03 · One logo, two places.** A change to the logo in the header quietly scaled the one in the footer as well. Since then, every change to a shared component starts with a search for every place it appears, in both languages, with screenshots before and after.
 
-<div class="ph">PLACEHOLDER · edge repair · before and after of the edge repair, zoomed<br />TODO MARCO: supply the before and after crops</div>
+<figure class="fig fig--mid fig--pin">
+  <img src="/work/human-office/ho-edge-repair.webp" alt="Before and after of the edge repair on stop-motion frame 13, on the cream background: the white chair in full, then three zoomed crops of its outline. Before, a thin dark line runs along the edge; after, the edge blends cleanly into the background." width="1148" height="1628" loading="lazy" />
+</figure>
 
-<div class="ph">PLACEHOLDER · Figma overview · overview of the design system<br />TODO MARCO: export from the Figma file</div>
+<figure class="fig fig--bleed">
+  <img src="/work/human-office/ho-figma-design-system.webp" alt="Overview of the Design system v5 page in Figma: boards for principles, dark and light colours with contrast per combination, typography, sizes and grid, icons and usage with the role variables." width="3200" height="1640" loading="lazy" />
+</figure>
 
 <p class="note">09 · Use of AI</p>
 
