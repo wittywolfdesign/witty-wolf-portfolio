@@ -1506,3 +1506,24 @@ are identical) and `ho-figma-hifi-en.webp` (overview of the Figma page
 `_qa/2026-12-01-human-office/bronnen/`. Still open for Marco: live date and
 URL at launch, the copy credit wording, client permission for the case,
 photographer credits. The case is still hidden and not pushed.
+
+Fourth pass in Claude Code, 1 December 2026 (evening). The case now has nine
+sections. "Three openings, measured" is gone as a section: the site grew out
+of the Figma file, not out of the loose HTML variants, so the choice for
+variant B is one sentence with its measurements in "From Figma to the browser,
+and back". That section opens with a five-step strip of the top of Home in
+each phase (`ho-home-1..5.webp`: sketch variant B, wireframe v1, mid fidelity,
+high fidelity, built site; reuses `.fig--strip` with `--steps: 5`). The four
+Figma frames were duplicated to the Figma page "Portfolio EN" and translated
+there; the originals are untouched. The two-layers paragraphs moved to section
+02. The chairs paragraph now says what happened (Marco, 1 December), "just
+like at the halls" is back in the roller door passage, and the photographer is
+not mentioned anywhere. The v2 triptych images are in
+`_to_delete/human-office-ronde4/`.
+
+GATE BEFORE PUBLISHING: do not set `hidden: false` on the Human Office case
+until Human Office has answered both points added on 1 December 2026 to
+`/Users/marco/Desktop/WWD/02 Projects/Human office/Notes/Fase 2-lijst - aanvullingen.md`:
+(1) how the photographers are credited, on the site and in this case, and
+(2) permission to show the project, the name and the images in the case on
+wittywolf.design. Until then the credits stay without photographers' names.
