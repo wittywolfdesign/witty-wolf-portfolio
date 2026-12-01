@@ -74,7 +74,7 @@ The positioning map showed the gap. Every player in this market offers either ev
 Partway through I dropped the fictional personas. Names, ages and personality sliders felt invented for a market where the buyer is a role. The archetypes describe what someone actually does, such as "the architect" or "the public-sector buyer", and nothing more.
 
 <figure class="fig fig--paper">
-  <img src="/work/human-office/ho-positioning-map.webp" alt="Positioning map from the Figma research file: verifiable evidence on the vertical axis, visibility of the range on the horizontal axis. Competitors such as Ahrend, Gispen, Rype Office, Morentz, Looops and THO are plotted, Human Office today sits low on both, and the top-right corner is marked in amber as the open position the new site has to claim." width="2053" height="1235" loading="lazy" />
+  <img src="/work/human-office/ho-positioning-map.webp" alt="Positioning map from the Figma research file, in English: verifiable evidence on the vertical axis, from claims to audited evidence, and visibility of the range on the horizontal axis, from nothing online to live stock online. Competitors such as Ahrend, Gispen, Rype Office, Morentz, Looops and THO are plotted, Human Office today sits low on both, and the top-right corner is marked in amber as the open position the new site has to claim." width="2053" height="1235" loading="lazy" />
 </figure>
 
 <figure class="fig fig--paper">
