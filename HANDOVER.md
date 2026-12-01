@@ -1428,3 +1428,60 @@ changed: the chapter 11 comma, whether the Dutch Figma boards stay in an
 English case, the size of the three stop-motion frames (full-page captures
 at 223px each, the chair is small), a scroll cue on the old-homepage frame
 and the cream edge-repair print that has no visible edge on light paper.
+
+Second pass in Claude Code, same day (night). Marco answered the review; the
+agreed fixes are in, the rewrite of the case text is a proposal only.
+Changed in the template (src/pages/work/[slug].astro), all generic:
+1. fig--long: the bottom 84px of the scroll frame fades into the paper by a
+   mask (no colour of its own, so it holds in both themes). Where the browser
+   supports animation-timeline: scroll() the fade lets go over the last 7 per
+   cent of the scroll, driven by the registered property --long-fade. Off
+   under 680px, where the frame does not scroll.
+2. fig--devices stacks under 680px: desktop capture full width, phone capture
+   under it at min(62%, 240px). It was 76px wide side by side.
+3. New fig--duo.fig--compare: a before and after pair, always two columns,
+   max 520px, each tile with a .fig__step label. With fig--paper it gets a
+   0.6rem mat and a hairline, so a cream print has an edge on cream paper and
+   the pin lands on the print.
+4. New fig--strip: a numbered run of cut-out frames in .fig__strip (a span
+   grid, --steps defaults to 8). One row on wide screens; under 900px the row
+   scrolls sideways with native scroll and snap, about two and a half frames
+   in view. No script, so no-JS and reduced motion show everything. The strip
+   is focusable for arrow keys. Tiles sit on #FBFAF6 in light and a faint
+   white wash in dark. The zoom hint is hidden on strip and compare figures;
+   the images still open the lightbox.
+Changed in src/content/work/en/human-office.md: the chapter 11 comma is gone,
+the three metric labels are Marco's approved ones ("Led and built by one
+person in 2.5 months", "Both languages on every page", "Plain HTML, CSS and
+JavaScript, no build step"), the drone still is fig--small, the edge repair
+is a fig--compare of ho-edge-before.webp and ho-edge-after.webp (the frame 15
+print split in two, Dutch labels cropped, Before and After as real text), and
+the three stop-motion screenshots made way for ho-step-1..8.webp: the eight
+steps of the Evidence stop-motion as cut-outs with the labels of the English
+Evidence page. The frames come from
+/Users/marco/Desktop/WWD/02 Projects/Human office/Website/v5/assets/stopmotion/
+(01, 03, 05, 06, 08, 11, 12, 21-gemeleerd; top 170 of 1696 rows cropped,
+720 wide). Step 7 uses frame 12 (green) and not the site's resting frame 17
+(terracotta), so the strip shows a colour change; Marco still has to confirm.
+Export script: _qa/2026-12-01-human-office/ronde2/export.mjs.
+ho-positioning-map.webp is now English. In Figma file Human Office a new page
+"Portfolio EN" holds "Positioning map (EN)", a translated duplicate; the
+original on "04 - Research" is untouched. The archetype cards were not
+translated because the proposed rewrite drops them.
+Replaced files are in _to_delete/human-office-ronde2/ (not deployed).
+Fresh build: 32 pages, no errors; hidden status checked again (no mention of
+human-office outside its own page in any html, xml, txt or json; no /nl or
+/es route; noindex, nofollow; no hreflang, no JSON-LD).
+THE REWRITE IS NOT APPLIED. The proposal is
+_qa/2026-12-01-human-office/herziening-voorstel.md: nine sections instead of
+eleven, full English text, a source under every paragraph, the image list,
+three options for the hero lead and the open questions. The source extracts
+from the Human Office memory and the 42 build reports are in
+_qa/2026-12-01-human-office/bronnen/. Do not touch the body of
+human-office.md for this until Marco has approved the proposal; then apply it
+in English only.
+OPEN, Marco: approve or correct the proposal; his reason for choosing variant
+B (7 September); which hero lead, if any; whether the strip is the right form
+for the stop-motion; frame 12 or 17 for step 7; whether the Figma design
+system board is replaced by an overview of "13 - High fidelity EN"; and the
+earlier TODO MARCO items (CTA at launch, Live date, Copy credit wording).
