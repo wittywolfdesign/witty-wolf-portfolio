@@ -80,6 +80,9 @@ const alternates = locales.map((l) => ({
       })();
     </script>
     {hidden && <meta name="robots" content="noindex, nofollow" />}
+    <!-- with JavaScript off nothing ever adds .is-in, so scroll-reveal
+         content (case metrics, home blocks) would stay at opacity 0 -->
+    <noscript><style>[data-reveal]{opacity:1!important;transform:none!important}</style></noscript>
     <title>{title}</title>
     <meta name="description" content={description} />
     <link rel="canonical" href={canonical} />
