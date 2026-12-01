@@ -30,15 +30,13 @@ liveUrl: "https://human-office-v5.vercel.app/en/index.html"
 liveLabel: "See it on staging"
 problem: "Human Office has been refurbishing office furniture in Terborg since 1999. Its old website looked like a catalogue that had nothing to show, and the strongest evidence for its work was hidden in two PDFs."
 outcome: "I led the project from research to production code. The new site shows what can be made instead of what is in stock, puts the evidence on the page and lets the people in the workshop carry the story."
-# TODO MARCO: the three values are from the brief; the labels under them are
-# mine, taken from the case text. Confirm or replace.
 metrics:
   - value: "Research → production"
-    label: "2.5 months, from kick-off to production"
+    label: "Led and built by one person in 2.5 months"
   - value: "Dutch and English"
-    label: "Every page exists in Dutch and English"
+    label: "Both languages on every page"
   - value: "No framework"
-    label: "Plain HTML, CSS and JavaScript"
+    label: "Plain HTML, CSS and JavaScript, no build step"
 ---
 
 <figure class="fig fig--duo fig--devices">
@@ -91,7 +89,7 @@ Halfway through the research I spent more than six hours at the workshop and in 
 
 That made a catalogue impossible as well as unwanted, because you cannot show products that do not exist yet. The client confirmed the decision that day: no catalogue site.
 
-<figure class="fig fig--card fig--pin">
+<figure class="fig fig--small fig--pin">
   <img src="/work/human-office/ho-halls-drone.webp" alt="A still from the drone fly-through: a long hall in Terborg with steel racking on both sides, stacked with chairs and parts, lit by strip lights under a timber roof." width="576" height="720" loading="lazy" />
 </figure>
 
@@ -139,10 +137,17 @@ On Evidence, the workshop process is a scroll-driven stop-motion: one chair move
   <img src="/work/human-office/ho-chain.webp" alt="The chain diagram on Why not new?: green boxes for raw material, production and transport lead to a treasure chest of existing furniture and a copper use cycle, with return routes for revitalise, refurbish, repurpose and recycle, next to buttons for each step and a short explanation." width="2000" height="880" loading="lazy" />
 </figure>
 
-<figure class="fig fig--duo fig--trio">
-  <span class="fig__tile"><img src="/work/human-office/ho-stop-1.webp" alt="Stop-motion frame 1 of 8, As it came in: a blue swivel chair with torn fabric and foam showing." width="1600" height="1000" loading="lazy" /></span>
-  <span class="fig__tile"><img src="/work/human-office/ho-stop-2.webp" alt="Stop-motion frame 4 of 8, What stays: only the swivel base and seat plate are left." width="1600" height="1000" loading="lazy" /></span>
-  <span class="fig__tile"><img src="/work/human-office/ho-stop-3.webp" alt="Stop-motion frame 7 of 8, Your colour: the same chair rebuilt in white fabric." width="1600" height="1000" loading="lazy" /></span>
+<figure class="fig fig--strip">
+  <span class="fig__strip" tabindex="0" role="group" aria-label="The eight steps of the stop-motion on Evidence">
+    <span class="fig__tile"><img src="/work/human-office/ho-step-1.webp" alt="Stop-motion step 1 of 8, As it came in: the blue Innovation C swivel chair with torn fabric and foam showing." width="720" height="1010" loading="lazy" /><span class="fig__step">1/8<b>As it came in</b></span></span>
+    <span class="fig__tile"><img src="/work/human-office/ho-step-2.webp" alt="Stop-motion step 2 of 8, Seat off: the upholsterer kneels beside the chair on its side and unscrews the plate under the seat." width="720" height="1010" loading="lazy" /><span class="fig__step">2/8<b>Seat off</b></span></span>
+    <span class="fig__tile"><img src="/work/human-office/ho-step-3.webp" alt="Stop-motion step 3 of 8, Taken apart: the blue seat lies on the floor next to the bare swivel base." width="720" height="1010" loading="lazy" /><span class="fig__step">3/8<b>Taken apart</b></span></span>
+    <span class="fig__tile"><img src="/work/human-office/ho-step-4.webp" alt="Stop-motion step 4 of 8, What stays: only the swivel base is left." width="720" height="1010" loading="lazy" /><span class="fig__step">4/8<b>What stays</b></span></span>
+    <span class="fig__tile"><img src="/work/human-office/ho-step-5.webp" alt="Stop-motion step 5 of 8, Back on the base: the upholsterer sets the seat, now in terracotta bouclé, back on the base." width="720" height="1010" loading="lazy" /><span class="fig__step">5/8<b>Back on the base</b></span></span>
+    <span class="fig__tile"><img src="/work/human-office/ho-step-6.webp" alt="Stop-motion step 6 of 8, Fixed in place: the terracotta chair stands finished on its base." width="720" height="1010" loading="lazy" /><span class="fig__step">6/8<b>Fixed in place</b></span></span>
+    <span class="fig__tile"><img src="/work/human-office/ho-step-7.webp" alt="Stop-motion step 7 of 8, Your colour: the same chair in green fabric with a green base." width="720" height="1010" loading="lazy" /><span class="fig__step">7/8<b>Your colour</b></span></span>
+    <span class="fig__tile"><img src="/work/human-office/ho-step-8.webp" alt="Stop-motion step 8 of 8, Back in use: a woman sits on the terracotta chair." width="720" height="1010" loading="lazy" /><span class="fig__step">8/8<b>Back in use</b></span></span>
+  </span>
 </figure>
 
 <p class="note">07 · The people are the model</p>
@@ -184,8 +189,9 @@ Afterwards I mirrored the live site back into Figma: a design system with variab
 
 **Build 03 · One logo, two places.** A change to the logo in the header quietly scaled the one in the footer as well. Since then, every change to a shared component starts with a search for every place it appears, in both languages, with screenshots before and after.
 
-<figure class="fig fig--mid fig--pin">
-  <img src="/work/human-office/ho-edge-repair.webp" alt="Before and after of the edge repair on stop-motion frame 15, on the cream background: the white chair in full, then three zoomed crops of its outline. Before, a thin dark line runs along the edge; after, the edge blends cleanly into the background." width="1148" height="1628" loading="lazy" />
+<figure class="fig fig--duo fig--compare fig--paper fig--pin">
+  <span class="fig__tile"><img src="/work/human-office/ho-edge-before.webp" alt="Before the edge repair, stop-motion frame 15 on the cream background: the white chair in full, then three zoomed crops of its outline with a thin dark line running along the edge." width="574" height="1580" loading="lazy" /><span class="fig__step"><b>Before</b></span></span>
+  <span class="fig__tile"><img src="/work/human-office/ho-edge-after.webp" alt="After the edge repair, the same frame and the same three crops: the dark line is gone and the edge blends cleanly into the background." width="574" height="1580" loading="lazy" /><span class="fig__step"><b>After</b></span></span>
 </figure>
 
 <figure class="fig fig--bleed">
@@ -212,7 +218,7 @@ I wrote every line through Claude Code and directed every step. The decisions on
 
 The site is built and running on staging, and the client is reviewing it before it replaces the current humanoffice.nl. I have kept the existing Analytics and Tag Manager setup, so visitor numbers carry over without a gap and the new site can be compared directly with the old one.
 
-What I will measure after launch: visits, time spent on Made to order and Why not new?, and how many contact requests come in through the form. I will update this page with real figures once there are enough of them to say something.
+What I will measure after launch: visits, time spent on Made to order and Why not new? and how many contact requests come in through the form. I will update this page with real figures once there are enough of them to say something.
 
 <div class="stats">
   <div><span>On staging</span><span>November 2026</span></div>
