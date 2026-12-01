@@ -1347,3 +1347,49 @@ client proposal may be published, not even its auth-gate Worker).
 Work-list cursor stamp fix, 12 November 2026: the stamp cursor on /work/ and the home list went blank because the slug was parsed from the href, which gained a trailing slash in e39caaf. Rows now carry data-slug and the script reads that; a row without a matching stamp keeps the normal pointer (cursor: none now only applies to rows marked data-has-stamp). No other script in src/ parses a slug from an href.
 
 Cross-browser test, 12 November 2026: Playwright locally against the live site, 10 configurations (Chromium, Firefox and WebKit at 1440 and 1920, iPhone 13 portrait and landscape, Pixel 7, 360), 14 pages, both themes, plus Lighthouse and axe. Report, scripts and screenshots in _qa/2026-11-12-browsers/ (gitignored via _qa/). No code changed. Broken, not yet fixed: (1) the phone nav does not fit, so the wolf mark collapses to 0 px at 390 and 360 and the language switch is cut off, worst in Spanish and unreachable at 360 (Nav.astro .nav__brand has no flex-shrink: 0); (2) FLIZ gallery spills out on phones and the page pans sideways, because fz-motion sets overflow: visible at every width while the pin only runs above 720 px ([slug].astro lines 1297, 2034, 2119); (3) Witty contact link has no accessible name while typing. Real iPhone Safari is untested.
+
+## Hidden seventh case: Human Office (1 December 2026)
+/work/human-office/ is live-able but invisible: English only, reachable
+by URL, nowhere else. Mechanism, generic for any future case: front
+matter `hidden: true` (schema field in src/content/config.ts, default
+false). A hidden entry is filtered out of workFor() (home and /work, so
+the "06 projects" count and "Six case studies" stay six in all locales),
+skipped in the next-case ring (casePaths; the hidden page itself still
+points on to 01 Witty Wolf), left out of llms.txt and out of the sitemap
+(astro.config reads `hidden: true` from the en files into hiddenSlugs).
+Base takes a `hidden` prop: robots noindex, nofollow, no hreflang, no
+og:locale:alternate, no JSON-LD at all, `data-locale-only` on <html>
+(Witty then never offers a language switch) and the nav switcher shows
+only EN. Deliberately NOT in robots.txt: a Disallow line would publish
+the URL. No nl/ or es/ file exists, so /nl/work/human-office and
+/es/work/human-office are never built (404).
+TO MAKE IT PUBLIC: set hidden to false, add nl/human-office.md and
+es/human-office.md, decide its order. That is all; every list picks it up.
+New optional front matter (any case): clientLocation (kicker), duration,
+projectStatus, audience (extra case-meta rows), liveLabel (CTA text);
+`summary: ""` skips the hero lead and the meta description falls back to
+problem. New figure variants in [slug].astro: fig--duo.fig--devices
+(desktop beside phone at equal height), fig--duo.fig--trio, fig--long
+(full-page capture in a 70vh scroll frame, plain on phones because a
+phone-wide scroll frame traps the finger).
+Assets: stamp public/brand/stamps/human-office.svg (line art from the
+logo groups .logo__l/.logo__r/.logo__o plus the O's outer ring, in
+02 Projects/Human office/Website/v5/index.html); accent #BE8265 (raw
+contrast 2.9:1 on paper, 5.8:1 on dark; only used for stamp and wash,
+both read fine). Images in public/work/human-office/, all webp, captured
+with headless Playwright from human-office-v5.vercel.app/en/ in DARK mode
+at 1440x900 and 390x844 (DPR 2), except ho-old-home.webp (full page of
+www.humanoffice.nl) and ho-halls-drone.webp (frame at 5 s of the 576x720
+luchtbeeld-45.mp4, the only drone source in v5, so it stays small).
+Capture scripts live outside the repo; QA shots in _qa/2026-12-01-human-office/.
+GOTCHA for captures on the Human Office site: cookie key ho-cookiekeuze
+("nee"), theme via ?thema=donker|licht; a Promise that waits for lazy
+images never resolves, cap it with a timeout.
+Also fixed site-wide the same day: with JavaScript off every [data-reveal]
+element (case metrics, home blocks) stayed at opacity 0; a noscript style
+in Base now resets it.
+OPEN, Marco: four placeholders (positioning map, archetypes, edge repair
+before/after, Figma overview); TODO MARCO on the CTA (swap to
+https://www.humanoffice.nl/en/ at launch), the Live date, the Copy credit
+wording, the three metric labels (written by Claude from the case text)
+and the missing hero lead line.
