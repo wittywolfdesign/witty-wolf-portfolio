@@ -77,6 +77,14 @@ I kept the empty corner of the map and changed what its horizontal axis means fo
 
 The readers came from the kick-off. The owner named the architect as the first of them, and my main contact added the buyer for central government. I worked them out into four roles, the architect, the public-sector buyer, the facility manager and the property developer, without names, ages or personality sliders, because in this market the buyer is a role. The flow through the site starts from those four readers instead of from the sitemap.
 
+During the kick-off my contact described the work as the space between the romantic and the pragmatic: the single chair and its history on one side, quantities and square metres on the other. I turned that into a fixed order on every page. The romantic layer sits at the top and is carried by images, with as few words as possible. The pragmatic layer sits underneath and holds the figures, certification, lead time and the call to action. The flow never splits into a route for the architect and a route for the buyer.
+
+The pragmatic part is never smaller and never tucked away in a grey box. It gets the same care, just lower on the page. One reader comes for the image, the other for the evidence, and both find what they need on the same page.
+
+<figure class="fig">
+  <img src="/work/human-office/ho-two-layers.webp" alt="The project page for the Government Office Eindhoven from top to stats: a wide photo of a yellow kitchen and work area first, then client, location and floor area, three short facts and the figures 3,200, 1,000 and 20,000 m2 underneath." width="1600" height="2645" loading="lazy" />
+</figure>
+
 <p class="note">03 · The inverted question</p>
 
 ## The inverted question
@@ -91,40 +99,17 @@ This became the page Made to order. It shows potential: an endless horizontal fi
   <img src="/work/human-office/ho-field-desktop.webp" alt="Made to order on desktop with the Chairs row open: a horizontal run of single chairs, each shot on the same pale studio backdrop, with buttons for the next category and to close the row." width="2000" height="636" loading="lazy" />
 </figure>
 
-The form of that field started with an image from the client. In the same meeting on 29 September the text writer said she had once imagined a site that only opens the roller door for a moment and closes it again, so that you have to come and look if you want to know more. Three days later I told my main contact what I had made of it: a carousel in which a piece opens when you point at it and closes when you leave, "almost a flower that opens". I had three trials built, the flower, a roller shutter and a bouquet, and showed them on 30 October. None of them shows a count. My main contact preferred the roller shutter. On 6 November a colleague from communications objected that someone who is not at home with a screen would need too long and click it away. The roller shutter stayed and its operation became simpler. Since 10 November a row only opens on a click, a tap or a key press.
+The form of that field started with an image from the client. In the same meeting on 29 September the text writer said she had once imagined a site that only opens the roller door for a moment and closes it again, just like at the halls, so that you have to come and look if you want to know more. Three days later I told my main contact what I had made of it: a carousel in which a piece opens when you point at it and closes when you leave, "almost a flower that opens". I had three trials built, the flower, a roller shutter and a bouquet, and showed them on 30 October. None of them shows a count. My main contact preferred the roller shutter. On 6 November a colleague from communications objected that someone who is not at home with a screen would need too long and click it away. The roller shutter stayed and its operation became simpler. Since 10 November a row only opens on a click, a tap or a key press.
 
 <figure class="fig fig--small fig--pin">
   <img src="/work/human-office/ho-field-phone.webp" alt="The same Chairs row on a phone: two and a half studio shots of chairs in view, with the closed rows for armchairs, classics, tables and fabrics below." width="780" height="1688" loading="lazy" />
 </figure>
 
-The chairs changed as well. They started as cut-outs from an improvised studio. On 6 November my main contact made the case with a museum: one piece in an empty room gains value, and the same piece among six hundred others is storage. He asked for fewer chairs, shown whole and in their setting. New photographs were outside the assignment and had not been made by 12 November, so on 18 November the chairs got one shared studio setting instead.
+The chairs changed as well. On 6 November my main contact made the case with a museum: one piece in an empty room gains value, and the same piece among six hundred others is storage. He asked for fewer chairs, shown whole and in their setting. The chairs had been photographed against a messy, improvised background. Afterwards I gave every one of them a real studio setting, in different colour tones, so that the field did not turn into one mass and stayed exciting to look at. That was not part of my assignment, but waiting was not an option.
 
 The old site already had an unfinished FAQ, and its first question was whether you could view the range online. Visitors were asking it themselves, which is why the inverted question became the core of the site.
 
-<p class="note">04 · Three openings</p>
-
-## Three openings, measured
-
-The reason Human Office does this work had to land on the homepage before the what and the how. On 7 September I had three versions of the homepage built in code to find out how. A opens with the statement, B with the piece of evidence and C with the inversion. I measured each at 1440 by 900. In A the reader reaches the why after 511 px of scrolling and the three entrances into the site after 4,245 px. In B that is 1,146 and 3,541 px, in C 2,331 and 6,225 px.
-
-<figure class="fig fig--duo fig--trio">
-  <span class="fig__tile"><img src="/work/human-office/ho-variant-a.webp" alt="Variant A, the statement, the screen directly under the hero: a large Dutch headline on a light ground saying that sustainability is measured along people, environment and money and that a fourth is missing, beauty." width="1440" height="900" loading="lazy" /><span class="fig__step">A<b>The statement</b></span></span>
-  <span class="fig__tile"><img src="/work/human-office/ho-variant-b.webp" alt="Variant B, the piece of evidence, the same position on the page: a worn leather armchair with its springs hanging out fills the screen on a dark green ground, with a note marking the place of the stop-motion." width="1440" height="900" loading="lazy" /><span class="fig__step">B<b>The piece of evidence</b></span></span>
-  <span class="fig__tile"><img src="/work/human-office/ho-variant-c.webp" alt="Variant C, the inversion, the same position on the page: a small line saying furniture breaks, answered by a large Dutch headline that begins with No and says furniture is written off before it is worn out." width="1440" height="900" loading="lazy" /><span class="fig__step">C<b>The inversion</b></span></span>
-  <figcaption>The three coded variants of 7 September, each at the screen directly under the hero. The hero itself is the same in all three.</figcaption>
-</figure>
-
-I chose B as the system and took one thing from A: the sentence that carries the why, standing alone across the full width, directly after the image.
-
-During the kick-off my contact described the work as the space between the romantic and the pragmatic: the single chair and its history on one side, quantities and square metres on the other. I turned that into a fixed order on every page. The romantic layer sits at the top and is carried by images, with as few words as possible. The pragmatic layer sits underneath and holds the figures, certification, lead time and the call to action. The flow never splits into a route for the architect and a route for the buyer.
-
-The pragmatic part is never smaller and never tucked away in a grey box. It gets the same care, just lower on the page. One reader comes for the image, the other for the evidence, and both find what they need on the same page.
-
-<figure class="fig">
-  <img src="/work/human-office/ho-two-layers.webp" alt="The project page for the Government Office Eindhoven from top to stats: a wide photo of a yellow kitchen and work area first, then client, location and floor area, three short facts and the figures 3,200, 1,000 and 20,000 m2 underneath." width="1600" height="2645" loading="lazy" />
-</figure>
-
-<p class="note">05 · Evidence on the page</p>
+<p class="note">04 · Evidence on the page</p>
 
 ## Evidence on the page
 
@@ -157,7 +142,7 @@ On Evidence, the workshop process is a scroll-driven stop-motion: one chair move
   </span>
 </figure>
 
-<p class="note">06 · The people are the model</p>
+<p class="note">05 · The people are the model</p>
 
 ## The people are the model
 
@@ -177,11 +162,26 @@ A round button on every page opens Have a look inside, a panel with a fly-throug
 
 The panel has sound. Claude can measure a sound file but cannot listen to it, so that choice was mine by ear. The first sounds were ominous. From the candidates that followed I chose the nylon guitar.
 
-<p class="note">07 · From Figma to the browser</p>
+<p class="note">06 · From Figma to the browser</p>
 
 ## From Figma to the browser, and back
 
-The research, the user flow, three sketch variants and the wireframes were made in Figma, up to 3 September. On 7 September the first coded variants followed, and on 14 September the third version went to a private preview address. My own proposal had the texts and images coming first and a full Figma design before the build. I turned that order around on purpose. I wrote a first draft of the copy myself and built straight away, because it is easier to cut from something that exists than to think up what is still missing. The preview was design and build in one, and the client approved the design on that preview in September.
+The site grew out of one Figma file. The research, the user flow and the information architecture came first. On 2 September I drew three sketch variants on that same architecture and flow: A puts the story first, B the inverted question and C the evidence. B became the system, with one sentence taken from A. On the coded versions of 7 September, measured at 1440 by 900, B brings the reader to the why after 1,146 px of scrolling and to the three entrances into the site after 3,541 px, against 511 and 4,245 px in A and 2,331 and 6,225 px in C.
+
+The wireframes followed on 3 September, with every figure and sentence labelled by its source. After that came a mid-fidelity pass that fixed layout and typography with placeholder text, and a high-fidelity pass with the real images and copy.
+
+<figure class="fig fig--strip">
+  <span class="fig__strip" tabindex="0" role="group" aria-label="The homepage in five phases, from sketch to built site" style="--steps: 5">
+    <span class="fig__tile"><img src="/work/human-office/ho-home-1.webp" alt="Home as a sketch, variant B: grey boxes for images, the headline Say what you are looking for, an input field for the request and three small figures at the bottom." width="960" height="1600" loading="lazy" /><span class="fig__step">1/5<b>Sketch</b></span></span>
+    <span class="fig__tile"><img src="/work/human-office/ho-home-2.webp" alt="Home as a wireframe: a placeholder for the film with the headline The future starts with what is already there, followed by annotated text blocks that each carry a label for their source." width="960" height="1600" loading="lazy" /><span class="fig__step">2/5<b>Wireframe</b></span></span>
+    <span class="fig__tile"><img src="/work/human-office/ho-home-3.webp" alt="Home in mid fidelity: the dark green and cream layout with final typography, placeholder text and a grey block where the image will come." width="960" height="1600" loading="lazy" /><span class="fig__step">3/5<b>Mid fidelity</b></span></span>
+    <span class="fig__tile"><img src="/work/human-office/ho-home-4.webp" alt="Home in high fidelity: the same layout with the photograph of two people facing a pile of discarded chairs, the real headline and the real copy." width="960" height="1600" loading="lazy" /><span class="fig__step">4/5<b>High fidelity</b></span></span>
+    <span class="fig__tile"><img src="/work/human-office/ho-home-5.webp" alt="Home on the built site in English: the same photograph under the headline What was worth it, still is, followed by a woman working on a refurbished chair next to the text Why we exist." width="960" height="1600" loading="lazy" /><span class="fig__step">5/5<b>Built site</b></span></span>
+  </span>
+  <figcaption>The top of Home in each phase. The first four are frames from the Figma file, shown here in English. The last is the site as built.</figcaption>
+</figure>
+
+On 14 September the third coded version went to a private preview address. My own proposal had the texts and images coming first and a full Figma design before the build. I turned that order around on purpose. I wrote a first draft of the copy myself and built straight away, because it is easier to cut from something that exists than to think up what is still missing. The preview was design and build in one, and the client approved the design on that preview in September.
 
 After that approval every change was made in the browser, and each round was measured before and after. The tools were Figma, Claude Code for the code, Playwright for the measurements and Vercel for the preview.
 
@@ -219,7 +219,7 @@ Afterwards I mirrored the live site back into Figma: a design system with variab
   <img src="/work/human-office/ho-figma-hifi-en.webp" alt="Overview of the page 13 - High fidelity EN in Figma: eight sections side by side, from Home and Projects to Made to order, Evidence, Human work, Journal and Contact, each holding the English screens at desktop, tablet and phone size." width="2728" height="940" loading="lazy" />
 </figure>
 
-<p class="note">08 · Working with AI</p>
+<p class="note">07 · Working with AI</p>
 
 ## Working with AI
 
@@ -231,7 +231,7 @@ The checks I had automated are the ones I would skip by hand at this scale: the 
 
 The limits are just as concrete. Claude cannot listen, so sound was mine to judge. The test browser has no address bar that slides in and out, so the height of the panel still needed my own iPhone. Twice a result was reported as passing and a later round measured otherwise: a border at 2.75 to 1 and the logo tiles in the light mode. I checked each change live myself.
 
-<p class="note">09 · What Human Office has now</p>
+<p class="note">08 · What Human Office has now</p>
 
 ## What Human Office has now
 
@@ -251,7 +251,7 @@ What I will measure after launch: visits, time spent on Made to order and Why no
   <div><span>Live</span><span>date to follow</span></div>
 </div>
 
-<p class="note">10 · What I would do differently</p>
+<p class="note">09 · What I would do differently</p>
 
 ## What I would do differently
 
@@ -259,7 +259,7 @@ The site has not been tested with the people it is for. No architect or buyer ha
 
 I expected the photography to be the bottleneck and the text to be easy. It was the other way round. My first request for texts was a structured brief per page, and it was probably too open and too hard to start from. Once I had written a full draft myself, there was a text to react to.
 
-The improvised studio for the chairs was my idea, on 2 October. The photographer delivered what I asked for. Cutting those photographs out took a lot of work, and on 6 November the result was judged not high-end enough for the furniture, so the chairs were done again.
+The improvised studio for the chairs was my idea, on 2 October. Cutting those photographs out took a lot of work, and on 6 November the result was judged not high-end enough for the furniture, so I did the chairs again.
 
 One simplification made things worse. I reduced Made to order to four categories, and on 30 October I noted that the page had not become better for it.
 
