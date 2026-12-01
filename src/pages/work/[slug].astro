@@ -694,8 +694,73 @@ const article = {
   .prose :global(.fig--duo.fig--devices) { grid-template-columns: 3.46fr 1fr; }
   .prose :global(.fig--duo.fig--trio) { grid-template-columns: repeat(3, 1fr); gap: 0.75rem; }
   @media (max-width: 680px) {
-    .prose :global(.fig--duo.fig--devices) { grid-template-columns: 3.46fr 1fr; gap: 0.6rem; }
+    /* on a phone the pair stacks: side by side the phone print shrank to
+       76px. The desktop capture takes the column, the phone capture sits
+       under it at a width where its text can still be read */
+    .prose :global(.fig--duo.fig--devices) { grid-template-columns: 1fr; gap: 0.9rem; }
+    .prose :global(.fig--duo.fig--devices .fig__tile:last-of-type) { width: min(62%, 240px); }
     .prose :global(.fig--duo.fig--trio) { grid-template-columns: 1fr; }
+  }
+  /* --compare: a before and an after of the same crop, always side by side
+     (stacked they stop being a comparison), each with its label underneath.
+     Paired with fig--paper the pair sits on one light mat with a margin, so a
+     cream-ground print has an edge on the cream page and the pin lands on it */
+  .prose :global(.fig--duo.fig--compare) {
+    grid-template-columns: 1fr 1fr; gap: 0.6rem;
+    max-width: min(520px, 100%);
+  }
+  /* the panels fill their column: the 70vh cap would letterbox them */
+  .prose :global(.fig--duo.fig--compare img) { max-height: none; }
+  .prose :global(.fig--duo.fig--compare.fig--paper) {
+    padding: 0.6rem;
+    box-shadow: 0 0 0 1px rgba(26, 23, 20, 0.08);
+  }
+  :global([data-theme="dark"]) .prose :global(.fig--duo.fig--compare.fig--paper) { box-shadow: none; }
+  /* a short mono label under a frame (step number and name, Before, After) */
+  .prose :global(.fig__step) {
+    display: block;
+    margin-top: 0.45rem;
+    font-family: var(--font-mono);
+    font-size: 0.66rem;
+    line-height: 1.35;
+    letter-spacing: 0.02em;
+    color: var(--text-muted);
+  }
+  .prose :global(.fig__step b) { display: block; font-weight: 400; color: var(--text); }
+  /* --strip: a numbered sequence of cut-out frames (first used for the eight
+     stop-motion steps of human-office). Wide screens show the whole run in
+     one row. Narrow screens keep the row and scroll it sideways with native
+     scroll and snap, two and a half frames in view so the cut-off frame says
+     there is more. No script: with JavaScript off or reduced motion every
+     frame is still there. Untilted, a tilted scroller reads as a mistake. */
+  .prose :global(.fig.fig--strip) { width: 100%; max-width: 1012px; transform: none; }
+  .prose :global(.fig__strip) {
+    display: grid;
+    grid-template-columns: repeat(var(--steps, 8), minmax(0, 1fr));
+    gap: 0.5rem;
+  }
+  .prose :global(.fig--strip .fig__tile) { display: block; min-width: 0; }
+  .prose :global(.fig--strip img) {
+    display: block; width: 100%; height: auto; max-height: none;
+    background: #FBFAF6;
+  }
+  :global([data-theme="dark"]) .prose :global(.fig--strip img) {
+    background: rgba(255, 255, 255, 0.045);
+    filter: none; /* cut-outs on a dark tile need no toning */
+  }
+  .prose :global(.fig--strip figcaption) { margin-top: 0.9rem; }
+  @media (max-width: 900px) {
+    .prose :global(.fig__strip) {
+      grid-template-columns: none;
+      grid-auto-flow: column;
+      grid-auto-columns: clamp(132px, 38%, 200px);
+      overflow-x: auto;
+      overscroll-behavior-x: contain;
+      scroll-snap-type: x proximity;
+      padding-bottom: 0.6rem;
+      scrollbar-width: thin;
+    }
+    .prose :global(.fig--strip .fig__tile) { scroll-snap-align: start; }
   }
   /* --long: a full-page capture far taller than a screen. The print keeps its
      full width in a frame capped under a screen and scrolls inside it, never
@@ -703,11 +768,31 @@ const article = {
   .prose :global(.fig--long) { max-width: min(620px, 100%); }
   .prose :global(.fig--long .fig__tile) {
     display: block; max-height: 70vh; overflow-y: auto;
+    /* the bottom of the frame fades into the paper, in either theme, as the
+       sign that the capture runs on; a mask, so it needs no colour of its own */
+    -webkit-mask-image: linear-gradient(to bottom, #000 calc(100% - var(--long-fade)), transparent);
+    mask-image: linear-gradient(to bottom, #000 calc(100% - var(--long-fade)), transparent);
   }
+  /* where the browser can tie an animation to the frame's own scroll, the
+     fade lets go over the last stretch so the end of the capture shows whole */
+  @supports (animation-timeline: scroll()) {
+    .prose :global(.fig--long .fig__tile) {
+      animation: long-fade linear both;
+      animation-timeline: scroll(self);
+    }
+  }
+  @keyframes long-fade {
+    0%, 93% { --long-fade: 84px; }
+    100% { --long-fade: 0px; }
+  }
+  @property --long-fade { syntax: "<length>"; inherits: false; initial-value: 84px; }
   /* no nested scroll on narrow, touch-first screens: a frame the full width
      of a phone would trap the finger, so there the capture simply runs long */
   @media (max-width: 680px) {
-    .prose :global(.fig--long .fig__tile) { max-height: none; overflow: visible; }
+    .prose :global(.fig--long .fig__tile) {
+      max-height: none; overflow: visible;
+      -webkit-mask-image: none; mask-image: none; animation: none;
+    }
   }
   .prose :global(.fig--long img) { width: 100%; max-height: none; height: auto; }
   /* floats to the container's right edge, which on wide screens is the
@@ -990,6 +1075,9 @@ const article = {
   .prose :global(.fig:hover .fig__zoom-t),
   .prose :global(.fig:focus-within .fig__zoom-t) { background-size: 100% 1px; }
   /* keep the smallest artefacts and margin asides clean, no hint overlay */
+  /* labelled frames carry their own text along the bottom edge */
+  .prose :global(.fig--strip .fig__zoom),
+  .prose :global(.fig--compare .fig__zoom),
   .prose :global(.fig--small .fig__zoom),
   .prose :global(.fig--margin .fig__zoom) { display: none; }
   /* the hint sits at the figure's bottom-right, which on a short caption is the
