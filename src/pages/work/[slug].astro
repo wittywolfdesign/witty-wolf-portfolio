@@ -1047,6 +1047,24 @@ const article = {
     color: rgba(255, 255, 255, 0.72);
     font-family: var(--font-mono); font-size: 0.72rem; letter-spacing: 0.02em;
   }
+  /* a full-page capture (fig--long) is several screens tall: fitted to 90vh it
+     becomes a sliver narrower than the inline print. So a tall image opens at
+     a readable width and the overlay itself scrolls; the close button stays
+     put and the caption follows the image. */
+  :global(.lightbox.lightbox--tall) {
+    display: block;
+    overflow-y: auto;
+    overscroll-behavior: contain;
+  }
+  :global(.lightbox--tall .lightbox__img) {
+    display: block;
+    width: min(100%, 1100px);
+    max-width: none;
+    max-height: none;
+    margin-inline: auto;
+  }
+  :global(.lightbox--tall .lightbox__close) { position: fixed; }
+  :global(.lightbox--tall .lightbox__cap) { position: static; margin-top: 1rem; }
   @media (prefers-reduced-motion: reduce) {
     :global(.lightbox), :global(.lightbox__img) { transition: none; }
     :global(.lightbox__img) { transform: none; }
@@ -1946,7 +1964,7 @@ const article = {
       return box;
     }
 
-    function open(src: string, alt: string, cap: string) {
+    function open(src: string, alt: string, cap: string, tall = false) {
       const box = ensureBox();
       const imgEl = box.querySelector(".lightbox__img") as HTMLImageElement;
       const capEl = box.querySelector(".lightbox__cap") as HTMLElement;
@@ -1954,6 +1972,8 @@ const article = {
       imgEl.alt = alt;
       capEl.textContent = cap;
       capEl.style.display = cap ? "" : "none";
+      box.classList.toggle("lightbox--tall", tall);
+      box.scrollTop = 0;
       lastFocus = document.activeElement as HTMLElement;
       box.classList.add("is-open");
       box.setAttribute("aria-hidden", "false");
@@ -1987,7 +2007,9 @@ const article = {
         }
         if (!img) return;
         const cap = img.closest(".fig")?.querySelector("figcaption")?.textContent?.trim() ?? "";
-        open(img.currentSrc || img.src, img.alt || "", cap);
+        // several screens tall (a full-page capture): open scrollable, not fitted
+        const tall = img.naturalWidth > 0 && img.naturalHeight / img.naturalWidth > 2.5;
+        open(img.currentSrc || img.src, img.alt || "", cap, tall);
       });
       document.addEventListener("keydown", (e) => {
         const box = document.querySelector(".lightbox");
