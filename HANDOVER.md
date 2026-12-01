@@ -1485,3 +1485,24 @@ B (7 September); which hero lead, if any; whether the strip is the right form
 for the stop-motion; frame 12 or 17 for step 7; whether the Figma design
 system board is replaced by an overview of "13 - High fidelity EN"; and the
 earlier TODO MARCO items (CTA at launch, Live date, Copy credit wording).
+
+Third pass in Claude Code, 1 December 2026: the rewrite IS now applied (the
+line above is history). `src/content/work/en/human-office.md` has ten sections
+(The brief; What the research said, and what Terborg changed; The inverted
+question; Three openings, measured; Evidence on the page; The people are the
+model; From Figma to the browser, and back; Working with AI; What Human Office
+has now; What I would do differently) and a lead in `summary`. New in the
+text, all sourced from the client's Meetings folder: the roller door image
+from the client that became the Rolluik on Made to order, the "stock decides"
+correction, the museum argument for the chairs, the R-ladder from four to ten
+steps, the absence of end-user testing, and what was left out or parked. No
+names of other people appear, also not in the credits: no agreement on naming
+photographers was found. New images: a triptych of the three coded variants
+(`ho-variant-a/b/c.webp`, the screen under the hero, because the first screens
+are identical) and `ho-figma-hifi-en.webp` (overview of the Figma page
+"13 - High fidelity EN"), which replaces the design-system board;
+`ho-archetypes.webp` is gone. The text with its source per paragraph is in
+`_qa/2026-12-01-human-office/herziening-voorstel.md`, the meeting extracts in
+`_qa/2026-12-01-human-office/bronnen/`. Still open for Marco: live date and
+URL at launch, the copy credit wording, client permission for the case,
+photographer credits. The case is still hidden and not pushed.
