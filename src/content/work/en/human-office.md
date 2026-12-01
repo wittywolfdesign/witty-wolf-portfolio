@@ -13,7 +13,7 @@ role: "Lead designer and developer, project lead"
 discipline: ["Research", "Strategy", "UX", "UI", "Design system", "Front-end"]
 duration: "2.5 months, from kick-off to production"
 projectStatus: "Built and on staging, launch ahead"
-audience: "Architects first, public-sector buyers second"
+audience: "Architects, public-sector buyers, facility managers and property developers, in that order"
 thumb: "/work/human-office/ho-hero-desktop.webp"
 accent: "#BE8265"
 ink: "#ffffff"
