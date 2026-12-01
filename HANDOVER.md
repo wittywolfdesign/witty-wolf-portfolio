@@ -1395,7 +1395,36 @@ from v5/_screenshots/261123 rand stopmotion. The old homepage was
 recaptured at 1844 wide; its hero is Marco's own screenshot, because the
 Vimeo hero refuses headless browsers. Duration corrected to 2.5 months;
 Audience lists all four archetypes.
+Review pass in Claude Code, same day (evening). Fresh build verified
+(old dist/ moved to _to_delete/ first): 32 pages, no errors, human-office
+absent from sitemap-*.xml, llms.txt, every other page's HTML and JSON-LD,
+/work, home and all next-links; /nl and /es variants do not exist. Checked
+at 1440 and 390, light and dark, and after an in-site navigation (index,
+stamp, lightbox, EN-only switcher all hold). Three fixes:
+1. Lightbox: an image more than 2.5 times as tall as wide (only
+   ho-old-home.webp today) was fitted to 90vh and opened as a 203px sliver,
+   smaller than the inline print. The click handler now passes `tall`, the
+   box gets .lightbox--tall and scrolls, the image opens at up to 1100px
+   wide, close button fixed, caption under the image. Generic, any case.
+2. ho-edge-repair.webp showed frame 13, the camel chair, while the text and
+   the alt speak of the white chair. Replaced with frame 15 on cream (the
+   white one, same folder, same 1148x1628), alt updated to frame 15.
+3. ho-two-layers.webp had the bottom half of the staging site's "Skip to
+   content" link in its top 8 rows. Trimmed, now 1600x2645, height attribute
+   updated.
+Facts confirmed: Figma section "Archetypen en journeys" numbers the cards
+01 architect, 02 overheidsinkoper, 03 facilitair manager, 04
+projectontwikkelaar, so the Audience line is right. The seam in
+ho-old-home.webp sits at row 638 (hero bottom) and is clean. Case text has
+no em dashes; the only serial comma is the known one in chapter 11
+("Why not new?, and how many"), left for Marco. No image is stretched
+(content boxes measured against natural ratios at both widths).
+Review captures and scripts: _qa/2026-12-01-human-office/review/.
 OPEN, Marco: TODO MARCO on the CTA (swap to
 https://www.humanoffice.nl/en/ at launch), the Live date, the Copy credit
 wording, the three metric labels (written by Claude from the case text)
-and the missing hero lead line.
+and the missing hero lead line. Also for Marco, raised in the review and not
+changed: the chapter 11 comma, whether the Dutch Figma boards stay in an
+English case, the size of the three stop-motion frames (full-page captures
+at 223px each, the chair is small), a scroll cue on the old-homepage frame
+and the cream edge-repair print that has no visible edge on light paper.
