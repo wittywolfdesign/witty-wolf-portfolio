@@ -103,7 +103,9 @@ const prefix = locale === "en" ? "" : `/${locale}`;
     align-items: start;
   }
   .about-body__lead { position: sticky; top: 100px; }
-  .about-body--longer { margin-top: clamp(2.5rem, 6vw, 4rem); }
+  /* desktop: same rhythm as the paragraphs, so the two blocks read as one
+     text; on mobile the marker and portrait sit between, so keep air there */
+  .about-body--longer { margin-top: 1.4rem; }
   /* the marker and the portrait ride together beside the story */
   .about-side {
     position: sticky; top: 100px;
@@ -230,6 +232,7 @@ const prefix = locale === "en" ? "" : `/${locale}`;
     .about-body__note { margin: 0 0 0.4rem; }
     .about-photo { order: -1; max-width: 100%; margin-bottom: 1rem; }
     .about-body__cta { grid-column: 1; }
+    .about-body--longer { margin-top: clamp(2.5rem, 6vw, 4rem); }
   }
 
   /* Colophon: label/value rows, hairline rules only, no fill. Same recipe
