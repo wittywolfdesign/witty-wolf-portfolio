@@ -80,7 +80,7 @@ const en = {
       { text: "." },
     ] as Seg[],
     approachBody:
-      "I design for products that don’t require a manual, for the user who’s already frustrated. Clear systems, simple language and interfaces that feel calm instead of overwhelming. I use AI every day but keep my pencils close. The direction has to come from me.",
+      "I design products people understand without reading a manual. Clear systems, simple language and interfaces that feel calm instead of overwhelming. I use AI every day but keep my pencils close. The direction has to come from me.",
     moreAboutMe: "More about me",
   },
   work: {
@@ -113,7 +113,7 @@ const en = {
     hero: "Sixteen years of making sense of messy systems.",
     shortLabel: "The short version",
     short1:
-      "I am a product designer for products that don’t require a manual, designing for the user who’s already frustrated.",
+      "I am a product designer. My goal is a product people understand without reading a manual.",
     short2:
       "Good design is not decoration. It is structure that lets a product explain itself in seconds. Making it look good comes after making it work.",
     longLabel: "The longer version",
@@ -264,7 +264,7 @@ const nl: typeof en = {
       { text: "." },
     ] as Seg[],
     approachBody:
-      "Ik ontwerp voor producten die geen handleiding nodig hebben, voor de gebruiker die al gefrustreerd is. Heldere systemen, simpele taal en interfaces die rust geven in plaats van overweldigen. Ik gebruik AI elke dag, maar mijn potloden liggen binnen handbereik. De richting moet van mij komen.",
+      "Ik ontwerp producten die mensen begrijpen zonder een handleiding te lezen. Heldere systemen, simpele taal en interfaces die rust geven in plaats van overweldigen. Ik gebruik AI elke dag, maar mijn potloden liggen binnen handbereik. De richting moet van mij komen.",
     moreAboutMe: "Meer over mij",
   },
   work: {
@@ -297,7 +297,7 @@ const nl: typeof en = {
     hero: "Zestien jaar orde scheppen in rommelige systemen.",
     shortLabel: "De korte versie",
     short1:
-      "Ik ben product designer voor producten die geen handleiding nodig hebben, en ontwerp voor de gebruiker die al gefrustreerd is.",
+      "Ik ben product designer. Mijn doel is een product dat mensen begrijpen zonder een handleiding te lezen.",
     short2:
       "Goed ontwerp is geen decoratie. Het is structuur waarmee een product zichzelf in seconden uitlegt. Mooi maken komt pas na laten werken.",
     longLabel: "De lange versie",
@@ -446,7 +446,7 @@ const es: typeof en = {
       { text: "." },
     ] as Seg[],
     approachBody:
-      "Diseño para productos que no necesitan manual, para la persona que ya llegó frustrada. Sistemas claros, lenguaje simple e interfaces que dan calma en vez de agobiar. Uso IA todos los días, pero con los lápices a mano. La dirección tiene que salir de mí.",
+      "Diseño productos que la gente entiende sin leer un manual. Sistemas claros, lenguaje simple e interfaces que dan calma en vez de agobiar. Uso IA todos los días, pero con los lápices a mano. La dirección tiene que salir de mí.",
     moreAboutMe: "Más sobre mí",
   },
   work: {
@@ -479,7 +479,7 @@ const es: typeof en = {
     hero: "Dieciséis años poniendo orden en sistemas caóticos.",
     shortLabel: "La versión corta",
     short1:
-      "Soy product designer para productos que no necesitan manual, y diseño para la persona que ya llegó frustrada.",
+      "Soy product designer. Mi objetivo es un producto que la gente entienda sin leer un manual.",
     short2:
       "El buen diseño no es decoración. Es estructura que deja que un producto se explique solo en segundos. Hacerlo bonito viene después de hacerlo funcionar.",
     longLabel: "La versión larga",
