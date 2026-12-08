@@ -262,7 +262,7 @@ Urbiqo's lokalisatie was ontworpen als een variable mode en shipte er ook als é
 Dezelfde schermen draaien end-to-end in het Engels en het Spaans.
 
 <figure class="fig fig--paper fig--duo">
-  <span class="fig__tile"><img src="/work/urbiqo/urbiqo-live-en.png" alt="Dezelfde Urbiqo-advertentie, in het Engels" loading="lazy" /></span>
+  <span class="fig__tile"><img src="/work/urbiqo/urbiqo-live-listing.png" alt="Dezelfde Urbiqo-advertentie, in het Engels" loading="lazy" /></span>
   <span class="fig__tile"><img src="/work/urbiqo/urbiqo-live-es.png" alt="Dezelfde Urbiqo-advertentie, in het Spaans" loading="lazy" /></span>
   <figcaption>Dezelfde advertentie, Engels en Spaans, één variabele build.</figcaption>
 </figure>

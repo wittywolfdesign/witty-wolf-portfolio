@@ -172,13 +172,6 @@ done and the code was the fast part.
 
 ## The most honest test there is
 
-<!-- CLOSING, options for Marco (current text is option A):
-  B ending: "Urbiqo taught me that building your own design is the most
-  honest usability test it gets. This site made it personal: the designer,
-  the developer and the client finally share one desk, and none of them
-  can blame the template."
--->
-
 A portfolio has no conversion numbers worth quoting, so I will not invent
 any. The outcome is ownership: every line of this site is mine to change,
 and a change takes minutes, not a support thread. Urbiqo taught me that

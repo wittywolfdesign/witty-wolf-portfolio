@@ -36,11 +36,11 @@ const prefix = locale === "en" ? "" : `/${locale}`;
     <div class="wrap about-body about-body--longer">
       <div class="about-side">
         <h2 class="about-body__note mono" data-reveal>{T.about.longLabel}</h2>
-        <!-- both portraits stay in the DOM so the theme swap never flashes;
-             display flips off data-theme, the hidden one is ignored by AT -->
+        {/* both portraits stay in the DOM so the theme swap never flashes;
+             display flips off data-theme, the hidden one is ignored by AT */}
         <figure class="about-photo" data-reveal>
-          <!-- the 4:5 window flips like a card to reveal the photo credit on
-               its "back"; only this window turns, the paper mount stays put -->
+          {/* the 4:5 window flips like a card to reveal the photo credit on
+               its "back"; only this window turns, the paper mount stays put */}
           <div class="about-photo__flip" tabindex="0" aria-label={T.about.photoFlipLabel}>
             <div class="about-photo__face about-photo__front">
               <img
@@ -62,7 +62,7 @@ const prefix = locale === "en" ? "" : `/${locale}`;
             </div>
           </div>
           <figcaption class="mono">{T.about.photoCaption}</figcaption>
-          <!-- touch devices have no hover: surface the credit as a plain line -->
+          {/* touch devices have no hover: surface the credit as a plain line */}
           <p class="about-photo__credit-mobile mono">{T.about.photoCreditLabel} <a href="https://www.lisaball.nl/" target="_blank" rel="noopener">Lisa Ball</a></p>
         </figure>
       </div>
@@ -77,9 +77,9 @@ const prefix = locale === "en" ? "" : `/${locale}`;
     </div>
   </section>
 
-  <!-- Colophon: plain facts, hairline rows, no card. A different shape of
+  {/* Colophon: plain facts, hairline rows, no card. A different shape of
        "about" than the narrative above, meant for a reader (or a crawler)
-       skimming for the bare specifics. -->
+       skimming for the bare specifics. */}
   <section class="section--tight">
     <div class="wrap">
       <dl class="colophon">

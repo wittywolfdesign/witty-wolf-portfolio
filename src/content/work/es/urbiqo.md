@@ -265,7 +265,7 @@ La localización de Urbiqo se diseñó como un modo de variables y salió como u
 mismas pantallas corren en inglés y español de punta a punta.
 
 <figure class="fig fig--paper fig--duo">
-  <span class="fig__tile"><img src="/work/urbiqo/urbiqo-live-en.png" alt="El mismo anuncio de Urbiqo, en inglés" loading="lazy" /></span>
+  <span class="fig__tile"><img src="/work/urbiqo/urbiqo-live-listing.png" alt="El mismo anuncio de Urbiqo, en inglés" loading="lazy" /></span>
   <span class="fig__tile"><img src="/work/urbiqo/urbiqo-live-es.png" alt="El mismo anuncio de Urbiqo, en español" loading="lazy" /></span>
   <figcaption>El mismo anuncio, inglés y español, una sola build con variables.</figcaption>
 </figure>

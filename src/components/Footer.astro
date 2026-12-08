@@ -4,7 +4,7 @@ const T = t((Astro.currentLocale ?? "en") as Locale);
 const year = new Date().getFullYear();
 ---
 
-<!-- Terminal-style status footer: mono directory, live time, one wink -->
+{/* Terminal-style status footer: mono directory, live time, one wink */}
 <footer class="foot dark mono">
   <div class="wrap">
     <div class="foot__grid">
@@ -29,7 +29,7 @@ const year = new Date().getFullYear();
     <div class="foot__base">
       <span>&copy; {year} Witty Wolf Design</span>
       <span>Designed &amp; built in Madrid. Pencils kept close.</span>
-      <!-- reopens the consent banner so a visitor can change their mind -->
+      {/* reopens the consent banner so a visitor can change their mind */}
       <button class="foot__cookies" type="button" data-consent-reopen>{T.footer.cookies}</button>
     </div>
   </div>

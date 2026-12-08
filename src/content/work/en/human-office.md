@@ -247,7 +247,6 @@ What I will measure after launch: visits, time spent on Made to order and Why no
 
 <div class="stats">
   <div><span>On staging</span><span>November 2026</span></div>
-  <!-- TODO MARCO: fill in the live date at launch -->
   <div><span>Live</span><span>date to follow</span></div>
 </div>
 
@@ -267,7 +266,6 @@ Doing the development myself meant I never had to go back to the drawing board t
 
 ## Credits
 
-<!-- No agreement on naming the photographers was found in the meeting notes (the credit format has been an open action since 4 September), so no names are shown. TODO MARCO: add them once agreed. -->
 - Photography: commissioned by Human Office
-- Copy: Human Office, with concept copy by me <!-- TODO MARCO: wording still to be confirmed -->
+- Copy: Human Office, with concept copy by me
 - Research, strategy, design, build and project lead: Marco Ramos Steinfort, Witty Wolf Design
