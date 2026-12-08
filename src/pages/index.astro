@@ -52,6 +52,7 @@ const approachLine = T.home.approachLine;
         <h1 class="hero__title">
           <TypeLine segments={heroLine} />
         </h1>
+        {T.home.intro && <p class="hero__intro">{T.home.intro}</p>}
         <p class="hero__lead">{T.home.lead}</p>
         <p class="hero__answer">{T.home.answerBlock}</p>
       </div>
@@ -189,6 +190,13 @@ const approachLine = T.home.approachLine;
     position: relative;
   }
 
+  /* who, what, where in one plain sentence (only set in some locales) */
+  .hero__intro {
+    max-width: 52ch;
+    margin: -0.75rem 0 0.9rem;
+    font-weight: 500;
+    opacity: 0; animation: fade 0.8s var(--ease-out) 0.5s forwards;
+  }
   .hero__lead {
     max-width: 44ch;
     color: var(--text-muted);
@@ -203,7 +211,7 @@ const approachLine = T.home.approachLine;
   }
   @keyframes fade { to { opacity: 1; } }
   @media (prefers-reduced-motion: reduce) {
-    .hero__lead { animation: none; opacity: 1; }
+    .hero__intro, .hero__lead { animation: none; opacity: 1; }
     .hero__answer { animation: none; opacity: 1; }
   }
 

@@ -62,8 +62,12 @@ const sections = [...entry.body.matchAll(/class="note"[^>]*>([\s\S]*?)<\/p>/g)]
    name is dropped from the front */
 const titleClient = d.client === "Witty Wolf" ? "" : d.client;
 const baseTitle = titleClient
-  ? `${titleClient} · ${d.title} · Witty Wolf`
-  : `${d.title} · Witty Wolf`;
+  ? `${titleClient} · ${d.title} · ${T.meta.caseTitleTail}`
+  : `${d.title} · ${T.meta.caseTitleTail}`;
+/* meta description: the locale's profession-and-city sentence where one is
+   set (Spanish), up front so a truncated snippet still carries it, then the
+   summary */
+const metaDesc = [T.meta.caseDescLead, d.summary || d.problem].filter(Boolean).join(" ");
 
 /* Rubber-stamp of the project's brand mark, extracted from the tile art
    into /public/brand/stamps/<slug>.svg (single path set, currentColor).
@@ -136,7 +140,7 @@ const article = {
 };
 ---
 
-<Base title={baseTitle} description={d.summary || d.problem} schema={[article]} breadcrumbLabel={d.title} hidden={d.hidden}>
+<Base title={baseTitle} description={metaDesc} schema={[article]} breadcrumbLabel={d.title} hidden={d.hidden}>
   {isShelly && <style set:html={sjFontCSS}></style>}
   <!-- Case hero. Two accents, kept separate:
        --case-accent is MY brand accent (var(--accent), theme-aware) and drives

@@ -2,13 +2,33 @@
 import { defineConfig } from 'astro/config';
 import sitemap from '@astrojs/sitemap';
 import { readdirSync, readFileSync } from 'node:fs';
+import { execFileSync } from 'node:child_process';
 import { slug } from './src/scripts/slug.mjs';
 
-/* Real lastmod per case study, read from each case's own dateModified front
-   matter (per locale, keyed "<locale>/<slug>"). Pages without a date of their
-   own (home, /work, /about, /contact) get no lastmod at all: a build
-   timestamp on every URL told crawlers that everything changed on every
-   deploy, which teaches them to ignore the field. */
+/* lastmod on every sitemap URL, each from a real edit date, never the build
+   time (a build timestamp on every URL told crawlers that everything changed
+   on every deploy, which teaches them to ignore the field).
+
+   Case studies: the case's own dateModified front matter (per locale, keyed
+   "<locale>/<slug>"), else the last git commit of its markdown file.
+   Home, /work, /about, /contact: the last git commit of the files that make
+   the page (its .astro source plus the shared copy in ui.ts); home and /work
+   also list the cases, so they take the newest case date when that is later.
+   Git dates need full history: the deploy workflow checks out with
+   fetch-depth 0, otherwise every file would report the latest commit. */
+const gitDate = (...files) => {
+  try {
+    const out = execFileSync('git', ['log', '-1', '--format=%cs', '--', ...files], {
+      cwd: new URL('.', import.meta.url),
+      encoding: 'utf8',
+    }).trim();
+    return /^\d{4}-\d{2}-\d{2}$/.test(out) ? out : null;
+  } catch {
+    return null;
+  }
+};
+const latest = (...dates) => dates.filter(Boolean).sort().pop() ?? null;
+
 const caseDates = Object.fromEntries(
   ['en', 'nl', 'es'].flatMap((loc) => {
     const dir = new URL(`./src/content/work/${loc}/`, import.meta.url);
@@ -16,7 +36,7 @@ const caseDates = Object.fromEntries(
       .filter((f) => f.endsWith('.md'))
       .map((f) => {
         const m = readFileSync(new URL(f, dir), 'utf8').match(/^dateModified:\s*"?(\d{4}-\d{2}-\d{2})"?/m);
-        return [`${loc}/${f.replace(/\.md$/, '')}`, m ? m[1] : null];
+        return [`${loc}/${f.replace(/\.md$/, '')}`, m ? m[1] : gitDate(`src/content/work/${loc}/${f}`)];
       });
   })
 );
@@ -69,6 +89,42 @@ function rehypeNoteIds() {
   return (tree) => visit(tree);
 }
 
+/* Static pages: source files per page, and whether the page lists the cases */
+const pageSources = {
+  '': { files: ['src/pages/index.astro', 'src/components/WorkIndex.astro'], cases: true },
+  'work/': { files: ['src/pages/work/index.astro', 'src/components/WorkIndex.astro'], cases: true },
+  'about/': { files: ['src/pages/about.astro'], cases: false },
+  'contact/': { files: ['src/pages/contact.astro'], cases: false },
+};
+const newestCase = (loc) =>
+  latest(
+    ...Object.entries(caseDates)
+      .filter(([k]) => k.startsWith(`${loc}/`) && !hiddenSlugs.has(k.split('/')[1]))
+      .map(([, d]) => d)
+  );
+const pageDate = (loc, path) => {
+  const src = pageSources[path];
+  if (!src) return null;
+  return latest(gitDate(...src.files, 'src/i18n/ui.ts'), src.cases ? newestCase(loc) : null);
+};
+
+/* Old Framer URLs, still linked or indexed elsewhere. Astro writes each as a
+   static page with a meta refresh, a canonical to the target and noindex
+   (GitHub Pages cannot send real 301s). Cases the new site no longer carries
+   land on the work index. */
+const framerRedirects = {
+  '/about-me': '/about/',
+  '/work/evvo-old': '/work/evvo/',
+  '/work/redesign-airbnb-old': '/work/airbnb/',
+  '/work/shelly-old': '/work/shelly/',
+  '/work/urbiqo-old': '/work/urbiqo/',
+  '/work/urbiqo-ds': '/work/urbiqo/',
+  '/work/coink': '/work/',
+  '/work/gigi-tours': '/work/',
+  '/work/lowgo': '/work/',
+  '/work/mundo-patron': '/work/',
+};
+
 // https://astro.build/config
 export default defineConfig({
   site: 'https://wittywolf.design',
@@ -81,6 +137,7 @@ export default defineConfig({
     locales: ['en', 'nl', 'es'],
     routing: { prefixDefaultLocale: false },
   },
+  redirects: framerRedirects,
   prefetch: {
     prefetchAll: true,
     defaultStrategy: 'viewport',
@@ -97,12 +154,21 @@ export default defineConfig({
       filter: (page) =>
         !page.includes('/404') &&
         !page.includes('/clients/') &&
+        !page.includes('/p/') &&
         ![...hiddenSlugs].some((s) => page.includes(`/work/${s}/`)),
       serialize(item) {
-        const m = item.url.match(/^https:\/\/wittywolf\.design\/(?:(nl|es)\/)?work\/([^/]+)\/$/);
-        const date = m ? caseDates[`${m[1] || 'en'}/${m[2]}`] : null;
+        const m = item.url.match(/^https:\/\/wittywolf\.design\/(?:(nl|es)\/)?(.*)$/);
+        const loc = m?.[1] || 'en';
+        const path = m?.[2] ?? '';
+        const c = path.match(/^work\/([^/]+)\/$/);
+        const date = c ? caseDates[`${loc}/${c[1]}`] : pageDate(loc, path);
         if (date) item.lastmod = date;
         else delete item.lastmod;
+        /* x-default: the English page, matching the <link> in Base.astro */
+        const en = item.links?.find((l) => l.lang === 'en');
+        if (en && !item.links.some((l) => l.lang === 'x-default')) {
+          item.links.push({ lang: 'x-default', url: en.url });
+        }
         return item;
       },
     }),

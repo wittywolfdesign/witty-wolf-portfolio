@@ -35,6 +35,10 @@ const en = {
     contactDesc:
       "A project, a collaboration or just an idea worth talking through. The inbox is open, and I answer.",
     notFoundTitle: "Lost the scent · Witty Wolf Design",
+    /* case-study <title> tail, and an optional sentence put in front of
+       the case summary in the meta description */
+    caseTitleTail: "Witty Wolf",
+    caseDescLead: "",
   },
   a11y: { skip: "Skip to content", brandHome: "Witty Wolf Design, home" },
   nav: {
@@ -61,6 +65,9 @@ const en = {
       { text: "pixels", strike: true },
       { text: " people using it are." },
     ] as Seg[],
+    /* optional plain-text line straight under the hero H1 (who, what,
+       where); rendered only when non-empty */
+    intro: "",
     lead: "I design products, then build them in real code. The second half keeps the first half honest.",
     answerBlock:
       "I'm Marco Ramos Steinfort, a product designer in Madrid who also writes the front-end code, so what you see designed is what ships. Recent work: Urbiqo, a rental marketplace I co-founded and built, and FLIZpay's merchant payments dashboard. New products start with research. Live ones start with an honest look at what's already there.",
@@ -216,6 +223,8 @@ const nl: typeof en = {
     contactDesc:
       "Een project, een samenwerking of gewoon een idee dat het bespreken waard is. De inbox staat open, en ik antwoord.",
     notFoundTitle: "Spoor kwijt · Witty Wolf Design",
+    caseTitleTail: "Witty Wolf",
+    caseDescLead: "",
   },
   a11y: { skip: "Direct naar de inhoud", brandHome: "Witty Wolf Design, home" },
   nav: {
@@ -242,6 +251,7 @@ const nl: typeof en = {
       { text: "pixels", strike: true },
       { text: " mensen die het gebruiken wel." },
     ] as Seg[],
+    intro: "",
     lead: "Ik ontwerp producten en bouw ze daarna in echte code. De tweede helft houdt de eerste helft eerlijk.",
     answerBlock:
       "Ik ben Marco Ramos Steinfort, product designer in Madrid, en ik schrijf ook de front-end code, dus wat je ziet ontworpen is ook wat er gebouwd wordt. Recent werk: Urbiqo, een verhuurplatform dat ik als co-founder heb opgezet en gebouwd, en het merchant-dashboard van FLIZpay. Nieuwe producten beginnen met research. Bestaande producten beginnen met een eerlijke blik op wat er al is.",
@@ -380,18 +390,23 @@ const nl: typeof en = {
 
 const es: typeof en = {
   meta: {
-    homeTitle: "Marco Ramos Steinfort · Product Designer · Witty Wolf Design",
+    /* Spanish titles and descriptions name the profession and the city
+       outright (Spanish searches are for "diseñador de producto ... Madrid") */
+    homeTitle: "Diseñador de producto UX/UI freelance en Madrid · Marco Ramos Steinfort",
     homeDesc:
-      "Product designer para productos que no necesitan manual. Sistemas claros, interfaces que dan calma, resultados reales. Desde Madrid.",
-    workTitle: "Trabajo · Witty Wolf Design",
-    workDesc: "Seis casos de Witty Wolf Design: el problema, lo que hice y lo que cambió.",
-    aboutTitle: "Sobre mí · Marco Ramos Steinfort · Witty Wolf Design",
+      "Marco Ramos Steinfort, diseñador de producto UX/UI freelance en Madrid. Research, interfaz, design systems y front-end para productos que no necesitan manual.",
+    workTitle: "Casos de diseño de producto UX/UI · Marco Ramos Steinfort, Madrid",
+    workDesc:
+      "Seis casos de Marco Ramos Steinfort, diseñador de producto UX/UI freelance en Madrid: el problema, lo que hice y lo que cambió.",
+    aboutTitle: "Sobre mí · Diseñador de producto UX/UI en Madrid · Marco Ramos Steinfort",
     aboutDesc:
-      "Dieciséis años en operaciones en un estudio de arquitectura en Ámsterdam, con diseño visual en paralelo. Reciclado en UX/UI, ahora diseña y construye en Madrid.",
-    contactTitle: "Contacto · Witty Wolf Design",
+      "Marco Ramos Steinfort, diseñador de producto UX/UI freelance en Madrid. Dieciséis años en operaciones en un estudio de arquitectura en Ámsterdam antes de pasarse al UX/UI.",
+    contactTitle: "Contacto · Diseñador de producto UX/UI freelance en Madrid · Marco Ramos Steinfort",
     contactDesc:
-      "Un proyecto, una colaboración o una idea a medio hacer que valga la pena comentar. El buzón está abierto, y contesto.",
-    notFoundTitle: "Rastro perdido · Witty Wolf Design",
+      "Contacta con Marco Ramos Steinfort, diseñador de producto UX/UI freelance en Madrid, para un proyecto, una colaboración o una idea a medio hacer. Contesto.",
+    notFoundTitle: "Rastro perdido · Marco Ramos Steinfort, diseñador de producto en Madrid",
+    caseTitleTail: "Marco Ramos Steinfort, diseñador de producto en Madrid",
+    caseDescLead: "Marco Ramos Steinfort, diseñador de producto UX/UI en Madrid.",
   },
   a11y: { skip: "Saltar al contenido", brandHome: "Witty Wolf Design, inicio" },
   nav: {
@@ -418,9 +433,10 @@ const es: typeof en = {
       { text: "pantallas", strike: true },
       { text: " personas que lo usan." },
     ] as Seg[],
+    intro: "Soy Marco Ramos Steinfort, diseñador de producto UX/UI freelance en Madrid: diseño productos digitales y los construyo en código.",
     lead: "Diseño productos y luego los construyo en código real. La segunda mitad mantiene honesta a la primera.",
     answerBlock:
-      "Soy Marco Ramos Steinfort, product designer en Madrid, y también escribo el código front-end, así que lo que ves diseñado es lo que se lanza. Trabajo reciente: Urbiqo, un marketplace de alquiler que cofundé y construí, y el panel de pagos para comercios de FLIZpay. Los productos nuevos empiezan con research. Los que ya están en marcha empiezan con una mirada honesta a lo que ya existe.",
+      "También escribo el código front-end, así que lo que ves diseñado es lo que se lanza. Trabajo reciente: Urbiqo, un marketplace de alquiler que cofundé y construí, y el panel de pagos para comercios de FLIZpay. Los productos nuevos empiezan con research. Los que ya están en marcha empiezan con una mirada honesta a lo que ya existe.",
     selectedWork: "Trabajo seleccionado",
     projects: "proyectos",
     approachNote: "La versión corta",
