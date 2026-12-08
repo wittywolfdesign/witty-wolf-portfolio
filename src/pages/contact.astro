@@ -46,10 +46,10 @@ const channels = [
         </div>
       </div>
 
-      <!-- Form posts to Web3Forms (no backend needed on static hosting).
+      {/* Form posts to Web3Forms (no backend needed on static hosting).
            Replace the access_key value below with the key Web3Forms emails you
            after you register marco@wittywolf.design at web3forms.com.
-           novalidate: validation is handled in the script for custom messages. -->
+           novalidate: validation is handled in the script for custom messages. */}
       <form
         class="form"
         data-reveal
@@ -67,7 +67,7 @@ const channels = [
         <input type="hidden" name="access_key" value="73807b61-7306-4d25-8a68-6313659e3f96" />
         <input type="hidden" name="subject" value="New enquiry via wittywolf.design" />
         <input type="hidden" name="from_name" value="wittywolf.design" />
-        <!-- honeypot: real people never see or fill this; bots do -->
+        {/* honeypot: real people never see or fill this; bots do */}
         <input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true" />
 
         <div class="field">
@@ -95,12 +95,12 @@ const channels = [
     </div>
   </section>
 
-  <!-- FAQ: native <details>/<summary>, collapsed by default but the full
+  {/* FAQ: native <details>/<summary>, collapsed by default but the full
        answer text ships in the server-rendered HTML regardless (view
        source, not just the rendered page) — no JS-built accordion, so a
        crawler reading raw HTML loses nothing. The FAQPage node in
        Schema.astro is built from this exact T.contact.faq array, so the
-       two can never say different things. -->
+       two can never say different things. */}
   <section class="section--tight" aria-labelledby="faq-heading">
     <div class="wrap">
       <h2 class="mono faq__label" id="faq-heading">{T.contact.faqLabel}</h2>

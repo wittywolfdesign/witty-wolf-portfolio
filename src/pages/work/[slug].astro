@@ -142,14 +142,14 @@ const article = {
 
 <Base title={baseTitle} description={metaDesc} schema={[article]} breadcrumbLabel={d.title} hidden={d.hidden}>
   {isShelly && <style set:html={sjFontCSS}></style>}
-  <!-- Case hero. Two accents, kept separate:
+  {/* Case hero. Two accents, kept separate:
        --case-accent is MY brand accent (var(--accent), theme-aware) and drives
        every FUNCTIONAL accent: hairlines, borders, the section index, hover and
        active. --brand-accent is the displayed PROJECT's own colour (d.accent)
        and is used only for that project's own brand marks on the page (the
        rubber-stamp logo, the skyline divider, the project-name accent word), so
        Urbiqo's skyline stays terracotta, EVVO's mark stays its own blue, etc.
-       d.accent also still drives the page-transition wash via data-accent. -->
+       d.accent also still drives the page-transition wash via data-accent. */}
   <article
     class:list={["case", { "case--fliz": isFliz, "case--shelly": isShelly }]}
     style={`--brand-accent:${d.accent}`}
@@ -159,14 +159,14 @@ const article = {
   >
     <header class="case-hero">
       <div class="wrap">
-        <!-- the brand mark as a faded rubber stamp behind the header -->
+        {/* the brand mark as a faded rubber stamp behind the header */}
         <div class="case-stamp" data-stamp aria-hidden="true">
           <svg class="case-stamp__art" viewBox={`0 0 ${W} ${H}`}>
             <defs>
               <filter id="stamp-fx" x="-8%" y="-12%" width="116%" height="124%">
-                <!-- speckled ink dropout, then a wobble so edges bite unevenly.
+                {/* speckled ink dropout, then a wobble so edges bite unevenly.
                      Dropout eased and wobble tightened so a harder press still
-                     reads crisp/inked, not eroded -->
+                     reads crisp/inked, not eroded */}
                 <feTurbulence type="fractalNoise" baseFrequency="0.38" numOctaves="2" seed="4" result="grain" />
                 <feColorMatrix in="grain" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 3.8 -0.6" result="grainA" />
                 <feComposite in="SourceGraphic" in2="grainA" operator="in" result="bitten" />
@@ -222,9 +222,9 @@ const article = {
       </div>
     </header>
 
-    <!-- "In short": problem + outcome, straight from front matter. Renders
+    {/* "In short": problem + outcome, straight from front matter. Renders
          only when BOTH are present (never falls back to summary) so a case
-         missing either simply skips this block. -->
+         missing either simply skips this block. */}
     {d.problem && d.outcome && (
       <section class="section--tight">
         <div class="wrap">
@@ -252,14 +252,14 @@ const article = {
     )}
 
     <section class="section--tight">
-      <!-- prose-wrap becomes a [rail | body] grid on desktop once the index
+      {/* prose-wrap becomes a [rail | body] grid on desktop once the index
            script boots (adds .case-has-index); with JS off it stays a plain
-           column and CaseIndex renders as an in-flow list of links -->
+           column and CaseIndex renders as an in-flow list of links */}
       <div class="wrap prose-wrap">
         <CaseIndex sections={sections} client={titleClient} baseTitle={baseTitle} />
         <div class="prose-body">
-          <!-- no data-reveal here: a page-length element never reaches the
-               observer's ratio threshold and would stay invisible -->
+          {/* no data-reveal here: a page-length element never reaches the
+               observer's ratio threshold and would stay invisible */}
           <div class="prose">
             <Content />
           </div>
@@ -273,7 +273,7 @@ const article = {
       </div>
     </section>
 
-    <!-- Next project -->
+    {/* Next project */}
     <a href={`${prefix}/work/${nextSlug}/`} class="nextcard dark" data-accent={next.data.accent}>
       <div class="wrap nextcard__inner">
         <span class="mono nextcard__label">{T.caseUi.nextCase}</span>

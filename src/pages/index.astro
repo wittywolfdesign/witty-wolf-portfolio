@@ -20,10 +20,10 @@ const approachLine = T.home.approachLine;
 
 <Base title={T.meta.homeTitle} description={T.meta.homeDesc}>
 <div class="home">
-  <!-- SCENT TRAIL: a thin amber path drawn in as you scroll. It runs behind
+  {/* SCENT TRAIL: a thin amber path drawn in as you scroll. It runs behind
        the content (every .wrap sits above it) so it ducks under text and
        re-emerges in the whitespace. Desktop only; with reduced motion (or no
-       JS) it renders complete and static. -->
+       JS) it renders complete and static. */}
   <svg
     class="trail"
     data-trail
@@ -44,7 +44,7 @@ const approachLine = T.home.approachLine;
     />
   </svg>
 
-  <!-- HERO -->
+  {/* HERO */}
   <section class="hero">
     <WolfMark />
     <div class="wrap hero__inner">
@@ -57,9 +57,9 @@ const approachLine = T.home.approachLine;
         <p class="hero__answer">{T.home.answerBlock}</p>
       </div>
     </div>
-    <!-- Hide the clean fallback lines, raster and grid field before first
+    {/* Hide the clean fallback lines, raster and grid field before first
          paint so nothing flashes before its reveal. Scripts show them once
-         ready; with reduced motion this never runs and all stay static. -->
+         ready; with reduced motion this never runs and all stay static. */}
     <script is:inline data-astro-rerun>
       if (!matchMedia("(prefers-reduced-motion: reduce)").matches) {
         document.querySelectorAll(".tw-fallback").forEach((el) => {
@@ -73,18 +73,18 @@ const approachLine = T.home.approachLine;
     </script>
   </section>
 
-  <!-- WORK: the shared numbered index, compact variant -->
+  {/* WORK: the shared numbered index, compact variant */}
   <section class="section--tight" id="work">
     <div class="wrap">
       <WorkIndex work={work} label={T.home.selectedWork} />
     </div>
   </section>
 
-  <!-- APPROACH -->
+  {/* APPROACH */}
   <section class="section approach">
     <div class="wrap approach__wrap">
-      <!-- notebook margin note: jotted label plus a curly amber arrow
-           pointing at the statement -->
+      {/* notebook margin note: jotted label plus a curly amber arrow
+           pointing at the statement */}
       <div class="approach__note mono" data-scribble aria-hidden="true">
         <h2 class="approach__note-label">{T.home.approachNote}</h2>
         <svg viewBox="0 0 120 84" fill="none" aria-hidden="true">

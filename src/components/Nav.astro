@@ -30,9 +30,9 @@ const switcher = locales.filter((l) => !onlyLocale || l === locale).map((l) => (
     </a>
 
     <nav class="nav__links mono" aria-label="Primary">
-      <!-- WORK carries the typewriter gag: on hover it types the locale's
+      {/* WORK carries the typewriter gag: on hover it types the locale's
            own "Attempts", strikes it through, and settles back. Overlay
-           only, no layout shift; the other links stay plain. -->
+           only, no layout shift; the other links stay plain. */}
       <a
         href={`${prefix}/work/`}
         class:list={["nav__link", "nav__link--gag", { "is-active": isActive(`${prefix}/work`) }]}
@@ -61,8 +61,8 @@ const switcher = locales.filter((l) => !onlyLocale || l === locale).map((l) => (
         aria-pressed="false"
         aria-label={T.nav.themeToDark}
       >{T.nav.themeDark}</button>
-      <!-- the locale switcher stays quiet: mono, no animation, the wit
-           lives elsewhere. Same page, different prefix. -->
+      {/* the locale switcher stays quiet: mono, no animation, the wit
+           lives elsewhere. Same page, different prefix. */}
       <span class="nav__langs" aria-label={T.nav.langLabel}>
         {switcher.map((s, i) => (
           <>

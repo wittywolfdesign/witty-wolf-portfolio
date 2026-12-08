@@ -253,7 +253,7 @@ Urbiqo's localisation was designed as a variable mode and shipped as one. The sa
 screens run in English and Spanish end to end.
 
 <figure class="fig fig--paper fig--duo">
-  <span class="fig__tile"><img src="/work/urbiqo/urbiqo-live-en.png" alt="The same Urbiqo listing, in English" loading="lazy" /></span>
+  <span class="fig__tile"><img src="/work/urbiqo/urbiqo-live-listing.png" alt="The same Urbiqo listing, in English" loading="lazy" /></span>
   <span class="fig__tile"><img src="/work/urbiqo/urbiqo-live-es.png" alt="The same Urbiqo listing, in Spanish" loading="lazy" /></span>
   <figcaption>The same listing, English and Spanish, one variable build.</figcaption>
 </figure>
