@@ -168,7 +168,7 @@ const en = {
     faq: [
       {
         q: "What can I hire you for?",
-        a: "Product design end to end: user research, interface design, design systems, and the front-end code to ship it. That has meant a two-sided rental marketplace, a merchant payments dashboard, an e-commerce redesign and a habit app. Client and freelance projects through Witty Wolf Design. Open to early-stage SaaS and marketplace roles, remote or Madrid.",
+        a: "Product design from the first question to live code: user research, interface design, design systems and the front end to ship it. So far that has meant a two-sided rental marketplace, a merchant payments dashboard, an e-commerce redesign and a habit app. If it has users and a screen, I am probably interested. Client and freelance projects through Witty Wolf Design. Open to early-stage SaaS and marketplace roles, remote or Madrid.",
       },
       {
         q: "Do you build as well as design?",
@@ -180,7 +180,7 @@ const en = {
       },
       {
         q: "How does working together start?",
-        a: "It depends on what already exists. For a new site or product, I start with research: understanding the people using it before touching a screen. If something's already live, I start by analysing what's there: what works, what doesn't, what can improve. If I'm joining a team with an existing design system or under a lead designer, my role is more modest, working within what's there, without losing a critical eye on the parts that don't hold up.",
+        a: "Preferably with a coffee and a good conversation. After that it depends on what already exists. For a new site or product, I start with research: getting to know the people who will use it before I touch a screen. If something is already live, I start with an honest look at what is there: what works, what doesn't and what could be better. If I join a team with its own design system or a lead designer, I work within what is there and still speak up when something doesn't hold up.",
       },
       {
         q: "Do you use AI in your work?",
@@ -355,7 +355,7 @@ const nl: typeof en = {
     faq: [
       {
         q: "Waarvoor kan ik je inhuren?",
-        a: "Product design van begin tot eind: research, interfaceontwerp, design systems, en de front-end code om het te lanceren. Dat was tot nu toe een two-sided verhuurplatform, een merchant-dashboard voor betalingen, een e-commerce herontwerp en een habit-app. Klant- en freelanceprojecten via Witty Wolf Design. Open voor early-stage SaaS- en marketplace-rollen, remote of in Madrid.",
+        a: "Product design van de eerste vraag tot live code: gebruikersonderzoek, interface design, design systems en de front-end om het te lanceren. Tot nu toe was dat een tweezijdige huurmarktplaats, een betaaldashboard voor merchants, een e-commerce-redesign en een habit-app. Heeft het gebruikers en een scherm, dan ben ik waarschijnlijk geïnteresseerd. Klant- en freelanceprojecten via Witty Wolf Design. Open voor rollen bij early-stage SaaS en marktplaatsen, remote of in Madrid.",
       },
       {
         q: "Bouw je het ook, naast het ontwerpen?",
@@ -367,7 +367,7 @@ const nl: typeof en = {
       },
       {
         q: "Hoe begint een samenwerking?",
-        a: "Dat hangt af van wat er al is. Voor een nieuwe site of product begin ik met research: eerst begrijpen wie het gaat gebruiken, voordat er een scherm wordt aangeraakt. Staat er al iets live, dan begin ik met analyseren wat er is: wat werkt, wat niet, wat beter kan. Sluit ik aan bij een team met een bestaand design system of onder een lead designer, dan is mijn rol bescheidener: werken binnen wat er is, zonder de kritische blik te verliezen op de onderdelen die niet overeind blijven.",
+        a: "Het liefst met een kop koffie en een goed gesprek. Daarna hangt het af van wat er al is. Bij een nieuwe site of een nieuw product begin ik met onderzoek: de mensen leren kennen die het gaan gebruiken, voordat ik een scherm aanraak. Staat er al iets live, dan begin ik met een eerlijke blik op wat er is: wat werkt, wat niet en wat beter kan. Kom ik in een team met een eigen design system of een lead designer, dan werk ik binnen wat er is en zeg ik het nog steeds als iets niet klopt.",
       },
       {
         q: "Gebruik je AI in je werk?",
@@ -543,7 +543,7 @@ const es: typeof en = {
     faq: [
       {
         q: "¿Para qué puedo contratarte?",
-        a: "Product design de principio a fin: research, diseño de interfaz, design systems y el código front-end para lanzarlo. Hasta ahora eso ha sido un marketplace de alquiler two-sided, un panel de pagos para comercios, un rediseño de e-commerce y una app de hábitos. Proyectos de cliente y freelance a través de Witty Wolf Design. Abierto a puestos en SaaS o marketplaces en fase inicial, en remoto o en Madrid.",
+        a: "Diseño de producto desde la primera pregunta hasta el código en vivo: investigación de usuarios, diseño de interfaces, design systems y el front-end para lanzarlo. Hasta ahora eso ha sido un marketplace de alquiler de dos lados, un panel de pagos para comercios, un rediseño de e-commerce y una app de hábitos. Si tiene usuarios y una pantalla, probablemente me interesa. Proyectos de clientes y freelance a través de Witty Wolf Design. Abierto a roles en SaaS y marketplaces en fase temprana, en remoto o en Madrid.",
       },
       {
         q: "¿Diseñas o también construyes?",
@@ -555,7 +555,7 @@ const es: typeof en = {
       },
       {
         q: "¿Cómo empieza una colaboración?",
-        a: "Depende de lo que ya exista. Para una web o producto nuevo, empiezo por research: entender a quién lo va a usar antes de tocar una pantalla. Si ya hay algo en marcha, empiezo analizando lo que hay: qué funciona, qué no, qué se puede mejorar. Si me uno a un equipo con un design system ya existente o bajo un lead designer, mi papel es más modesto: trabajar dentro de lo que ya hay, sin perder el ojo crítico sobre las partes que no aguantan.",
+        a: "A ser posible, con un café y una buena conversación. Después depende de lo que ya exista. Para una web o un producto nuevo, empiezo investigando: conocer a las personas que lo van a usar antes de tocar una pantalla. Si ya hay algo en línea, empiezo con una mirada honesta a lo que hay: qué funciona, qué no y qué se puede mejorar. Si me sumo a un equipo con su propio design system o un lead designer, trabajo dentro de lo que hay y aun así lo digo cuando algo no se sostiene.",
       },
       {
         q: "¿Usas IA en tu trabajo?",
