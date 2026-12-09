@@ -63,9 +63,9 @@ const en = {
   },
   home: {
     heroLine: [
-      { text: "Your product isn’t the point. The " },
-      { text: "pixels", strike: true },
-      { text: " people using it are." },
+      { text: "If a product needs a manual, the " },
+      { text: "user", strike: true },
+      { text: " designer missed the point." },
     ] as Seg[],
     /* optional plain-text line straight under the hero H1 (who, what,
        where); rendered only when non-empty */
@@ -168,23 +168,39 @@ const en = {
     faq: [
       {
         q: "What can I hire you for?",
-        a: "Product design from the first question to live code: user research, interface design, design systems and the front end to ship it. So far that has meant a two-sided rental marketplace, a merchant payments dashboard, an e-commerce redesign and a habit app. If it has users and a screen, I am probably interested. Client and freelance projects through Witty Wolf Design. Open to early-stage SaaS and marketplace roles, remote or Madrid.",
+        a: "Product design from the first question to live code: user research, interface design, design systems and the front end to ship it. Brand identity and social media too, when a product needs a face to go with it. All of it or just one part, both work. If it has users and a screen, I am probably interested. Client and freelance projects through Witty Wolf Design. Open to early-stage SaaS and marketplace roles, remote or Madrid.",
       },
       {
-        q: "Do you build as well as design?",
-        a: "Yes, that is how I work, this site included. AI writes most of the code, I direct and review it. That means no handoff document and no back-and-forth: what I design is what ships. Once it is live, I keep refining it on the real page. Movement, timing and real content are things Figma can only suggest in a prototype. In the browser I can get them right.",
+        q: "What makes you different from other product designers?",
+        a: "I design and build, so nothing gets lost between a design file and the code. I start with research, because most products go wrong on the question, not on the pixels. And I spent more than a decade at an architecture firm doing visual design and running operations, so I know how a business runs, not only how a screen looks.",
       },
       {
-        q: "Where are you based, and which languages do you work in?",
-        a: "Madrid, Spain. My working languages are English and Dutch. German sits at a solid B1, useful in a working conversation but not yet independent. Spanish is A2 and climbing: enough for the neighbourhood, not yet for running a design review. The site is published in English, Dutch and Spanish.",
+        q: "What do you believe good design is?",
+        a: "Structure that lets a product explain itself in seconds, in plain language, no manual needed. It starts with the people using it, not with the product. Making it look good comes after making it work. It does come, I am still a designer.",
+      },
+      {
+        q: "What does it cost?",
+        a: "It depends on what you need. I work on a day rate or a fixed price per project, whichever suits the job. A fixed price needs a clear scope, so that is where we start. Send me a short description and you get an honest estimate back. No surprises, apart from the good kind.",
       },
       {
         q: "How does working together start?",
         a: "Preferably with a coffee and a good conversation. After that it depends on what already exists. For a new site or product, I start with research: getting to know the people who will use it before I touch a screen. If something is already live, I start with an honest look at what is there: what works, what doesn't and what could be better. If I join a team with its own design system or a lead designer, I work within what is there and still speak up when something doesn't hold up.",
       },
       {
+        q: "What happens after launch?",
+        a: "I keep refining it once it is live, with ongoing maintenance and support. If you would rather run it yourself, I set it up in a CMS, hand everything over and stay available. Either way, you are not left alone with it.",
+      },
+      {
+        q: "Do you build as well as design?",
+        a: "Yes, that is how I work, this site included. AI writes most of the code, I direct and review it. That means no handoff document and no back-and-forth: what I design is what ships. Once it is live, I keep refining it on the real page. Movement, timing and real content are things Figma can only suggest in a prototype. In the browser I can get them right.",
+      },
+      {
         q: "Do you use AI in your work?",
         a: "Yes, every day. In research it now does a large part of the legwork: transcribing interviews, sorting what people said, comparing competitors and drafting first findings. What it cannot do is decide which questions are worth asking, notice what someone leaves unsaid or stand behind the result. That part is mine. I value research as much as ever, because a product built on the wrong question is wrong very efficiently.",
+      },
+      {
+        q: "Where are you based, and which languages do you work in?",
+        a: "Madrid, Spain. My working languages are English and Dutch. German sits at a solid B1, useful in a working conversation but not yet independent. Spanish is A2 and climbing: enough for the neighbourhood, not yet for running a design review. The site is published in English, Dutch and Spanish.",
       },
     ],
   },
@@ -255,9 +271,9 @@ const nl: typeof en = {
   },
   home: {
     heroLine: [
-      { text: "Je product is het punt niet. De " },
-      { text: "pixels", strike: true },
-      { text: " mensen die het gebruiken wel." },
+      { text: "Heeft een product een handleiding nodig, dan heeft de " },
+      { text: "gebruiker", strike: true },
+      { text: " designer het niet begrepen." },
     ] as Seg[],
     intro: "",
     lead: "Ik ontwerp producten en bouw ze daarna in echte code. De tweede helft houdt de eerste helft eerlijk.",
@@ -355,23 +371,39 @@ const nl: typeof en = {
     faq: [
       {
         q: "Waarvoor kan ik je inhuren?",
-        a: "Product design van de eerste vraag tot live code: gebruikersonderzoek, interface design, design systems en de front-end om het te lanceren. Tot nu toe was dat een tweezijdige huurmarktplaats, een betaaldashboard voor merchants, een e-commerce-redesign en een habit-app. Heeft het gebruikers en een scherm, dan ben ik waarschijnlijk geïnteresseerd. Klant- en freelanceprojecten via Witty Wolf Design. Open voor rollen bij early-stage SaaS en marktplaatsen, remote of in Madrid.",
+        a: "Product design van de eerste vraag tot live code: gebruikersonderzoek, interface design, design systems en de front-end om het te lanceren. Ook huisstijl en social media, als een product er een gezicht bij nodig heeft. Alles of één onderdeel, het kan allebei. Heeft het gebruikers en een scherm, dan ben ik waarschijnlijk geïnteresseerd. Klant- en freelanceprojecten via Witty Wolf Design. Open voor rollen bij early-stage SaaS en marktplaatsen, remote of in Madrid.",
       },
       {
-        q: "Bouw je het ook, naast het ontwerpen?",
-        a: "Ja, zo werk ik, ook aan deze site. AI schrijft het grootste deel van de code, ik stuur en controleer. Dat betekent geen overdrachtsdocument en geen heen-en-weer: wat ik ontwerp, gaat live. Zodra het live staat, blijf ik het verfijnen op de echte pagina. Beweging, timing en echte inhoud kan Figma alleen suggereren in een prototype. In de browser krijg ik ze goed.",
+        q: "Wat maakt jou anders dan andere product designers?",
+        a: "Ik ontwerp en bouw, dus er gaat niets verloren tussen een ontwerpbestand en de code. Ik begin met onderzoek, want de meeste producten gaan mis op de vraag, niet op de pixels. En ik heb meer dan tien jaar bij een architectenbureau gewerkt, met visueel ontwerp en operations, dus ik weet hoe een bedrijf draait en niet alleen hoe een scherm eruitziet.",
       },
       {
-        q: "Waar zit je, en in welke talen werk je?",
-        a: "Madrid, Spanje. Mijn werktalen zijn Engels en Nederlands. Duits zit op een stevige B1, genoeg voor een werkgesprek maar nog niet zelfstandig. Spaans zit op A2 en groeit: genoeg voor de buurtwinkel, nog niet voor een design review. Deze site staat in het Engels, Nederlands en Spaans.",
+        q: "Wat is goed design volgens jou?",
+        a: "Structuur waardoor een product zichzelf in een paar seconden uitlegt, in gewone taal, zonder handleiding. Het begint bij de mensen die het gebruiken, niet bij het product. Mooi maken komt na werkend maken. Het komt wel, ik blijf een designer.",
+      },
+      {
+        q: "Wat kost het?",
+        a: "Dat hangt af van wat je nodig hebt. Ik werk met een dagtarief of een vaste prijs per project, wat het beste bij de klus past. Een vaste prijs vraagt om een duidelijke scope, dus daar beginnen we. Stuur me een korte omschrijving en je krijgt een eerlijke schatting terug. Geen verrassingen, behalve de leuke.",
       },
       {
         q: "Hoe begint een samenwerking?",
         a: "Het liefst met een kop koffie en een goed gesprek. Daarna hangt het af van wat er al is. Bij een nieuwe site of een nieuw product begin ik met onderzoek: de mensen leren kennen die het gaan gebruiken, voordat ik een scherm aanraak. Staat er al iets live, dan begin ik met een eerlijke blik op wat er is: wat werkt, wat niet en wat beter kan. Kom ik in een team met een eigen design system of een lead designer, dan werk ik binnen wat er is en zeg ik het nog steeds als iets niet klopt.",
       },
       {
+        q: "Wat gebeurt er na de lancering?",
+        a: "Ik blijf het verfijnen als het live staat, met doorlopend onderhoud en support. Beheer je het liever zelf, dan zet ik het in een CMS, draag ik alles over en blijf ik beschikbaar. Hoe dan ook, je staat er niet alleen voor.",
+      },
+      {
+        q: "Bouw je het ook, naast het ontwerpen?",
+        a: "Ja, zo werk ik, ook aan deze site. AI schrijft het grootste deel van de code, ik stuur en controleer. Dat betekent geen overdrachtsdocument en geen heen-en-weer: wat ik ontwerp, gaat live. Zodra het live staat, blijf ik het verfijnen op de echte pagina. Beweging, timing en echte inhoud kan Figma alleen suggereren in een prototype. In de browser krijg ik ze goed.",
+      },
+      {
         q: "Gebruik je AI in je werk?",
         a: "Ja, elke dag. In onderzoek doet het nu een groot deel van het voorwerk: interviews uitschrijven, ordenen wat mensen zeiden, concurrenten vergelijken en eerste bevindingen opstellen. Wat het niet kan, is bepalen welke vragen het stellen waard zijn, merken wat iemand niet zegt of instaan voor het resultaat. Dat deel is van mij. Ik hecht net zoveel waarde aan onderzoek als altijd, want een product dat op de verkeerde vraag is gebouwd, is heel efficiënt verkeerd.",
+      },
+      {
+        q: "Waar zit je, en in welke talen werk je?",
+        a: "Madrid, Spanje. Mijn werktalen zijn Engels en Nederlands. Duits zit op een stevige B1, genoeg voor een werkgesprek maar nog niet zelfstandig. Spaans zit op A2 en groeit: genoeg voor de buurtwinkel, nog niet voor een design review. Deze site staat in het Engels, Nederlands en Spaans.",
       },
     ],
   },
@@ -443,9 +475,9 @@ const es: typeof en = {
   },
   home: {
     heroLine: [
-      { text: "Tu producto no es el punto. El punto son las " },
-      { text: "pantallas", strike: true },
-      { text: " personas que lo usan." },
+      { text: "Si un producto necesita un manual, es el " },
+      { text: "usuario", strike: true },
+      { text: " diseñador quien no lo ha entendido." },
     ] as Seg[],
     intro: "Soy Marco Ramos Steinfort, diseñador de producto UX/UI freelance en Madrid: diseño productos digitales y los construyo en código.",
     lead: "Diseño productos y luego los construyo en código real. La segunda mitad mantiene honesta a la primera.",
@@ -543,23 +575,39 @@ const es: typeof en = {
     faq: [
       {
         q: "¿Para qué puedo contratarte?",
-        a: "Diseño de producto desde la primera pregunta hasta el código en vivo: investigación de usuarios, diseño de interfaces, design systems y el front-end para lanzarlo. Hasta ahora eso ha sido un marketplace de alquiler de dos lados, un panel de pagos para comercios, un rediseño de e-commerce y una app de hábitos. Si tiene usuarios y una pantalla, probablemente me interesa. Proyectos de clientes y freelance a través de Witty Wolf Design. Abierto a roles en SaaS y marketplaces en fase temprana, en remoto o en Madrid.",
+        a: "Diseño de producto desde la primera pregunta hasta el código en vivo: investigación de usuarios, diseño de interfaces, design systems y el front-end para lanzarlo. También identidad de marca y redes sociales, cuando un producto necesita una cara que lo acompañe. Todo o solo una parte, las dos opciones valen. Si tiene usuarios y una pantalla, probablemente me interesa. Proyectos de clientes y freelance a través de Witty Wolf Design. Abierto a roles en SaaS y marketplaces en fase temprana, en remoto o en Madrid.",
       },
       {
-        q: "¿Diseñas o también construyes?",
-        a: "Sí, así trabajo, también en esta web. La IA escribe la mayor parte del código, yo lo dirijo y lo reviso. Eso significa cero documentos de traspaso y cero idas y vueltas: lo que diseño es lo que se lanza. Una vez en línea, lo sigo afinando en la página real. Movimiento, ritmo y contenido real son cosas que Figma solo puede insinuar en un prototipo. En el navegador puedo dejarlas bien.",
+        q: "¿Qué te diferencia de otros diseñadores de producto?",
+        a: "Diseño y construyo, así que nada se pierde entre el archivo de diseño y el código. Empiezo investigando, porque la mayoría de los productos fallan en la pregunta, no en los píxeles. Y pasé más de una década en un estudio de arquitectura, entre diseño visual y operaciones, así que sé cómo funciona una empresa y no solo cómo se ve una pantalla.",
       },
       {
-        q: "¿Dónde estás, y en qué idiomas trabajas?",
-        a: "Madrid, España. Mis idiomas de trabajo son inglés y neerlandés. El alemán lo tengo en un B1 sólido, suficiente para una conversación de trabajo pero todavía no independiente. El español está en A2 y va mejorando: me sirve para el barrio, todavía no para llevar una design review. La web está publicada en inglés, neerlandés y español.",
+        q: "¿Qué es para ti el buen diseño?",
+        a: "Estructura que permite que un producto se explique solo en segundos, en lenguaje llano y sin manual. Empieza por las personas que lo usan, no por el producto. Que se vea bien viene después de que funcione. Pero viene, sigo siendo diseñador.",
+      },
+      {
+        q: "¿Cuánto cuesta?",
+        a: "Depende de lo que necesites. Trabajo con tarifa diaria o con precio cerrado por proyecto, lo que mejor encaje. Un precio cerrado necesita un alcance claro, así que empezamos por ahí. Mándame una descripción breve y te devuelvo una estimación honesta. Sin sorpresas, salvo las buenas.",
       },
       {
         q: "¿Cómo empieza una colaboración?",
         a: "A ser posible, con un café y una buena conversación. Después depende de lo que ya exista. Para una web o un producto nuevo, empiezo investigando: conocer a las personas que lo van a usar antes de tocar una pantalla. Si ya hay algo en línea, empiezo con una mirada honesta a lo que hay: qué funciona, qué no y qué se puede mejorar. Si me sumo a un equipo con su propio design system o un lead designer, trabajo dentro de lo que hay y aun así lo digo cuando algo no se sostiene.",
       },
       {
+        q: "¿Qué pasa después del lanzamiento?",
+        a: "Lo sigo afinando una vez en línea, con mantenimiento y soporte continuos. Si prefieres gestionarlo tú, lo monto en un CMS, te lo entrego todo y sigo disponible. En cualquier caso, no te quedas solo con ello.",
+      },
+      {
+        q: "¿Diseñas o también construyes?",
+        a: "Sí, así trabajo, también en esta web. La IA escribe la mayor parte del código, yo lo dirijo y lo reviso. Eso significa cero documentos de traspaso y cero idas y vueltas: lo que diseño es lo que se lanza. Una vez en línea, lo sigo afinando en la página real. Movimiento, ritmo y contenido real son cosas que Figma solo puede insinuar en un prototipo. En el navegador puedo dejarlas bien.",
+      },
+      {
         q: "¿Usas IA en tu trabajo?",
         a: "Sí, todos los días. En la investigación ya hace buena parte del trabajo de base: transcribir entrevistas, ordenar lo que dice la gente, comparar competidores y redactar los primeros hallazgos. Lo que no puede hacer es decidir qué preguntas vale la pena hacer, notar lo que alguien no dice o responder por el resultado. Esa parte es mía. Valoro la investigación tanto como siempre, porque un producto construido sobre la pregunta equivocada se equivoca con mucha eficiencia.",
+      },
+      {
+        q: "¿Dónde estás, y en qué idiomas trabajas?",
+        a: "Madrid, España. Mis idiomas de trabajo son inglés y neerlandés. El alemán lo tengo en un B1 sólido, suficiente para una conversación de trabajo pero todavía no independiente. El español está en A2 y va mejorando: me sirve para el barrio, todavía no para llevar una design review. La web está publicada en inglés, neerlandés y español.",
       },
     ],
   },

@@ -95,6 +95,8 @@ from GitHub Desktop; local sessions have no push credentials.
   WhatsApp as small links under it.
 - 9 December 2026: FAQ answers on hiring and on how working together starts
   rewritten with a lighter tone, EN, NL and ES.
+- 10 December 2026: new hero line (manual, user struck for designer) and FAQ
+  extended to nine questions, EN, NL and ES.
 
 ## Open items, as last recorded in the log
 Not all of these were re-checked on 8 December 2026; see the log section
