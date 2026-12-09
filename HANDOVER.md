@@ -91,6 +91,8 @@ from GitHub Desktop; local sessions have no push credentials.
   a fifth FAQ on AI, in EN, NL and ES.
 - 9 December 2026: Phone nav: menu button below 640px with links, theme and
   language in a drop-down panel; wolf mark no longer squashes.
+- 9 December 2026: contact list shows the Dutch number once, with Signal and
+  WhatsApp as small links under it.
 
 ## Open items, as last recorded in the log
 Not all of these were re-checked on 8 December 2026; see the log section
