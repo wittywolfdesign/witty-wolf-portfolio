@@ -80,7 +80,7 @@ const en = {
       { text: "." },
     ] as Seg[],
     approachBody:
-      "I design products people understand without reading a manual. Clear systems, simple language and interfaces that feel calm instead of overwhelming. I use AI every day but keep my pencils close. The direction has to come from me.",
+      "I design products people understand without reading a manual. Clear systems, simple language and interfaces that feel calm instead of overwhelming.",
     moreAboutMe: "More about me",
   },
   work: {
@@ -125,7 +125,7 @@ const en = {
     long: [
       "I started in visual design and stayed comfortable there for years. Then I noticed the work I cared about was never how things looked, it was why they didn’t work. So I retrained in UX/UI, moved from Amsterdam to Madrid and started again on purpose. These days I am developing like I never have before, building the products I design in real code and finding out within hours which of my own decisions survive contact with a browser.",
       "The path was not straight. I sold vintage clothes at Waterlooplein while studying business, spent years at an architecture firm where my role kept drifting toward design, then made it official. That detour is the point: I think in systems because I have run them, not because a course told me to.",
-      "And yes, I use AI every day. Mostly to argue with it. It types fast and thinks average, so the direction has to come from me or what comes back is confident, generic and beige. Fighting that is half the craft now. The other half is what it buys me time for: product logic, accessibility and interfaces that feel calm instead of overwhelming.",
+      "And yes, I use AI every day, where it saves time: variations, routine code and the checks I would skip by hand. The taste stays mine. I still browse the best websites I can find and collect images that inspire me, because that is where a personal touch comes from, and you notice quickly when it is missing. Knowing which screen should exist, and for whom, takes someone who listens first. That part stays with me, and so does the responsibility for the result.",
       "Almost three years into UX/UI, and nobody has to hold my hand. Urbiqo started as a napkin idea; I turned it into a defined product, a design system and the code now running on staging, as co-founder, designer and developer. At FLIZpay I walked into the overhaul of their merchant dashboard and owned much of the early work that set up the project, pulling context from engineering, business and design into clear, shippable decisions.",
     ],
     seeWork: "See my work",
@@ -170,7 +170,7 @@ const en = {
       },
       {
         q: "Do you build as well as design?",
-        a: "Yes. I designed Urbiqo and then built it on Next.js myself, and the site you are reading is an Astro build I directed and shipped the same way. One person doing both means no handoff, no back-and-forth between a designer's file and a developer's interpretation of it. What you see designed is what ships, and it usually ships faster. Not every project needs it, but when it helps, the design does not stop at a handover file.",
+        a: "Yes, that is how I work, this site included. AI writes most of the code, I direct and review it. That means no handoff document and no back-and-forth: what I design is what ships. Once it is live, I keep refining it on the real page. Movement, timing and real content are things Figma can only suggest in a prototype. In the browser I can get them right.",
       },
       {
         q: "Where are you based, and which languages do you work in?",
@@ -179,6 +179,10 @@ const en = {
       {
         q: "How does working together start?",
         a: "It depends on what already exists. For a new site or product, I start with research: understanding the people using it before touching a screen. If something's already live, I start by analysing what's there: what works, what doesn't, what can improve. If I'm joining a team with an existing design system or under a lead designer, my role is more modest, working within what's there, without losing a critical eye on the parts that don't hold up.",
+      },
+      {
+        q: "Do you use AI in your work?",
+        a: "Yes, every day. In research it now does a large part of the legwork: transcribing interviews, sorting what people said, comparing competitors and drafting first findings. What it cannot do is decide which questions are worth asking, notice what someone leaves unsaid or stand behind the result. That part is mine. I value research as much as ever, because a product built on the wrong question is wrong very efficiently.",
       },
     ],
   },
@@ -264,7 +268,7 @@ const nl: typeof en = {
       { text: "." },
     ] as Seg[],
     approachBody:
-      "Ik ontwerp producten die mensen begrijpen zonder een handleiding te lezen. Heldere systemen, simpele taal en interfaces die rust geven in plaats van overweldigen. Ik gebruik AI elke dag, maar mijn potloden liggen binnen handbereik. De richting moet van mij komen.",
+      "Ik ontwerp producten die mensen begrijpen zonder een handleiding te lezen. Heldere systemen, simpele taal en interfaces die rust geven in plaats van overweldigen.",
     moreAboutMe: "Meer over mij",
   },
   work: {
@@ -309,7 +313,7 @@ const nl: typeof en = {
     long: [
       "Ik begon in visueel ontwerp en bleef daar jaren comfortabel hangen. Tot ik doorhad dat het werk waar ik om gaf nooit ging over hoe iets eruitzag, maar over waarom het niet werkte. Dus ik schoolde me om naar UX/UI, verhuisde van Amsterdam naar Madrid en begon opnieuw, expres. Inmiddels ontwikkel ik meer dan ooit: ik bouw de producten die ik ontwerp in echte code en ontdek binnen een paar uur welke van mijn eigen beslissingen contact met een browser overleven.",
       "De route was niet recht. Ik verkocht vintage kleding op het Waterlooplein terwijl ik bedrijfskunde studeerde, werkte jaren bij een architectenbureau waar mijn rol steeds verder richting ontwerp schoof, en maakte het toen officieel. Die omweg is precies het punt: ik denk in systemen omdat ik ze zelf heb gerund, niet omdat een cursus het me vertelde.",
-      "En ja, ik gebruik AI elke dag. Vooral om ermee in discussie te gaan. Het typt snel en denkt middelmatig, dus de richting moet van mij komen, anders komt er iets terug dat zelfverzekerd, generiek en beige is. Daartegen vechten is inmiddels het halve vak. De andere helft is wat het me aan tijd oplevert: productlogica, toegankelijkheid en interfaces die rust geven in plaats van overweldigen.",
+      "En ja, ik gebruik AI elke dag, waar het tijd bespaart: varianten, routinecode en de controles die ik met de hand zou overslaan. De smaak blijft van mij. Ik blader nog steeds door de beste websites die ik kan vinden en verzamel beelden die me inspireren, want daar komt een persoonlijke touch vandaan, en je merkt snel wanneer die ontbreekt. Weten welk scherm er moet komen, en voor wie, vraagt iemand die eerst luistert. Dat deel blijft bij mij, net als de verantwoordelijkheid voor het resultaat.",
       "Bijna drie jaar in UX/UI, en niemand hoeft mijn hand vast te houden. Urbiqo begon als een idee op een servet; ik maakte er een gedefinieerd product van, een design system en de code die nu op staging draait, als co-founder, ontwerper en developer. Bij FLIZpay stapte ik in de vernieuwing van hun merchant-dashboard en droeg ik veel van het vroege werk dat het project neerzette, door context uit engineering, business en design samen te brengen tot heldere, bouwbare beslissingen.",
     ],
     seeWork: "Bekijk mijn werk",
@@ -351,7 +355,7 @@ const nl: typeof en = {
       },
       {
         q: "Bouw je het ook, naast het ontwerpen?",
-        a: "Ja. Ik ontwierp Urbiqo en bouwde het daarna zelf op Next.js, en de site die je nu leest is een Astro-build die ik op dezelfde manier heb geleid en gelanceerd. Eén persoon die beide doet betekent geen overdracht, geen heen-en-weer tussen het bestand van een designer en de interpretatie van een developer. Wat je ziet ontworpen is ook wat er gebouwd wordt, en dat gaat meestal sneller. Niet elk project heeft dat nodig, maar waar het helpt, stopt het ontwerp niet bij een overdrachtsdocument.",
+        a: "Ja, zo werk ik, ook aan deze site. AI schrijft het grootste deel van de code, ik stuur en controleer. Dat betekent geen overdrachtsdocument en geen heen-en-weer: wat ik ontwerp, gaat live. Zodra het live staat, blijf ik het verfijnen op de echte pagina. Beweging, timing en echte inhoud kan Figma alleen suggereren in een prototype. In de browser krijg ik ze goed.",
       },
       {
         q: "Waar zit je, en in welke talen werk je?",
@@ -360,6 +364,10 @@ const nl: typeof en = {
       {
         q: "Hoe begint een samenwerking?",
         a: "Dat hangt af van wat er al is. Voor een nieuwe site of product begin ik met research: eerst begrijpen wie het gaat gebruiken, voordat er een scherm wordt aangeraakt. Staat er al iets live, dan begin ik met analyseren wat er is: wat werkt, wat niet, wat beter kan. Sluit ik aan bij een team met een bestaand design system of onder een lead designer, dan is mijn rol bescheidener: werken binnen wat er is, zonder de kritische blik te verliezen op de onderdelen die niet overeind blijven.",
+      },
+      {
+        q: "Gebruik je AI in je werk?",
+        a: "Ja, elke dag. In onderzoek doet het nu een groot deel van het voorwerk: interviews uitschrijven, ordenen wat mensen zeiden, concurrenten vergelijken en eerste bevindingen opstellen. Wat het niet kan, is bepalen welke vragen het stellen waard zijn, merken wat iemand niet zegt of instaan voor het resultaat. Dat deel is van mij. Ik hecht net zoveel waarde aan onderzoek als altijd, want een product dat op de verkeerde vraag is gebouwd, is heel efficiënt verkeerd.",
       },
     ],
   },
@@ -446,7 +454,7 @@ const es: typeof en = {
       { text: "." },
     ] as Seg[],
     approachBody:
-      "Diseño productos que la gente entiende sin leer un manual. Sistemas claros, lenguaje simple e interfaces que dan calma en vez de agobiar. Uso IA todos los días, pero con los lápices a mano. La dirección tiene que salir de mí.",
+      "Diseño productos que la gente entiende sin leer un manual. Sistemas claros, lenguaje simple e interfaces que dan calma en vez de agobiar.",
     moreAboutMe: "Más sobre mí",
   },
   work: {
@@ -491,7 +499,7 @@ const es: typeof en = {
     long: [
       "Empecé en diseño visual y me quedé años en esa zona cómoda. Hasta que noté que el trabajo que me importaba nunca era cómo se veían las cosas, sino por qué no funcionaban. Así que me reciclé en UX/UI, me mudé de Ámsterdam a Madrid y empecé de nuevo, a propósito. Ahora desarrollo como nunca: construyo en código real los productos que diseño y descubro en horas cuáles de mis propias decisiones sobreviven al contacto con un navegador.",
       "El camino no fue recto. Vendí ropa vintage en el Waterlooplein mientras estudiaba empresariales, pasé años en un estudio de arquitectura donde mi rol se iba deslizando hacia el diseño, y luego lo hice oficial. Ese desvío es el punto: pienso en sistemas porque los he llevado, no porque me lo dijera un curso.",
-      "Y sí, uso IA todos los días. Sobre todo para discutir con ella. Teclea rápido y piensa regular, así que la dirección tiene que salir de mí o lo que vuelve es seguro de sí mismo, genérico y beige. Pelear contra eso ya es la mitad del oficio. La otra mitad es el tiempo que me compra: lógica de producto, accesibilidad e interfaces que dan calma en vez de agobiar.",
+      "Y sí, uso IA todos los días, donde ahorra tiempo: variantes, código rutinario y las comprobaciones que a mano me saltaría. El gusto sigue siendo mío. Sigo recorriendo las mejores webs que encuentro y guardando imágenes que me inspiran, porque de ahí sale el toque personal, y se nota enseguida cuando falta. Saber qué pantalla debe existir, y para quién, requiere a alguien que escuche primero. Esa parte me la quedo yo, igual que la responsabilidad del resultado.",
       "Casi tres años en UX/UI, y nadie tiene que llevarme de la mano. Urbiqo empezó como una idea en una servilleta; la convertí en un producto definido, un design system y el código que ahora corre en staging, como co-founder, diseñador y developer. En FLIZpay entré en la renovación de su panel para comercios y llevé buena parte del trabajo inicial que montó el proyecto, juntando contexto de ingeniería, negocio y diseño en decisiones claras y construibles.",
     ],
     seeWork: "Ver mi trabajo",
@@ -533,7 +541,7 @@ const es: typeof en = {
       },
       {
         q: "¿Diseñas o también construyes?",
-        a: "Las dos cosas. Diseñé Urbiqo y luego lo construí yo mismo en Next.js, y la web que estás leyendo es un build en Astro que dirigí y lancé de la misma manera. Que una sola persona haga las dos cosas significa cero traspasos, cero ida y vuelta entre el archivo de un diseñador y la interpretación de un developer. Lo que ves diseñado es lo que se lanza, y normalmente se lanza más rápido. No todos los proyectos lo necesitan, pero cuando ayuda, el diseño no se queda en un documento de traspaso.",
+        a: "Sí, así trabajo, también en esta web. La IA escribe la mayor parte del código, yo lo dirijo y lo reviso. Eso significa cero documentos de traspaso y cero idas y vueltas: lo que diseño es lo que se lanza. Una vez en línea, lo sigo afinando en la página real. Movimiento, ritmo y contenido real son cosas que Figma solo puede insinuar en un prototipo. En el navegador puedo dejarlas bien.",
       },
       {
         q: "¿Dónde estás, y en qué idiomas trabajas?",
@@ -542,6 +550,10 @@ const es: typeof en = {
       {
         q: "¿Cómo empieza una colaboración?",
         a: "Depende de lo que ya exista. Para una web o producto nuevo, empiezo por research: entender a quién lo va a usar antes de tocar una pantalla. Si ya hay algo en marcha, empiezo analizando lo que hay: qué funciona, qué no, qué se puede mejorar. Si me uno a un equipo con un design system ya existente o bajo un lead designer, mi papel es más modesto: trabajar dentro de lo que ya hay, sin perder el ojo crítico sobre las partes que no aguantan.",
+      },
+      {
+        q: "¿Usas IA en tu trabajo?",
+        a: "Sí, todos los días. En la investigación ya hace buena parte del trabajo de base: transcribir entrevistas, ordenar lo que dice la gente, comparar competidores y redactar los primeros hallazgos. Lo que no puede hacer es decidir qué preguntas vale la pena hacer, notar lo que alguien no dice o responder por el resultado. Esa parte es mía. Valoro la investigación tanto como siempre, porque un producto construido sobre la pregunta equivocada se equivoca con mucha eficiencia.",
       },
     ],
   },

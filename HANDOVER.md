@@ -85,6 +85,11 @@ from GitHub Desktop; local sessions have no push credentials.
 - Scratch and review material goes in `_qa/` or `_to_delete/` (both
   gitignored), never in the tracked tree.
 
+## Latest change
+- 9 December 2026: AI copy update: removed AI line from home approach text,
+  replaced the AI paragraph on /about, rewrote the build FAQ answer and added
+  a fifth FAQ on AI, in EN, NL and ES.
+
 ## Open items, as last recorded in the log
 Not all of these were re-checked on 8 December 2026; see the log section
 named for the detail.
