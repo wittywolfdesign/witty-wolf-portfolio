@@ -51,6 +51,8 @@ const en = {
     themeToDark: "Switch to dark mode",
     themeToLight: "Switch to light mode",
     langLabel: "Language",
+    menuOpen: "menu",
+    menuClose: "close",
   },
   footer: {
     contact: "Contact",
@@ -241,6 +243,8 @@ const nl: typeof en = {
     themeToDark: "Schakel naar donkere modus",
     themeToLight: "Schakel naar lichte modus",
     langLabel: "Taal",
+    menuOpen: "menu",
+    menuClose: "sluiten",
   },
   footer: {
     contact: "Contact",
@@ -427,6 +431,8 @@ const es: typeof en = {
     themeToDark: "Cambiar a modo oscuro",
     themeToLight: "Cambiar a modo claro",
     langLabel: "Idioma",
+    menuOpen: "menú",
+    menuClose: "cerrar",
   },
   footer: {
     contact: "Contacto",

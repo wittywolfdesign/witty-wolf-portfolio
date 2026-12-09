@@ -89,6 +89,8 @@ from GitHub Desktop; local sessions have no push credentials.
 - 9 December 2026: AI copy update: removed AI line from home approach text,
   replaced the AI paragraph on /about, rewrote the build FAQ answer and added
   a fifth FAQ on AI, in EN, NL and ES.
+- 9 December 2026: Phone nav: menu button below 640px with links, theme and
+  language in a drop-down panel; wolf mark no longer squashes.
 
 ## Open items, as last recorded in the log
 Not all of these were re-checked on 8 December 2026; see the log section
@@ -105,8 +107,7 @@ named for the detail.
   honest usability test it gets. This site made it personal: the designer,
   the developer and the client finally share one desk, and none of them can
   blame the template."
-- Cross-browser test, 12 November 2026: phone nav does not fit at 390 and
-  360 (wolf mark collapses, language switch cut off), FLIZ gallery pans
+- Cross-browser test, 12 November 2026: FLIZ gallery pans
   sideways on phones, Witty contact link has no accessible name while
   typing. Real iPhone Safari untested.
 - Contact button has no designed `:disabled` state (log: Figma design system

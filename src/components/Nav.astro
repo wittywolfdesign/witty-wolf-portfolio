@@ -29,7 +29,21 @@ const switcher = locales.filter((l) => !onlyLocale || l === locale).map((l) => (
       <span class="nav__wordmark">Witty Wolf<span class="nav__wordmark-tail"> Design</span></span>
     </a>
 
-    <nav class="nav__links mono" aria-label="Primary">
+    {/* Below 640px the inline row becomes a drop-down panel. The panel IS
+         the same <nav> (no duplicated links, theme toggle or switcher), so
+         the theme script, the WORK gag and the locale switch run unchanged.
+         This button only exists visually below 640px. */}
+    <button
+      class="nav__menu mono"
+      type="button"
+      data-menu-toggle
+      aria-expanded="false"
+      aria-controls="site-nav"
+      data-label-open={T.nav.menuOpen}
+      data-label-close={T.nav.menuClose}
+    >{T.nav.menuOpen}</button>
+
+    <nav class="nav__links mono" id="site-nav" aria-label="Primary">
       {/* WORK carries the typewriter gag: on hover it types the locale's
            own "Attempts", strikes it through, and settles back. Overlay
            only, no layout shift; the other links stay plain. */}
@@ -99,6 +113,8 @@ const switcher = locales.filter((l) => !onlyLocale || l === locale).map((l) => (
      (left edges flush) and the two rows read as one aligned block */
   .nav__brand {
     display: inline-flex; align-items: center; gap: 1rem;
+    /* never give way to the links: the mark keeps its 2.1em height */
+    flex-shrink: 0;
     /* font-size tuned so the lockup's right edge (end of "Design") lands on
        the end of the meta line beneath it ("...developer"): left edges are
        already flush in .wrap, this makes the two rows read as one block.
@@ -114,7 +130,7 @@ const switcher = locales.filter((l) => !onlyLocale || l === locale).map((l) => (
      40px ≈ 1.56em, so it sat about the same height as the text). em keeps the
      ratio across the responsive font-size steps. */
   .nav__brand img {
-    width: auto; height: 2.1em;
+    width: auto; height: 2.1em; flex-shrink: 0;
     transform: rotate(-8deg);
     transform-origin: 50% 100%;
     transition: transform 0.35s ease;
@@ -219,7 +235,106 @@ const switcher = locales.filter((l) => !onlyLocale || l === locale).map((l) => (
   @media (max-width: 640px) {
     .nav__wordmark { display: none; }
   }
+
+  /* MENU BUTTON + PANEL, below 640px only. The button wears the theme
+     toggle's exact type and hairline underline. */
+  .nav__menu { display: none; }
+  @media (max-width: 639px) {
+    .nav__menu {
+      display: block;
+      background: none; border: 0; padding: 0.4rem 0;
+      font-size: 0.78rem; letter-spacing: 0.08em; text-transform: uppercase;
+      color: var(--text-muted);
+      background-image: linear-gradient(var(--accent), var(--accent));
+      background-size: 0% 1px; background-position: 0 100%; background-repeat: no-repeat;
+      transition: color 0.2s ease, background-size 0.25s ease-out;
+      cursor: pointer;
+    }
+    .nav__menu:hover { color: var(--ink); background-size: 100% 1px; }
+    .nav__menu:focus-visible { color: var(--ink); background-size: 100% 1px; outline: 2px solid var(--accent); outline-offset: 3px; }
+    .nav__menu[aria-expanded="true"] { color: var(--ink); }
+
+    /* the row becomes a panel straight under the bar, full width, solid
+       paper (dark surface in dark mode), hairline at the bottom. Stacked:
+       Work, About, Contact, then theme + languages on one row. */
+    .nav__links {
+      position: absolute; left: 0; right: 0; top: 100%;
+      display: grid; grid-template-columns: auto 1fr; align-items: center;
+      gap: 0 1.5rem;
+      padding: 0.35rem var(--gutter) 0.6rem;
+      background: var(--paper);
+      border-bottom: 1px solid var(--line);
+      opacity: 0; transform: translateY(-4px);
+      visibility: hidden;
+      transition: opacity 0.15s ease, transform 0.15s ease, visibility 0s linear 0.15s;
+    }
+    /* the hero wolf sits at z 60 so its ear crosses the bar; while the
+       panel is open the header rises above it so the links stay clean */
+    .nav[data-menu-open] { z-index: 70; }
+    .nav[data-menu-open] .nav__links {
+      opacity: 1; transform: none; visibility: visible;
+      transition: opacity 0.15s ease, transform 0.15s ease, visibility 0s;
+    }
+    .nav__links .nav__link {
+      grid-column: 1 / -1; justify-self: start;
+      display: inline-flex; align-items: center; min-height: 44px;
+      padding-block: 0;
+    }
+    .nav__links .nav__link::after { bottom: 10px; }
+    .nav__links .nav__theme { min-height: 44px; padding-block: 0; background-position: 0 calc(100% - 10px); }
+    .nav__links .nav__langs { justify-self: end; }
+    .nav__links .nav__lang {
+      display: inline-flex; align-items: center; min-height: 44px;
+      padding: 0 0.3em;
+    }
+    /* the WORK gag grows rightward here: leftward would run off the panel */
+    .nav__links .gag__layer { left: 0; right: auto; }
+  }
+  @media (max-width: 639px) and (prefers-reduced-motion: reduce) {
+    .nav__links, .nav[data-menu-open] .nav__links { transform: none; transition: none; }
+  }
 </style>
+
+<script>
+  // Phone menu (below 640px): toggles the panel, keeps aria-expanded and the
+  // label in step, focus to the first link on open, Escape closes and
+  // returns focus, choosing a link closes, and growing to 640px+ closes.
+  const wide = matchMedia("(min-width: 640px)");
+  let menuAbort: AbortController | undefined;
+
+  function initMenu() {
+    const header = document.querySelector<HTMLElement>("[data-nav]");
+    const btn = document.querySelector<HTMLButtonElement>("[data-menu-toggle]");
+    const panel = document.getElementById("site-nav");
+    if (!header || !btn || !panel || btn.dataset.bound) return;
+    btn.dataset.bound = "1";
+    menuAbort?.abort();
+    menuAbort = new AbortController();
+    const { signal } = menuAbort;
+
+    const isOpen = () => header.hasAttribute("data-menu-open");
+    const setOpen = (open: boolean, focusTo?: "first" | "button") => {
+      header.toggleAttribute("data-menu-open", open);
+      btn.setAttribute("aria-expanded", String(open));
+      btn.textContent = (open ? btn.dataset.labelClose : btn.dataset.labelOpen) ?? "";
+      if (focusTo === "first") panel.querySelector<HTMLElement>("a, button")?.focus();
+      if (focusTo === "button") btn.focus();
+    };
+
+    btn.addEventListener("click", () => setOpen(!isOpen(), isOpen() ? undefined : "first"));
+    panel.addEventListener("click", (e) => {
+      if (isOpen() && (e.target as Element).closest("a")) setOpen(false);
+    });
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape" && isOpen()) setOpen(false, "button");
+    }, { signal });
+    wide.addEventListener("change", (e) => {
+      if (e.matches && isOpen()) setOpen(false);
+    }, { signal });
+  }
+  initMenu();
+  document.addEventListener("astro:page-load", initMenu);
+</script>
 
 <script>
   // A manual locale switch is an explicit choice: remember it, and stand
