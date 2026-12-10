@@ -53,6 +53,7 @@ const en = {
     langLabel: "Language",
     menuOpen: "menu",
     menuClose: "close",
+    role: "Product designer & developer",
   },
   footer: {
     contact: "Contact",
@@ -261,6 +262,7 @@ const nl: typeof en = {
     langLabel: "Taal",
     menuOpen: "menu",
     menuClose: "sluiten",
+    role: "Productontwerper & developer",
   },
   footer: {
     contact: "Contact",
@@ -465,6 +467,7 @@ const es: typeof en = {
     langLabel: "Idioma",
     menuOpen: "menú",
     menuClose: "cerrar",
+    role: "Diseñador y desarrollador de producto",
   },
   footer: {
     contact: "Contacto",
