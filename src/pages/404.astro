@@ -2,25 +2,34 @@
 import Base from "../layouts/Base.astro";
 import { ui } from "../i18n/ui";
 
-/* GitHub Pages serves a single 404.html for every missing URL, so this page
-   cannot be pre-rendered per locale. It ships English and swaps itself
-   client-side: a missing /nl/... URL reads Dutch, /es/... Spanish, otherwise
-   the visitor's remembered choice. Without JavaScript it stays English,
-   the honest default for the one page nobody navigates to on purpose. */
+/* GitHub Pages serves a single 404.html for every missing URL. This page is
+   the English one; a missing /nl/... or /es/... URL (or, without a prefix,
+   the visitor's remembered language) is sent on to the pre-rendered
+   /nl/404/ or /es/404/, which restores the broken path in the address bar.
+   Without JavaScript it stays English. */
 const T = ui.en;
-const strings = {
-  nl: { ...ui.nl.notFound, docTitle: ui.nl.meta.notFoundTitle },
-  es: { ...ui.es.notFound, docTitle: ui.es.meta.notFoundTitle },
-};
 ---
 
 <Base title={T.meta.notFoundTitle}>
-  <section class="section center nf" data-nf={JSON.stringify(strings)}>
+  <script is:inline>
+    (() => {
+      let lang = null;
+      const m = location.pathname.match(/^\/(nl|es)(\/|$)/);
+      if (m) lang = m[1];
+      else { try { lang = localStorage.getItem("ww-locale"); } catch {} }
+      if (lang !== "nl" && lang !== "es") return;
+      if (location.pathname.startsWith(`/${lang}/404`)) return;
+      const from = location.pathname + location.search + location.hash;
+      document.documentElement.style.visibility = "hidden";
+      location.replace(`/${lang}/404/?from=${encodeURIComponent(from)}`);
+    })();
+  </script>
+  <section class="section center nf">
     <div class="wrap">
-      <h1 data-reveal data-nf-title>{T.notFound.title}</h1>
-      <p class="lead muted" data-reveal data-nf-sub>{T.notFound.sub}</p>
-      <a href="/" class="btn" data-reveal data-nf-home style="margin-top:2rem">
-        <span data-nf-home-label>{T.notFound.home}</span> <span class="arrow" aria-hidden="true">&rarr;</span>
+      <h1 data-reveal>{T.notFound.title}</h1>
+      <p class="lead muted" data-reveal>{T.notFound.sub}</p>
+      <a href="/" class="btn" data-reveal style="margin-top:2rem">
+        <span>{T.notFound.home}</span> <span class="arrow" aria-hidden="true">&rarr;</span>
       </a>
     </div>
   </section>
@@ -29,33 +38,3 @@ const strings = {
 <style>
   .nf { min-height: 60vh; display: grid; place-items: center; }
 </style>
-
-<script>
-  // locale from the broken URL's own prefix first, then the stored choice
-  function init() {
-    const box = document.querySelector<HTMLElement>("[data-nf]");
-    if (!box || box.dataset.done) return;
-    box.dataset.done = "1";
-    let lang: string | null = null;
-    const m = location.pathname.match(/^\/(nl|es)(\/|$)/);
-    if (m) lang = m[1];
-    else { try { lang = localStorage.getItem("ww-locale"); } catch {} }
-    if (lang !== "nl" && lang !== "es") return;
-    let s: { title: string; sub: string; home: string; docTitle: string } | undefined;
-    try { s = JSON.parse(box.dataset.nf ?? "{}")[lang]; } catch { return; }
-    if (!s) return;
-    document.documentElement.lang = lang;
-    document.title = s.docTitle;
-    const set = (sel: string, v: string) => {
-      const el = document.querySelector<HTMLElement>(sel);
-      if (el) el.textContent = v;
-    };
-    set("[data-nf-title]", s.title);
-    set("[data-nf-sub]", s.sub);
-    set("[data-nf-home-label]", s.home);
-    const home = document.querySelector<HTMLAnchorElement>("[data-nf-home]");
-    if (home) home.href = `/${lang}/`;
-  }
-  init();
-  document.addEventListener("astro:page-load", init);
-</script>

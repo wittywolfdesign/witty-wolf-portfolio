@@ -1,0 +1,37 @@
+---
+/* The Dutch and Spanish 404, pre-rendered at /nl/404/ and /es/404/ with the
+   whole page (nav, footer, Witty, consent) in that language. GitHub Pages
+   only serves the root 404.html for a missing URL, so that page sends a
+   missing /nl/... or /es/... URL here, passing the broken path as ?from=;
+   the inline script below puts that path back in the address bar. */
+import Base from "../layouts/Base.astro";
+import { t, type Locale } from "../i18n/ui";
+
+const locale = (Astro.currentLocale ?? "en") as Locale;
+const T = t(locale);
+---
+
+<Base title={T.meta.notFoundTitle} hidden>
+  <script is:inline>
+    (() => {
+      try {
+        const from = new URLSearchParams(location.search).get("from");
+        if (from && from.startsWith("/") && !from.startsWith("//"))
+          history.replaceState(history.state, "", from);
+      } catch {}
+    })();
+  </script>
+  <section class="section center nf">
+    <div class="wrap">
+      <h1 data-reveal>{T.notFound.title}</h1>
+      <p class="lead muted" data-reveal>{T.notFound.sub}</p>
+      <a href={`/${locale}/`} class="btn" data-reveal style="margin-top:2rem">
+        <span>{T.notFound.home}</span> <span class="arrow" aria-hidden="true">&rarr;</span>
+      </a>
+    </div>
+  </section>
+</Base>
+
+<style>
+  .nf { min-height: 60vh; display: grid; place-items: center; }
+</style>
