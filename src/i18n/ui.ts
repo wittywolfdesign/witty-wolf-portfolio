@@ -70,7 +70,7 @@ const en = {
     /* optional plain-text line straight under the hero H1 (who, what,
        where); rendered only when non-empty */
     intro: "",
-    lead: "I design products, then build them in real code. The second half keeps the first half honest.",
+    lead: "I design products and build them in code, so no detail depends on someone else's interpretation.",
     answerBlock:
       "I'm Marco Ramos Steinfort, a product designer in Madrid who also writes the front-end code, so what you see designed is what ships. Recent work: Urbiqo, a rental marketplace I co-founded and built, and FLIZpay's merchant payments dashboard. New products start with research. Live ones start with an honest look at what's already there.",
     selectedWork: "Selected work",
@@ -276,7 +276,7 @@ const nl: typeof en = {
       { text: " designer het niet begrepen." },
     ] as Seg[],
     intro: "",
-    lead: "Ik ontwerp producten en bouw ze daarna in echte code. De tweede helft houdt de eerste helft eerlijk.",
+    lead: "Ik ontwerp producten en bouw ze in code, zodat geen detail afhangt van andermans interpretatie.",
     answerBlock:
       "Ik ben Marco Ramos Steinfort, product designer in Madrid, en ik schrijf ook de front-end code, dus wat je ziet ontworpen is ook wat er gebouwd wordt. Recent werk: Urbiqo, een verhuurplatform dat ik als co-founder heb opgezet en gebouwd, en het merchant-dashboard van FLIZpay. Nieuwe producten beginnen met research. Bestaande producten beginnen met een eerlijke blik op wat er al is.",
     selectedWork: "Geselecteerd werk",
@@ -480,7 +480,7 @@ const es: typeof en = {
       { text: " diseñador quien no lo ha entendido." },
     ] as Seg[],
     intro: "Soy Marco Ramos Steinfort, diseñador de producto UX/UI freelance en Madrid: diseño productos digitales y los construyo en código.",
-    lead: "Diseño productos y luego los construyo en código real. La segunda mitad mantiene honesta a la primera.",
+    lead: "Diseño productos y los construyo en código, para que ningún detalle dependa de la interpretación de otra persona.",
     answerBlock:
       "También escribo el código front-end, así que lo que ves diseñado es lo que se lanza. Trabajo reciente: Urbiqo, un marketplace de alquiler que cofundé y construí, y el panel de pagos para comercios de FLIZpay. Los productos nuevos empiezan con research. Los que ya están en marcha empiezan con una mirada honesta a lo que ya existe.",
     selectedWork: "Trabajo seleccionado",
