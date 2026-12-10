@@ -479,7 +479,7 @@ const es: typeof en = {
       { text: "usuario", strike: true },
       { text: " diseñador quien no lo ha entendido." },
     ] as Seg[],
-    intro: "Soy Marco Ramos Steinfort, diseñador de producto UX/UI freelance en Madrid: diseño productos digitales y los construyo en código.",
+    intro: "Soy Marco Ramos Steinfort, diseñador de producto UX/UI freelance en Madrid.",
     lead: "Diseño productos y los construyo en código, para que ningún detalle dependa de la interpretación de otra persona.",
     answerBlock:
       "También escribo el código front-end, así que lo que ves diseñado es lo que se lanza. Trabajo reciente: Urbiqo, un marketplace de alquiler que cofundé y construí, y el panel de pagos para comercios de FLIZpay. Los productos nuevos empiezan con research. Los que ya están en marcha empiezan con una mirada honesta a lo que ya existe.",
