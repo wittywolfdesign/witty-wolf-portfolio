@@ -10,7 +10,7 @@ year: "2026"
 publishDate: "2026-07-10"
 dateModified: "2026-07-30"
 role: "Product designer & developer"
-discipline: ["Art direction", "Front-end", "Design system"]
+discipline: ["Dirección de arte", "Front-end", "Design system"]
 thumb: "/thumbs/witty-wolf.svg"
 accent: "#E3993D"
 ink: "#1A1714"

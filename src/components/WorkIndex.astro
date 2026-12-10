@@ -79,7 +79,7 @@ const stamps = work
             )}
           </span>
           <span class="row__meta mono">
-            <span class="row__role">{w.data.role}</span>
+            <span class="row__role">{w.data.role === t("en").nav.role ? T.nav.role : w.data.role}</span>
             <span class="row__year">{w.data.year}</span>
           </span>
         </a>

@@ -254,7 +254,7 @@ en de deal of the week kreeg een vlam om te zeggen *dit verloopt*.
 
 Onder FLIZpay's zichtbare werk zat het ongrappige soort. Daar was mijn taakverdeling
 met AI ook het scherpst. Ruwweg **1.150 lagen** hernoemd naar sentence case en
-zo'n **50 localisation strings** gefixt in EN/DE, met een pass over de
+zo'n **50 vertaalstrings** gefixt in EN/DE, met een pass over de
 capitalisatie: AI deed het bulkwerk op een precieze opdracht en stelde
 taalvarianten voor, ik koos en controleerde het resultaat laag voor laag. Zo las
 het design system als één stem in plaats van vijf. En zodat dat zo bleef zonder

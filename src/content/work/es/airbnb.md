@@ -7,7 +7,7 @@ year: "2024"
 publishDate: "2026-07-08"
 dateModified: "2026-07-29"
 role: "Ejercicio en solitario · Auditoría heurística y rediseño conceptual (no es un proyecto de cliente)"
-discipline: ["UI", "Design systems", "Audit"]
+discipline: ["UI", "Design systems", "Auditoría"]
 thumb: "/thumbs/airbnb.svg"
 accent: "#1C2B3A"
 ink: "#ffffff"

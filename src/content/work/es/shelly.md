@@ -7,7 +7,7 @@ year: "2025"
 publishDate: "2026-07-08"
 dateModified: "2026-07-30"
 role: "UX/UI Designer · Sprint de equipo de 4 semanas, con Anna · Rediseño 2026 en 3 días, en solitario"
-discipline: ["Product design", "Behavioural UX", "Branding"]
+discipline: ["Diseño de producto", "UX conductual", "Branding"]
 thumb: "/thumbs/shelly.svg"
 accent: "#ECEFF1"
 ink: "#1A242F"

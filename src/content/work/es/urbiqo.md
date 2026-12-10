@@ -7,7 +7,7 @@ year: "Desde 2025"
 publishDate: "2026-07-08"
 dateModified: "2026-07-29"
 role: "Product Designer, Co-founder & Developer"
-discipline: ["Research", "Product design", "Design system", "Front-end"]
+discipline: ["Research", "Diseño de producto", "Design system", "Front-end"]
 thumb: "/thumbs/urbiqo.svg"
 accent: "#C25A3C"
 ink: "#ffffff"

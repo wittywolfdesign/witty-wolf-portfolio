@@ -7,7 +7,7 @@ year: "2026"
 publishDate: "2026-07-29"
 dateModified: "2026-08-03"
 role: "Product Designer, UX/UI · 12 semanas, con el equipo de diseño e ingeniería de FLIZ"
-discipline: ["Research", "Product design", "Design system", "QA"]
+discipline: ["Research", "Diseño de producto", "Design system", "QA"]
 thumb: "/thumbs/fliz.svg"
 accent: "#80ed99"
 ink: "#001f3f"
@@ -240,7 +240,7 @@ enviar y recibir de la app.
     <figure class="fz-slide"><span class="fz-phone"><img src="/work/fliz/fliz-deal-of-the-week.png" alt="La tarjeta de deal of the week con un badge de tiempo restante, marcado con una llama para dar urgencia" loading="lazy" /></span><figcaption>Deal of the week · badge de tiempo restante</figcaption></figure>
     <figure class="fz-slide"><span class="fz-phone"><img src="/work/fliz/fliz-nav-glass.png" alt="La iteración posterior con efecto glass del homescreen de la app: transacciones, prepaid deals y un menú inferior de cristal flotando sobre el contenido" loading="lazy" /></span><figcaption>La iteración glass · donde acabó la dirección</figcaption></figure>
   </div>
-  <p class="fz-gallery__hint" aria-hidden="true">Scroll →</p>
+  <p class="fz-gallery__hint" aria-hidden="true">Desliza →</p>
 </div>
 
 <p class="note">07 · Decisiones pequeñas</p>
@@ -258,7 +258,7 @@ of the week tomó una llama para decir *esto caduca*.
 
 Bajo el trabajo visible de FLIZpay estaba el tipo poco lucido, y ahí es donde mi reparto de
 tareas con la IA fue más nítido. Unas **1.150 capas** renombradas a sentence case
-y cerca de **50 localisation strings** arregladas en EN/DE, con una pasada por
+y cerca de **50 cadenas de localización** arregladas en EN/DE, con una pasada por
 las mayúsculas: la IA hizo el grueso con un encargo preciso y propuso las
 variantes de idioma, yo elegía entre ellas y comprobaba el resultado capa a
 capa, para que el design system se leyera con una sola voz en vez de cinco. Y

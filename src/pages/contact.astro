@@ -26,13 +26,13 @@ const channels = [
   /* the Dutch number carries two apps as small links under it, so its row
      is a <div> holding three links rather than one <a> (no nested anchors) */
   {
-    label: "Phone / NL", value: "+31 653 215 989", href: "tel:+31653215989",
+    label: `${T.contact.phoneLabel} / NL`, value: "+31 653 215 989", href: "tel:+31653215989",
     apps: [
       { label: "Signal", href: "https://signal.me/#p/+31653215989" },
       { label: "WhatsApp", href: "https://wa.me/31653215989" },
     ],
   },
-  { label: "Phone / ES", value: "+34 624 225 011", href: "tel:+34624225011" },
+  { label: `${T.contact.phoneLabel} / ES`, value: "+34 624 225 011", href: "tel:+34624225011" },
   { label: "LinkedIn", value: "in/marcorramos", href: "https://www.linkedin.com/in/marcorramos" },
 ];
 ---

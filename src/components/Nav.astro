@@ -43,7 +43,7 @@ const switcher = locales.filter((l) => !onlyLocale || l === locale).map((l) => (
       data-label-close={T.nav.menuClose}
     >{T.nav.menuOpen}</button>
 
-    <nav class="nav__links mono" id="site-nav" aria-label="Primary">
+    <nav class="nav__links mono" id="site-nav" aria-label={T.a11y.primaryNav}>
       {/* WORK carries the typewriter gag: on hover it types the locale's
            own "Attempts", strikes it through, and settles back. Overlay
            only, no layout shift; the other links stay plain. */}
