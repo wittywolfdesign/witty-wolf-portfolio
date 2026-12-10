@@ -21,6 +21,15 @@ export const ogLocale: Record<Locale, string> = {
 /* typewriter segment shapes reused by TypeLine */
 type Seg = { text?: string; strike?: boolean; cls?: string; br?: boolean };
 
+/* role line, one entry per locale: the meta line under the logo (nav.role)
+   and the Role row on /about both read it; case pages map the English
+   frontmatter role onto nav.role */
+const roleText = {
+  en: "Product designer & developer",
+  nl: "Productontwerper & developer",
+  es: "Diseñador y desarrollador de producto",
+};
+
 const en = {
   meta: {
     homeTitle: "Marco Ramos Steinfort · Product Designer · Witty Wolf Design",
@@ -53,7 +62,7 @@ const en = {
     langLabel: "Language",
     menuOpen: "menu",
     menuClose: "close",
-    role: "Product designer & developer",
+    role: roleText.en,
   },
   footer: {
     contact: "Contact",
@@ -136,7 +145,7 @@ const en = {
        phase-2 `colophon` overlapped (Madrid twice) and have been merged
        into this one set */
     colophon: [
-      { k: "Role", v: "Product designer & developer" },
+      { k: "Role", v: roleText.en },
       { k: "Based", v: "Madrid, Spain" },
       { k: "Focus", v: "Two-sided SaaS, consumer fintech" },
       { k: "Languages", v: "English, Dutch · German at B1 · Spanish at A2" },
@@ -262,7 +271,7 @@ const nl: typeof en = {
     langLabel: "Taal",
     menuOpen: "menu",
     menuClose: "sluiten",
-    role: "Productontwerper & developer",
+    role: roleText.nl,
   },
   footer: {
     contact: "Contact",
@@ -340,7 +349,7 @@ const nl: typeof en = {
     ],
     seeWork: "Bekijk mijn werk",
     colophon: [
-      { k: "Rol", v: "Product designer & developer" },
+      { k: "Rol", v: roleText.nl },
       { k: "Locatie", v: "Madrid, Spanje" },
       { k: "Focus", v: "Two-sided SaaS, consumer fintech" },
       { k: "Talen", v: "Engels, Nederlands · Duits op B1 · Spaans op A2" },
@@ -467,7 +476,7 @@ const es: typeof en = {
     langLabel: "Idioma",
     menuOpen: "menú",
     menuClose: "cerrar",
-    role: "Diseñador y desarrollador de producto",
+    role: roleText.es,
   },
   footer: {
     contact: "Contacto",
@@ -545,7 +554,7 @@ const es: typeof en = {
     ],
     seeWork: "Ver mi trabajo",
     colophon: [
-      { k: "Rol", v: "Product designer & developer" },
+      { k: "Rol", v: roleText.es },
       { k: "Ubicación", v: "Madrid, España" },
       { k: "Foco", v: "Two-sided SaaS, consumer fintech" },
       { k: "Idiomas", v: "Inglés, neerlandés · alemán en B1 · español en A2" },

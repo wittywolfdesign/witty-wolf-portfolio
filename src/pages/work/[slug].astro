@@ -205,7 +205,7 @@ const article = {
         {d.summary && <p class="case-summary lead">{d.summary}</p>}
 
         <dl class="case-meta">
-          <div><dt>{T.caseUi.role}</dt><dd>{d.role}</dd></div>
+          <div><dt>{T.caseUi.role}</dt><dd>{d.role === t("en").nav.role ? T.nav.role : d.role}</dd></div>
           <div><dt>{T.caseUi.discipline}</dt><dd>{d.discipline.join(" · ")}</dd></div>
           <div><dt>{T.caseUi.year}</dt><dd><time datetime={yearIso}>{d.year}</time>{isShelly && <span class="year-sharpie" aria-hidden="true"><svg viewBox="0 0 64 28"><path d="M62 15 Q36 3 16 13" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/><path d="M16 13 L25 9 M16 13 L24 20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>{{ en: "redrawn, 2026", nl: "herschetst, 2026", es: "redibujado, 2026" }[locale]}</span>}</dd></div>
           {d.duration && <div><dt>{T.caseUi.duration}</dt><dd>{d.duration}</dd></div>}
