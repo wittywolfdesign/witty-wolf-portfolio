@@ -315,7 +315,7 @@ const channels = [
       flag("email", !email || !emailOk(email),
         !email ? M.errEmailMissing ?? "Need an email so I can write back."
                : M.errEmailBad ?? "That address looks off. Check the @ and the part after it.");
-      flag("message", !message, M.errMsg ?? "Tell me a little about it. Half-formed is how most good projects start.");
+      flag("message", !message, M.errMsg ?? "Tell me a little about it.");
       if (firstBad) (firstBad as HTMLElement).focus();
       return !firstBad;
     };
