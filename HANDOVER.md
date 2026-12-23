@@ -68,24 +68,37 @@ lines, one amber accent, mono voice.
   Contact send button retypes SENDING... / SENT. terminal-style. No pills,
   no shadows, no radius.
 
-## Christmas layer (seasonal, switches itself on and off)
-- Shows from 1 December up to and including 6 January, every year, judged
-  by the visitor's own date in the browser. Dates and the one on/off switch
-  live in `src/season.ts` and nowhere else. An inline script in the head of
-  `Base.astro` sets `data-xmas` on `<html>` before first paint and again
-  after every view-transition swap; without that attribute every decoration
-  is `display: none`, so out of season nothing renders and nothing shifts.
-- Three pieces, all inline SVG line art in ink, paper and amber, all
-  `aria-hidden`, out of the flow and `pointer-events: none`: a tree on the
-  footer's hairline (`XmasTree.astro`, draws on once in view), bells under
-  the meta line's hairline (`XmasBells.astro`, one swing on arrival and on
-  mouse-over; one small bell below 640px) and a Santa hat on the hero wolf
-  and on Witty (`XmasHat.astro`, a separate layer, the wolf paths are
-  untouched). Styles in `src/styles/xmas.css`, behaviour in
-  `src/scripts/xmas.ts`. Reduced motion shows everything still and drawn.
-- The hero hat lives inside `.wolfmark` in the wolf's own viewBox, so it
-  takes the theme-flip beat with the wolf. Witty's wolf image now sits in
-  `.witty__fig`, which carries the size and tilt the image used to carry.
+## Seasonal layer (switches itself on and off)
+- Three date ranges, all inclusive, every year, judged by the visitor's own
+  date in the browser. They live with the one on/off switch in
+  `src/season.ts` and nowhere else: Christmas 1 December to 6 January,
+  fireworks 31 December to 1 January, kings 5 to 6 January. An inline script
+  in the head of `Base.astro` sets `data-xmas`, `data-xmas-nye` and
+  `data-xmas-kings` on `<html>` before first paint and again after every
+  view-transition swap; without its attribute a part is `display: none`, so
+  out of range nothing renders, nothing shifts and nothing takes focus.
+- Christmas: a tree on the footer's hairline (`XmasTree.astro`, draws on
+  once in view), bells under the meta line's hairline (`XmasBells.astro`)
+  and a Santa hat on the hero wolf and on Witty (`XmasHat.astro`, a separate
+  layer, the wolf paths are untouched; the hero hat lives inside `.wolfmark`
+  so it takes the theme-flip beat with the wolf; Witty's image sits in
+  `.witty__fig`, which carries its size and tilt).
+- The bells are a real button (label in `ui.ts`, `a11y.bells`, EN, NL, ES):
+  one swing on arrival, a silent swing on hover, and a click, tap, Enter or
+  Space swings them and plays a soft jingle of about one second. The sound
+  is Web Audio, no file; the audio context is created on the first click and
+  never before; a new ring replaces the one still sounding. With reduced
+  motion the sound stays and the swing goes. One small bell in a 44px target
+  below 640px, just left of centre so it clears the case-page back link.
+- Fireworks (`XmasFireworks.astro`, home hero only): five line bursts, 0.7s
+  apart, once per page visit, pure CSS, behind the text and the wolf. With
+  reduced motion two still bursts.
+- Kings (`XmasKings.astro`, footer, every page): three figures walk in once
+  beside the tree when the footer scrolls into view, then stand still;
+  scaled down below 720px. Amber on crowns and gifts only.
+- Everything but the bells is `aria-hidden`, out of the flow and
+  `pointer-events: none`. Styles in `src/styles/xmas.css`, behaviour in
+  `src/scripts/xmas.ts`.
 - Not touched: nav logo, favicon, stamps, social images, `wolf-mark.svg`.
 - To test a date: Playwright `page.clock.setFixedTime(...)` before `goto`.
 
@@ -120,6 +133,8 @@ from GitHub Desktop; local sessions have no push credentials.
   extended to nine questions, EN, NL and ES.
 - 23 December 2026: Christmas layer (tree, bells, Santa hat), in season
   only; see the section above.
+- 23 December 2026: bells now ring on click (Web Audio), New Year fireworks
+  in the home hero, Three Kings in the footer; see the same section.
 
 ## Open items, as last recorded in the log
 Not all of these were re-checked on 8 December 2026; see the log section

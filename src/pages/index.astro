@@ -1,6 +1,7 @@
 ---
 import Base from "../layouts/Base.astro";
 import WolfMark from "../components/WolfMark.astro";
+import XmasFireworks from "../components/XmasFireworks.astro";
 import TypeLine from "../components/TypeLine.astro";
 import WorkIndex from "../components/WorkIndex.astro";
 import { t, type Locale } from "../i18n/ui";
@@ -46,6 +47,8 @@ const approachLine = T.home.approachLine;
 
   {/* HERO */}
   <section class="hero">
+    {/* seasonal: New Year bursts, behind the text and the wolf */}
+    <XmasFireworks />
     <WolfMark />
     <div class="wrap hero__inner">
       <div class="hero__text">

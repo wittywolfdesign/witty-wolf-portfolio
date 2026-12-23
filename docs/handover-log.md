@@ -1546,3 +1546,24 @@ build: EN, NL and ES, light and dark, 1440 and 360px, reduced motion, dates
 30 November (off), 1 December (on), 6 January 23:59 (on), 7 January (off),
 page transitions, theme flip with the wolf in view. Screenshots and the test
 scripts are in `_qa/2026-12-23-christmas/`.
+
+Seasonal layer extended, 23 December 2026 (Claude Code, second pass). The
+first commit went live through GitHub Desktop and was checked on
+wittywolf.design. Added: the bells are a button that rings (Web Audio, six
+small inharmonic strikes with random detune and timing, master gain 0.05,
+context created on first click only), New Year fireworks in the home hero on
+31 December and 1 January, and the Three Kings in the footer on 5 and 6
+January. `src/season.ts` now holds the three ranges. Faults found and fixed
+in this pass: the hover swing of the first version replayed the arrival swing
+when its class came off (the hover and click swings now run through the Web
+Animations API, the arrival swing stays CSS); the bell button sat under the
+page section that follows it and could not be clicked (z-index 2, still under
+the sticky bar); on phones its 44px target overlapped the "All work" link on
+case pages (moved to just left of centre). Checked on the production build:
+dates 30 and 31 December, 1, 2, 4, 5, 6 and 7 January, each also after a page
+transition; EN, NL and ES labels; light and dark; 1440, 768 and 360px;
+keyboard (Tab reaches the bells after the language switch, Enter and Space
+ring them, amber focus outline); reduced motion; no audio context and no
+oscillator before a click, also after load, scroll and hover; seven rapid
+clicks leave at most two rings' worth of oscillators alive and none two
+seconds later. Screenshots and scripts in `_qa/2026-12-23-christmas/`.

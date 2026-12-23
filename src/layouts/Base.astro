@@ -82,19 +82,23 @@ const alternates = locales.map((l) => ({
         document.addEventListener("astro:after-swap", apply);
       })();
     </script>
-    {/* Christmas layer: on only between the dates in src/season.ts, judged
-         by the visitor's own date, before first paint and after every
-         view-transition swap (html attributes are diffed). */}
+    {/* Seasonal layer: each part is on only between its dates in
+         src/season.ts, judged by the visitor's own date, before first paint
+         and after every view-transition swap (html attributes are diffed). */}
     <script is:inline define:vars={{ season }}>
       (() => {
+        const parts = { christmas: "data-xmas", fireworks: "data-xmas-nye", kings: "data-xmas-kings" };
         const apply = () => {
           const now = new Date();
           const key = (now.getMonth() + 1) * 100 + now.getDate();
-          const from = season.from.month * 100 + season.from.day;
-          const to = season.to.month * 100 + season.to.day;
-          const on = season.enabled &&
-            (from <= to ? key >= from && key <= to : key >= from || key <= to);
-          document.documentElement.toggleAttribute("data-xmas", on);
+          for (const name in parts) {
+            const r = season[name];
+            const from = r.from.month * 100 + r.from.day;
+            const to = r.to.month * 100 + r.to.day;
+            const on = season.enabled &&
+              (from <= to ? key >= from && key <= to : key >= from || key <= to);
+            document.documentElement.toggleAttribute(parts[name], on);
+          }
         };
         apply();
         document.addEventListener("astro:after-swap", apply);
@@ -149,7 +153,7 @@ const alternates = locales.map((l) => ({
         <span>Madrid, ES · <time data-clock>--:--:--</time></span>
       </div>
       {/* seasonal: hangs from this hairline, out of the flow */}
-      <XmasBells />
+      <XmasBells label={T.a11y.bells} />
     </div>
     <main id="main">
       <slot />

@@ -1,7 +1,10 @@
 ---
-/* Three small line-drawn bells hanging from the meta line's hairline.
-   Decorative only, never catches the pointer (the hover swing is a
-   proximity check in src/scripts/xmas.ts). Shown only in season. */
+/* Three small line-drawn bells hanging from the meta line's hairline. A real
+   button: a click or tap swings them and plays a short soft jingle made
+   with Web Audio (src/scripts/xmas.ts); hover swings them silently.
+   Shown, and focusable, only in season. */
+interface Props { label: string }
+const { label } = Astro.props;
 const bells = [
   { x: 13, len: 9, tilt: -5 },
   { x: 30, len: 19, tilt: 3 },
@@ -9,15 +12,17 @@ const bells = [
 ];
 ---
 
-<svg class="xmas xbells" data-xmas-bells viewBox="0 0 60 44" aria-hidden="true" focusable="false">
-  {bells.map((b, i) => (
-    <g class="xbell" style={`--o:${b.x}px; --n:${i}`}>
-      <path class="xs" d={`M${b.x} 0C${b.x + 0.6} ${b.len * 0.4} ${b.x - 0.5} ${b.len * 0.7} ${b.x} ${b.len}`} />
-      <g transform={`translate(${b.x} ${b.len}) rotate(${b.tilt})`}>
-        <circle class="xo" cx="0.3" cy="15.2" r="1.9" />
-        <path class="xs xs--fill" d="M0 0.6C-4.4 0.7 -5 5.6 -5.2 8.6C-5.4 10.8 -6.5 12 -7.7 13.1C-3 14.3 3.2 14.2 7.6 13C6.5 11.9 5.5 10.6 5.3 8.6C5 5.4 4.3 0.6 0 0.6Z" />
-        <path class="xs" d="M-5.5 10.6C-2 11.5 2.2 11.5 5.5 10.5" />
+<button class="xmas xbells" data-xmas-bells type="button" aria-label={label}>
+  <svg viewBox="0 0 60 44" aria-hidden="true" focusable="false">
+    {bells.map((b, i) => (
+      <g class="xbell" style={`--o:${b.x}px; --n:${i}`}>
+        <path class="xs" d={`M${b.x} 0C${b.x + 0.6} ${b.len * 0.4} ${b.x - 0.5} ${b.len * 0.7} ${b.x} ${b.len}`} />
+        <g transform={`translate(${b.x} ${b.len}) rotate(${b.tilt})`}>
+          <circle class="xo" cx="0.3" cy="15.2" r="1.9" />
+          <path class="xs xs--fill" d="M0 0.6C-4.4 0.7 -5 5.6 -5.2 8.6C-5.4 10.8 -6.5 12 -7.7 13.1C-3 14.3 3.2 14.2 7.6 13C6.5 11.9 5.5 10.6 5.3 8.6C5 5.4 4.3 0.6 0 0.6Z" />
+          <path class="xs" d="M-5.5 10.6C-2 11.5 2.2 11.5 5.5 10.5" />
+        </g>
       </g>
-    </g>
-  ))}
-</svg>
+    ))}
+  </svg>
+</button>

@@ -1,6 +1,7 @@
 ---
 import { t, type Locale } from "../i18n/ui";
 import XmasTree from "./XmasTree.astro";
+import XmasKings from "./XmasKings.astro";
 const T = t((Astro.currentLocale ?? "en") as Locale);
 const year = new Date().getFullYear();
 ---
@@ -31,6 +32,7 @@ const year = new Date().getFullYear();
     <div class="foot__base">
       {/* seasonal: stands on this hairline, out of the flow */}
       <XmasTree />
+      <XmasKings />
       <span>&copy; {year} Witty Wolf Design</span>
       <span>Designed &amp; built in Madrid. Pencils kept close.</span>
       {/* reopens the consent banner so a visitor can change their mind */}

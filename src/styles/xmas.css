@@ -1,8 +1,9 @@
 /* ============================================================
-   Christmas layer: tree (footer), bells (under the meta line), Santa hat
-   (hero wolf and Witty). Everything is inert and invisible unless <html>
-   carries data-xmas, which the inline script in Base.astro sets from the
-   visitor's own date and the single config in src/season.ts.
+   Seasonal layer: tree (footer), bells (under the meta line), Santa hat
+   (hero wolf and Witty), plus New Year fireworks (home hero) and the Three
+   Kings (footer). Everything is inert and invisible unless <html> carries
+   data-xmas, data-xmas-nye or data-xmas-kings, which the inline script in
+   Base.astro sets from the visitor's own date and src/season.ts.
    Tokens only: ink, paper, amber. Transform, opacity and stroke drawing.
    ============================================================ */
 /* !important on purpose: component styles (the hero wolf sets display on
@@ -16,7 +17,7 @@
   pointer-events: none;
   user-select: none;
 }
-.xmas .xs {
+.xmas .xs, .xnye .xs, .xkings .xs {
   fill: none;
   stroke: var(--ink);
   stroke-width: 1.2;
@@ -42,14 +43,25 @@
 .xhat--witty .xs { stroke: #2C3E50; stroke-width: 6; }
 .xhat--witty .xf--trim, .xhat--witty .xf--pom { fill: #F4F2EC; }
 
-/* ---------- bells ---------- */
+/* ---------- bells (a real button: click or tap rings them) ---------- */
 :root[data-xmas] .metaline { position: relative; }
 :root[data-xmas] .xbells {
   top: calc(100% + 1px);
   left: 56%;
   width: 72px;
   height: 53px;
+  z-index: 2; /* above the page sections that follow, below the sticky bar (50) */
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: none;
+  color: inherit;
+  pointer-events: auto;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
 }
+.xbells:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.xbells svg { display: block; width: 100%; height: 100%; max-width: none; overflow: visible; pointer-events: none; }
 .xbells .xs--fill { fill: var(--paper); }
 .xbell { transform-origin: var(--o) 0; }
 
@@ -61,10 +73,67 @@
   width: 60px;
   height: 84px;
 }
-.xtree .xs { stroke: var(--text-invert); stroke-opacity: 0.72; }
-.xtree .xs--amber { stroke: var(--accent-hot); stroke-opacity: 1; }
+.xtree .xs, .xkings .xs { stroke: var(--text-invert); stroke-opacity: 0.72; }
+.xtree .xs--amber, .xkings .xs--amber { stroke: var(--accent-hot); stroke-opacity: 1; }
 .xtree .xo { fill: var(--accent-hot); }
 
+/* ---------- Three Kings (footer, beside the tree) ---------- */
+.xkings { display: none !important; }
+:root[data-xmas-kings] .foot__base { position: relative; }
+:root[data-xmas-kings] .xkings {
+  display: block !important;
+  position: absolute;
+  right: calc(2.25rem + 60px + 16px);
+  bottom: calc(100% + 1px);
+  width: 92px;
+  height: 44px;
+  max-width: none;
+  overflow: visible;
+  pointer-events: none;
+  user-select: none;
+}
+.xkings .xs { stroke-width: 1.1; }
+
+/* ---------- New Year fireworks (home hero, behind text and wolf) ---------- */
+.xnye { display: none !important; }
+:root[data-xmas-nye] .xnye {
+  display: block !important;
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  overflow: hidden;
+  pointer-events: none;
+  user-select: none;
+}
+.xnye__b {
+  position: absolute;
+  width: 150px;
+  height: 150px;
+  max-width: none;
+  margin: -75px 0 0 -75px;
+  overflow: visible;
+  opacity: 0; /* resting state: nothing; the motion block plays them once */
+}
+.xnye .xs { stroke-width: 1; stroke-opacity: 0.5; }
+.xnye .xs--amber { stroke: var(--accent); stroke-opacity: 0.95; }
+.xnye__b--1 { left: 64%; top: 21%; }
+.xnye__b--2 { left: 55%; top: 80%; width: 110px; height: 110px; margin: -55px 0 0 -55px; }
+.xnye__b--3 { left: 67%; top: 56%; width: 120px; height: 120px; margin: -60px 0 0 -60px; }
+.xnye__b--4 { left: 59%; top: 40%; width: 90px; height: 90px; margin: -45px 0 0 -45px; }
+.xnye__b--5 { left: 71%; top: 9%; width: 100px; height: 100px; margin: -50px 0 0 -50px; }
+
+@media (max-width: 899px) {
+  .xnye__b { width: 96px; height: 96px; margin: -48px 0 0 -48px; }
+  .xnye__b--1 { left: 74%; top: 5%; }
+  .xnye__b--2 { left: 22%; top: 96%; width: 70px; height: 70px; margin: -35px 0 0 -35px; }
+  .xnye__b--3 { left: 80%; top: 31%; width: 80px; height: 80px; margin: -40px 0 0 -40px; }
+  .xnye__b--4 { left: 66%; top: 95%; width: 64px; height: 64px; margin: -32px 0 0 -32px; }
+  .xnye__b--5 { left: 40%; top: 3.5%; width: 60px; height: 60px; margin: -30px 0 0 -30px; }
+}
+@media (max-width: 720px) {
+  :root[data-xmas-kings] .xkings { right: calc(0.25rem + 40px + 8px); width: 54px; height: 26px; }
+  .xkings .xs { stroke-width: 1.5; }
+}
 @media (max-width: 899px) {
   /* the small wolf's crown sits just under the meta line: a smaller hat,
      scaled from its seat on the crown, keeps clear of the clock above it */
@@ -74,19 +143,38 @@
   :root[data-xmas] .xtree { right: 0.25rem; width: 40px; height: 56px; }
 }
 @media (max-width: 639px) {
-  /* phones: one smaller bell, on the left under the mark */
-  :root[data-xmas] .xbells { left: calc(var(--gutter) + 6px); width: 51px; height: 38px; transform-origin: 0 0; }
+  /* phones: one smaller bell in a 44px target, just left of centre: clear
+     of the case stamp and back link on the left and the wolf's hat on the right */
+  :root[data-xmas] .xbells { left: calc(50% - 40px); width: 44px; height: 44px; }
+  .xbells svg { width: 51px; height: 38px; margin-left: -3.5px; }
   .xbell:nth-child(1), .xbell:nth-child(3) { visibility: hidden; }
-  .xbell:nth-child(2) { transform: translate(-22px, -9px); }
 }
 
 /* ---------- motion (skipped entirely with reduced motion) ---------- */
 @media (prefers-reduced-motion: no-preference) {
-  /* bells: one short swing when the page arrives, and again on hover */
-  .xbell, .xbells.is-swing .xbell {
+  /* bells: one short swing when the page arrives; the hover and click
+     swings are played by the script (Web Animations), same keyframes */
+  .xbell {
     animation: xmas-swing 1.5s cubic-bezier(0.3, 0, 0.3, 1) calc(0.5s + var(--n) * 0.07s) both;
   }
-  .xbells.is-swing .xbell { animation-name: xmas-swing-again; animation-delay: calc(var(--n) * 0.07s); }
+
+  /* kings: armed off to the left by the script, then they walk in once */
+  .xkings.is-armed { transform: translateX(-110px); opacity: 0; }
+  .xkings.is-armed.is-drawn {
+    transform: none;
+    opacity: 1;
+    transition: transform 3s cubic-bezier(0.25, 0.5, 0.3, 1) 0.3s, opacity 0.7s ease-out 0.3s;
+  }
+  .xkings.is-armed.is-drawn .xking {
+    animation: xmas-step 0.5s ease-in-out calc(0.3s + var(--n) * 0.17s) 5 alternate;
+  }
+
+  /* fireworks: each burst draws outwards and fades, 0.7s apart, once */
+  .xnye__b { opacity: 1; }
+  .xnye__b .xs {
+    stroke-dasharray: 1;
+    animation: xmas-burst 1.5s cubic-bezier(0.2, 0.6, 0.3, 1) calc(2.2s + var(--b) * 0.7s) both;
+  }
 
   /* tree: armed (undrawn) by the script while off screen, drawn once */
   .xtree.is-armed .xs { stroke-dasharray: 1; stroke-dashoffset: 1; opacity: 0; }
@@ -120,13 +208,16 @@
   82% { transform: rotate(-1.5deg); }
   100% { transform: rotate(0deg); }
 }
-@keyframes xmas-swing-again {
-  0% { transform: rotate(0deg); }
-  18% { transform: rotate(9deg); }
-  40% { transform: rotate(-6deg); }
-  62% { transform: rotate(3.5deg); }
-  82% { transform: rotate(-1.5deg); }
-  100% { transform: rotate(0deg); }
+@keyframes xmas-step { to { transform: translateY(-1.3px); } }
+@keyframes xmas-burst {
+  0% { stroke-dashoffset: 1; opacity: 0; }
+  4% { stroke-dashoffset: 1; opacity: 1; }
+  45% { stroke-dashoffset: 0; opacity: 1; }
+  100% { stroke-dashoffset: 0; opacity: 0; }
+}
+/* reduced motion: two still, fully drawn bursts and nothing else */
+@media (prefers-reduced-motion: reduce) {
+  .xnye__b--1, .xnye__b--3 { opacity: 1; }
 }
 @keyframes xmas-draw {
   0% { stroke-dashoffset: 1; opacity: 0; }

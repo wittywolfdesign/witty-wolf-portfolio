@@ -1,0 +1,30 @@
+---
+/* New Year fireworks for the home hero: five line-drawn bursts, thin rays
+   that draw outwards from a point and fade, one after another, once per
+   page visit. Pure CSS (src/styles/xmas.css), behind the text and the wolf.
+   With reduced motion two bursts are simply there, still. Decorative.
+   Shown only on the fireworks dates in src/season.ts. */
+/* small fixed "random" so each burst is slightly imperfect, the same on
+   every build */
+let seed = 7;
+const rnd = () => ((seed = (seed * 16807) % 2147483647) / 2147483647);
+const bursts = Array.from({ length: 5 }, (_, b) => {
+  const n = 11 + (b % 3);
+  return Array.from({ length: n }, (_, i) => {
+    const a = ((i / n) * 360 + (rnd() - 0.5) * 9) * (Math.PI / 180);
+    const long = i % 2 === 0;
+    const r1 = (long ? 9 : 13) + rnd() * 3;
+    const r2 = (long ? 40 : 27) + rnd() * 6;
+    const p = (r: number) => `${(Math.cos(a) * r).toFixed(1)} ${(Math.sin(a) * r).toFixed(1)}`;
+    return { d: `M${p(r1)}L${p(r2)}`, amber: i % 4 === 1 };
+  });
+});
+---
+
+<div class="xnye" aria-hidden="true">
+  {bursts.map((rays, b) => (
+    <svg class={`xnye__b xnye__b--${b + 1}`} viewBox="-50 -50 100 100" focusable="false" style={`--b:${b}`}>
+      {rays.map((r) => <path class:list={["xs", { "xs--amber": r.amber }]} d={r.d} pathLength="1" />)}
+    </svg>
+  ))}
+</div>

@@ -1,0 +1,64 @@
+---
+/* The Three Kings: three small line-drawn figures with crowns, robes and
+   gifts, in a row on the footer's hairline, walking towards the tree. They
+   move in once when the footer scrolls into view (src/scripts/xmas.ts),
+   then stand still. Amber only on crowns and gifts. Decorative.
+   Shown only on the kings dates in src/season.ts. */
+const kings = [
+  {
+    x: 0,
+    ink: [
+      "M10.4 16.8C6.4 24 4.4 34 3.6 43.6C10 44.3 16.6 44.3 22.6 43.6C21.8 34 19.6 24 15.8 16.8",
+      "M10.4 16.8C9 26 9.6 36 11 43.9",
+      "M15.4 23C17.6 24.6 19.4 24.9 20.8 24.5",
+    ],
+    head: [13, 13, 3.4],
+    amber: [
+      "M9.6 10.6C9.6 6.4 16.4 6.4 16.4 10.6Z",
+      "M13 7.2L13.1 5.4",
+      "M20.6 24.4C19.6 22.6 20.4 20.6 22.6 20.6C24.8 20.6 25.6 22.6 24.6 24.4Z",
+      "M21.6 20.4C21.8 19 23.4 19 23.6 20.4",
+    ],
+  },
+  {
+    x: 33,
+    ink: [
+      "M10.8 14.6C8.8 23 7.4 33 6.4 43.6C11 44.2 16 44.2 20.4 43.6C19.4 33 17.6 23 15.4 14.6",
+      "M10.2 18.6C13 24 16.4 30 19.6 35.6",
+      "M14.8 21.4C16.6 23.2 18.2 23.8 19.8 23.8",
+    ],
+    head: [13, 11, 3.2],
+    amber: [
+      "M9.8 8.2C10.8 6.8 12 6.2 13 2.6C14 6.2 15.2 6.8 16.2 8.2",
+      "M19.8 22.4L25.2 22.5L25.1 26L19.9 25.9Z",
+      "M19.8 22.4C20.4 19.8 24.6 19.8 25.2 22.5",
+    ],
+  },
+  {
+    x: 65,
+    ink: [
+      "M10.8 12.6C8.4 21 6.8 32 5.6 43.6C10.6 44.2 15.8 44.2 20.6 43.6C19.6 32 17.8 21 15.4 12.6",
+      "M7.4 36.4C11.6 37.4 15.4 37.4 19.6 36.5",
+      "M14.6 19C17 20.4 19 20.6 20.8 20.2",
+    ],
+    head: [13, 9, 3.2],
+    amber: [
+      "M9.8 6.2L9.6 2.2L11.6 4.2L13 1.6L14.4 4.2L16.4 2.2L16.2 6.2",
+      "M20.8 16.7L25.1 16.6L25.2 21L20.9 21.1Z",
+      "M20.4 16.7L25.6 16.6",
+    ],
+  },
+];
+---
+
+<svg class="xkings" data-xmas-draw viewBox="0 0 92 44" aria-hidden="true" focusable="false">
+  {kings.map((k, i) => (
+    <g transform={`translate(${k.x} 0)`}>
+      <g class="xking" style={`--n:${i}`}>
+        {k.ink.map((d) => <path class="xs" d={d} />)}
+        <circle class="xs" cx={k.head[0]} cy={k.head[1]} r={k.head[2]} />
+        {k.amber.map((d) => <path class="xs xs--amber" d={d} />)}
+      </g>
+    </g>
+  ))}
+</svg>
