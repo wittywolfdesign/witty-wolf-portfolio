@@ -25,7 +25,7 @@ metrics:
   - value: "5+ UX-taken"
     label: "Post-release fixes, ongevraagd ingediend"
   - value: "250.000+"
-    label: "Gebruikers van de live consumentenapp"
+    label: "Klanten bediend, bij ruim 500 aangesloten bedrijven"
 ---
 
 FLIZpay is een Duits open-banking betaalbedrijf. De consumenten-app is het

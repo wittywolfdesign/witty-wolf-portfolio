@@ -135,6 +135,8 @@ from GitHub Desktop; local sessions have no push credentials.
   only; see the section above.
 - 23 December 2026: bells now ring on click (Web Audio), New Year fireworks
   in the home hero, Three Kings in the footer; see the same section.
+- 23 December 2026: FLIZpay metric corrected, EN, NL and ES: 250,000+ are
+  customers served across 500+ partner businesses, not users of the app.
 
 ## Open items, as last recorded in the log
 Not all of these were re-checked on 8 December 2026; see the log section

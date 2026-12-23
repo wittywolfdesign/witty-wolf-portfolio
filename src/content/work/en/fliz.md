@@ -25,7 +25,7 @@ metrics:
   - value: "5+ UX tasks"
     label: "Post-release fixes filed unprompted"
   - value: "250,000+"
-    label: "Users of the live consumer app"
+    label: "Customers served, across 500+ partner businesses"
 ---
 
 FLIZpay is a German open-banking payment company. The consumer app is the payment
