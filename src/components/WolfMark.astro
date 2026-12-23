@@ -12,6 +12,7 @@
    is the CSS default, so no-JS and reduced-motion render it statically;
    the script only animates the draw-on into it. The total draw duration is
    the single WOLF_DRAW value in the script. */
+import XmasHat from "./XmasHat.astro";
 import rawWolf from "../../public/brand/wolf-vector.svg?raw";
 
 /* Defensive repair: some exports of this file carried a malformed
@@ -23,7 +24,11 @@ const wolfSvg = rawWolf.replace(
 );
 ---
 
-<div class="wolfmark" data-wolf-mark aria-hidden="true" set:html={wolfSvg} />
+<div class="wolfmark" data-wolf-mark aria-hidden="true">
+  <Fragment set:html={wolfSvg} />
+  {/* seasonal layer over the drawing; the wolf paths are untouched */}
+  <XmasHat variant="hero" />
+</div>
 
 <style>
   .wolfmark {

@@ -5,11 +5,14 @@ import Footer from "../components/Footer.astro";
 import ConsentBanner from "../components/ConsentBanner.astro";
 import Witty from "../components/Witty.astro";
 import Schema from "../components/Schema.astro";
+import XmasBells from "../components/XmasBells.astro";
+import { season } from "../season";
 /* Self-hosted fonts (Fontsource). Two styles only: Geist Mono is the
    primary voice, Work Sans is reserved for long-form reading. */
 import "@fontsource-variable/work-sans";
 import "@fontsource-variable/geist-mono";
 import "../styles/global.css";
+import "../styles/xmas.css";
 
 import { t, locales, localePath, ogLocale, type Locale } from "../i18n/ui";
 
@@ -79,6 +82,24 @@ const alternates = locales.map((l) => ({
         document.addEventListener("astro:after-swap", apply);
       })();
     </script>
+    {/* Christmas layer: on only between the dates in src/season.ts, judged
+         by the visitor's own date, before first paint and after every
+         view-transition swap (html attributes are diffed). */}
+    <script is:inline define:vars={{ season }}>
+      (() => {
+        const apply = () => {
+          const now = new Date();
+          const key = (now.getMonth() + 1) * 100 + now.getDate();
+          const from = season.from.month * 100 + season.from.day;
+          const to = season.to.month * 100 + season.to.day;
+          const on = season.enabled &&
+            (from <= to ? key >= from && key <= to : key >= from || key <= to);
+          document.documentElement.toggleAttribute("data-xmas", on);
+        };
+        apply();
+        document.addEventListener("astro:after-swap", apply);
+      })();
+    </script>
     {hidden && <meta name="robots" content="noindex, nofollow" />}
     {/* with JavaScript off nothing ever adds .is-in, so scroll-reveal
          content (case metrics, home blocks) would stay at opacity 0 */}
@@ -127,6 +148,8 @@ const alternates = locales.map((l) => ({
         <span>Marco Ramos Steinfort · {T.nav.role}</span>
         <span>Madrid, ES · <time data-clock>--:--:--</time></span>
       </div>
+      {/* seasonal: hangs from this hairline, out of the flow */}
+      <XmasBells />
     </div>
     <main id="main">
       <slot />
@@ -138,6 +161,9 @@ const alternates = locales.map((l) => ({
     {/* EU opt-in consent gate; loads Microsoft Clarity only after Allow */}
     <ConsentBanner />
 
+    <script>
+      import "../scripts/xmas";
+    </script>
     <script>
       // Scroll reveal + nav shadow + magnetic buttons.
       // Runs on first load and after every Astro view transition.

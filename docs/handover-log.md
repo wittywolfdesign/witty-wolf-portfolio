@@ -1527,3 +1527,22 @@ until Human Office has answered both points added on 1 December 2026 to
 (1) how the photographers are credited, on the site and in this case, and
 (2) permission to show the project, the name and the images in the case on
 wittywolf.design. Until then the credits stay without photographers' names.
+
+Christmas layer, 23 December 2026 (Claude Code). A small seasonal layer in
+the field-notes line style: a sparse tree on the footer hairline, three bells
+under the meta line's hairline and a Santa hat on the hero wolf and on Witty.
+On from 1 December up to and including 6 January by the visitor's own date;
+dates and switch in `src/season.ts`. Choices made: the bells hang from the
+meta line's hairline (always visible, scrolls away with the page) and not
+from the sticky bar, so they never ride over content; they ignore the
+pointer, the hover swing is a proximity check on mousemove. The hat sits in
+the V between the ears and flops left, clear of both ears; below 900px it is
+scaled to 70 percent so it stays under the clock. Witty's hat keeps a light
+trim and the mark's charcoal line in dark mode, because the mark itself never
+remaps. One fault found and fixed in the same pass: the wolf's own
+`.wolfmark svg { display: block }` beat the hide rule, so the hat showed out
+of season; the gate is now `!important` both ways. Checked on the production
+build: EN, NL and ES, light and dark, 1440 and 360px, reduced motion, dates
+30 November (off), 1 December (on), 6 January 23:59 (on), 7 January (off),
+page transitions, theme flip with the wolf in view. Screenshots and the test
+scripts are in `_qa/2026-12-23-christmas/`.

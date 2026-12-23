@@ -8,6 +8,7 @@
    BROWSER's language, once, and remembers the answer. Never a redirect,
    never geolocation: navigator.language only, client-side. */
 import { t, ui, type Locale } from "../i18n/ui";
+import XmasHat from "./XmasHat.astro";
 
 const locale = (Astro.currentLocale ?? "en") as Locale;
 const T = t(locale);
@@ -40,7 +41,12 @@ const offers = Object.fromEntries(
       <button class="witty__btn witty__btn--quiet" type="button" data-witty-no></button>
     </p>
   </div>
-  <img class="witty__wolf" src="/brand/wolf-mark.svg" alt="" width="87" height="110" />
+  {/* the wrapper carries the wolf's size and tilt (src/styles/xmas.css) so
+       the seasonal hat stays pinned to the head */}
+  <span class="witty__fig">
+    <img class="witty__wolf" src="/brand/wolf-mark.svg" alt="" width="87" height="110" />
+    <XmasHat variant="witty" />
+  </span>
 </aside>
 
 <style>
@@ -162,14 +168,19 @@ const offers = Object.fromEntries(
   .witty__close:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 
   /* the wolf peeks up over the viewport edge, resting at the nav mark's tilt */
-  .witty__wolf {
+  .witty__fig {
+    position: relative;
     display: block;
     pointer-events: auto;
     width: clamp(80px, 7vw, 96px);
-    height: auto;
     margin-bottom: -16px;
     transform: rotate(-8deg);
     transform-origin: 50% 100%;
+  }
+  .witty__wolf {
+    display: block;
+    width: 100%;
+    height: auto;
   }
 
   /* small mobile: the corner is contested (footer stack, inline CTAs), skip it */

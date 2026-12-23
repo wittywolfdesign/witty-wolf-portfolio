@@ -68,6 +68,27 @@ lines, one amber accent, mono voice.
   Contact send button retypes SENDING... / SENT. terminal-style. No pills,
   no shadows, no radius.
 
+## Christmas layer (seasonal, switches itself on and off)
+- Shows from 1 December up to and including 6 January, every year, judged
+  by the visitor's own date in the browser. Dates and the one on/off switch
+  live in `src/season.ts` and nowhere else. An inline script in the head of
+  `Base.astro` sets `data-xmas` on `<html>` before first paint and again
+  after every view-transition swap; without that attribute every decoration
+  is `display: none`, so out of season nothing renders and nothing shifts.
+- Three pieces, all inline SVG line art in ink, paper and amber, all
+  `aria-hidden`, out of the flow and `pointer-events: none`: a tree on the
+  footer's hairline (`XmasTree.astro`, draws on once in view), bells under
+  the meta line's hairline (`XmasBells.astro`, one swing on arrival and on
+  mouse-over; one small bell below 640px) and a Santa hat on the hero wolf
+  and on Witty (`XmasHat.astro`, a separate layer, the wolf paths are
+  untouched). Styles in `src/styles/xmas.css`, behaviour in
+  `src/scripts/xmas.ts`. Reduced motion shows everything still and drawn.
+- The hero hat lives inside `.wolfmark` in the wolf's own viewBox, so it
+  takes the theme-flip beat with the wolf. Witty's wolf image now sits in
+  `.witty__fig`, which carries the size and tilt the image used to carry.
+- Not touched: nav logo, favicon, stamps, social images, `wolf-mark.svg`.
+- To test a date: Playwright `page.clock.setFixedTime(...)` before `goto`.
+
 ## Deployment
 GitHub Pages via `.github/workflows/deploy.yml`, which builds and deploys on
 every push to `main`. A push IS a deploy. Pages sits behind Fastly with
@@ -97,6 +118,8 @@ from GitHub Desktop; local sessions have no push credentials.
   rewritten with a lighter tone, EN, NL and ES.
 - 10 December 2026: new hero line (manual, user struck for designer) and FAQ
   extended to nine questions, EN, NL and ES.
+- 23 December 2026: Christmas layer (tree, bells, Santa hat), in season
+  only; see the section above.
 
 ## Open items, as last recorded in the log
 Not all of these were re-checked on 8 December 2026; see the log section

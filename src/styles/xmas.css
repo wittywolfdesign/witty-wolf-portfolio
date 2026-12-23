@@ -1,0 +1,136 @@
+/* ============================================================
+   Christmas layer: tree (footer), bells (under the meta line), Santa hat
+   (hero wolf and Witty). Everything is inert and invisible unless <html>
+   carries data-xmas, which the inline script in Base.astro sets from the
+   visitor's own date and the single config in src/season.ts.
+   Tokens only: ink, paper, amber. Transform, opacity and stroke drawing.
+   ============================================================ */
+/* !important on purpose: component styles (the hero wolf sets display on
+   every svg inside it) must never be able to show a decoration out of season */
+.xmas { display: none !important; }
+:root[data-xmas] .xmas {
+  display: block !important;
+  position: absolute;
+  max-width: none;
+  overflow: visible;
+  pointer-events: none;
+  user-select: none;
+}
+.xmas .xs {
+  fill: none;
+  stroke: var(--ink);
+  stroke-width: 1.2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.xmas .xo { fill: var(--accent); }
+
+/* ---------- Santa hat ---------- */
+.xhat .xf { fill: var(--paper); }
+.xhat .xf--body { fill: var(--accent); }
+
+/* hero: same box as the wolf drawing, so it leans, scales and flickers with
+   it in the theme-flip beat; the outline takes the wolf's own line colour */
+:root[data-xmas] .wolfmark svg.xhat { inset: 0; width: 100%; height: 100%; }
+.xhat--hero .xs { stroke: var(--wolf-stroke); stroke-width: 1; stroke-opacity: 0.6; }
+
+/* Witty: .witty__fig (Witty.astro) carries the wolf's size and resting
+   tilt, so the hat is pinned to the head through the slide in and out */
+:root[data-xmas] .witty__fig .xhat { inset: 0; width: 100%; height: 100%; }
+/* the logo mark never remaps its colours in dark, so its hat keeps the
+   light paper trim and the mark's own charcoal line in both themes */
+.xhat--witty .xs { stroke: #2C3E50; stroke-width: 6; }
+.xhat--witty .xf--trim, .xhat--witty .xf--pom { fill: #F4F2EC; }
+
+/* ---------- bells ---------- */
+:root[data-xmas] .metaline { position: relative; }
+:root[data-xmas] .xbells {
+  top: calc(100% + 1px);
+  left: 56%;
+  width: 72px;
+  height: 53px;
+}
+.xbells .xs--fill { fill: var(--paper); }
+.xbell { transform-origin: var(--o) 0; }
+
+/* ---------- tree ---------- */
+:root[data-xmas] .foot__base { position: relative; }
+:root[data-xmas] .xtree {
+  right: 2.25rem;
+  bottom: calc(100% + 1px);
+  width: 60px;
+  height: 84px;
+}
+.xtree .xs { stroke: var(--text-invert); stroke-opacity: 0.72; }
+.xtree .xs--amber { stroke: var(--accent-hot); stroke-opacity: 1; }
+.xtree .xo { fill: var(--accent-hot); }
+
+@media (max-width: 899px) {
+  /* the small wolf's crown sits just under the meta line: a smaller hat,
+     scaled from its seat on the crown, keeps clear of the clock above it */
+  .xhat--hero > g { transform: scale(0.7); transform-origin: 637px 240px; }
+}
+@media (max-width: 720px) {
+  :root[data-xmas] .xtree { right: 0.25rem; width: 40px; height: 56px; }
+}
+@media (max-width: 639px) {
+  /* phones: one smaller bell, on the left under the mark */
+  :root[data-xmas] .xbells { left: calc(var(--gutter) + 6px); width: 51px; height: 38px; transform-origin: 0 0; }
+  .xbell:nth-child(1), .xbell:nth-child(3) { visibility: hidden; }
+  .xbell:nth-child(2) { transform: translate(-22px, -9px); }
+}
+
+/* ---------- motion (skipped entirely with reduced motion) ---------- */
+@media (prefers-reduced-motion: no-preference) {
+  /* bells: one short swing when the page arrives, and again on hover */
+  .xbell, .xbells.is-swing .xbell {
+    animation: xmas-swing 1.5s cubic-bezier(0.3, 0, 0.3, 1) calc(0.5s + var(--n) * 0.07s) both;
+  }
+  .xbells.is-swing .xbell { animation-name: xmas-swing-again; animation-delay: calc(var(--n) * 0.07s); }
+
+  /* tree: armed (undrawn) by the script while off screen, drawn once */
+  .xtree.is-armed .xs { stroke-dasharray: 1; stroke-dashoffset: 1; opacity: 0; }
+  .xtree.is-armed .xo { opacity: 0; }
+  .xtree.is-armed.is-drawn .xs {
+    stroke-dashoffset: 0;
+    opacity: 1;
+    transition:
+      stroke-dashoffset 0.75s cubic-bezier(0.5, 0, 0.3, 1) calc(var(--n) * 0.16s),
+      opacity 0s linear calc(var(--n) * 0.16s);
+  }
+  .xtree.is-armed.is-drawn .xo {
+    opacity: 1;
+    transition: opacity 0.4s ease-out calc(1.5s + var(--n) * 0.1s);
+  }
+
+  /* hero hat: outlines draw on as the wolf finishes, then the fills settle */
+  .xhat--hero .xs {
+    stroke-dasharray: 1;
+    animation: xmas-draw 0.5s cubic-bezier(0.5, 0, 0.3, 1) calc(0.9s + var(--n) * 0.12s) both;
+  }
+  .xhat--hero .xf { animation: xmas-fade 0.45s ease-out 1.5s both; }
+  /* the trembling line work of the theme-flip beat */
+  .wolfmark.is-spook .xhat g g { animation: wolf-tremble 0.09s linear infinite; }
+}
+@keyframes xmas-swing {
+  0% { transform: rotate(0deg); }
+  18% { transform: rotate(9deg); }
+  40% { transform: rotate(-6deg); }
+  62% { transform: rotate(3.5deg); }
+  82% { transform: rotate(-1.5deg); }
+  100% { transform: rotate(0deg); }
+}
+@keyframes xmas-swing-again {
+  0% { transform: rotate(0deg); }
+  18% { transform: rotate(9deg); }
+  40% { transform: rotate(-6deg); }
+  62% { transform: rotate(3.5deg); }
+  82% { transform: rotate(-1.5deg); }
+  100% { transform: rotate(0deg); }
+}
+@keyframes xmas-draw {
+  0% { stroke-dashoffset: 1; opacity: 0; }
+  1% { stroke-dashoffset: 1; opacity: 1; }
+  100% { stroke-dashoffset: 0; opacity: 1; }
+}
+@keyframes xmas-fade { from { opacity: 0; } to { opacity: 1; } }

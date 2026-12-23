@@ -1,0 +1,37 @@
+---
+/* Santa hat, a separate layer over a wolf (never part of the wolf paths).
+   Drawn once in the hero wolf's own coordinates (wolf-vector.svg, viewBox
+   415 45 600 910), sitting in the V between the ears; the Witty variant
+   maps the same drawing onto the logo mark's 38 x 48 box.
+   Each shape is a fill (.xf) plus an outline (.xs) so the outline can draw
+   on and the fill can fade in. Shown only in season: see src/season.ts. */
+interface Props { variant: "hero" | "witty" }
+const { variant } = Astro.props;
+const hero = variant === "hero";
+const shapes = [
+  { k: "body", d: "M10 72C13 46 28 18 54 9C76 2 100 8 112 30C102 24 92 23 83 28C88 44 91 58 92 72Z" },
+  { k: "pom", d: "M109 35C109 29 114 25 119.5 25C125 25 129 30 129 35.5C129 41 124 45 119 45C113.5 45 109 40.5 109 35Z" },
+  { k: "trim", d: "M4 69C32 63 70 63 98 69C105 71 105 86 98 88C70 82 32 82 4 88C-3 86 -3 71 4 69Z" },
+];
+/* place the hat: anchor on the crown, a little extra tilt, flopping left */
+const place = hero
+  ? "translate(637 238) rotate(-9) scale(-1.28 1.28) translate(-51 -86)"
+  : "translate(-13.9 0.15) scale(0.0462) translate(637 240) rotate(-9) scale(-1.75 1.75) translate(-51 -86)";
+---
+
+<svg
+  class:list={["xmas", "xhat", `xhat--${variant}`]}
+  viewBox={hero ? "415 45 600 910" : "0 0 38 48"}
+  aria-hidden="true"
+  focusable="false"
+>
+  <g><g transform={place}>
+    {shapes.map((s, i) => (
+      <>
+        <path class:list={["xf", `xf--${s.k}`]} d={s.d} />
+        <path class="xs" d={s.d} pathLength="1" style={`--n:${i}`} />
+      </>
+    ))}
+    {hero && <path class="xs" d="M60 20C70 20 78 23 83 28" pathLength="1" style="--n:3" />}
+  </g></g>
+</svg>
