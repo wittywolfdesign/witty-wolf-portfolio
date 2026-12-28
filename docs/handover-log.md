@@ -1627,3 +1627,16 @@ design is?", new opening for "How does working together start?" and a longer
 "That part is mine" sentence in the AI answer. Checked in the built HTML on
 /faq (text and FAQPage node), /contact and llms.txt. Not committed, not
 pushed.
+
+**28 December 2026, second follow-up (Marco's copy, verbatim, three
+locales).** FLIZpay: "twelve weeks" is gone from `src/`; the intro, the
+`role` and the `outcome` in front matter now say March to June 2026 (NL
+"maart tot juni 2026", ES "de marzo a junio de 2026"). New section "What
+shipped at FLIZpay" (label "What shipped") before "What FLIZpay taught me".
+Urbiqo: new section "What I changed on Urbiqo along the way" (label "Along
+the way") before the closing section, and the closing sentence about launch
+now gives the legal reason. Witty Wolf: new section "What I changed on this
+site along the way" before "The most honest test there is". Each new
+section has its margin label, anchor id and section index entry, checked in
+the built HTML of all nine pages. The FLIZpay metric from e5cc41c (customers
+served, across 500+ partner businesses) was merged in before this and stays.

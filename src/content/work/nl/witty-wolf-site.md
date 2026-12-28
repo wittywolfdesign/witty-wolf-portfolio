@@ -102,6 +102,12 @@ Voor jezelf opleveren betekent verantwoording afleggen aan je eigen kritische ik
 
 De code is van begin tot eind door AI geschreven, onder mijn regie. De woorden zijn van mij. De teksten kwamen mee van de Framer-site, waar ik ze schreef. Claude is er kritisch doorheen gegaan, zoals een redacteur dat doet. Ik bleef eindredacteur, en dat ben ik nog steeds.
 
+<p class="note">Onderweg</p>
+
+## Wat ik onderweg veranderde aan deze site
+
+Te veel om op te noemen, en dat is precies het voordeel van eigenaarschap. Alleen deze case is sinds de livegang al ingekort en herschreven. Niets hier is af, het is alleen actueel.
+
 <p class="note">Eerlijk gezegd</p>
 
 ## De eerlijkste test die er is

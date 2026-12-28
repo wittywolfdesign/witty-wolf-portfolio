@@ -150,6 +150,10 @@ from GitHub Desktop; local sessions have no push credentials.
   the background: more than a decade at an architecture firm in Amsterdam,
   doing visual design and operations (Schema, llms.txt, about description);
   the About hero line is Marco's to decide and was left alone.
+- 28 December 2026: three new case sections, EN, NL and ES: "What shipped"
+  in FLIZpay and "Along the way" in Urbiqo and Witty Wolf, each just before
+  the closing section. FLIZpay is dated March to June 2026 everywhere, never
+  "twelve weeks". Urbiqo's closing names the legal reason launch is ahead.
 
 ## Open items, as last recorded in the log
 Not all of these were re-checked on 8 December 2026; see the log section

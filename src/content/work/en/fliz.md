@@ -6,7 +6,7 @@ summary: "Redesigning FLIZpay's merchant dashboard and payment app around the ca
 year: "2026"
 publishDate: "2026-07-29"
 dateModified: "2026-12-28"
-role: "Product Designer, UX/UI · 12-week engagement, with the FLIZ design and engineering team"
+role: "Product Designer, UX/UI · March to June 2026, with the FLIZ design and engineering team"
 discipline: ["Research", "Product design", "Design system", "QA"]
 thumb: "/thumbs/fliz.svg"
 accent: "#80ed99"
@@ -16,7 +16,7 @@ featured: true
 status: "published"
 context: "A Berlin and London based open-banking payment company: a consumer app that pays merchants straight from your bank, and a merchant dashboard where the cashback is set up."
 problem: "Every payment tool competes on the same checklist. The one thing FLIZpay did that nobody else did was the thing the product talked about least."
-outcome: "Twelve weeks inside the FLIZ team across both surfaces: the merchant dashboard rebuilt around the cashback, plus product strategy, design system and QA."
+outcome: "March to June 2026 inside the FLIZ team across both surfaces: the merchant dashboard rebuilt around the cashback, plus product strategy, design system and QA."
 metrics:
   - value: "2 surfaces"
     label: "Merchant dashboard and consumer payment app"
@@ -28,7 +28,7 @@ metrics:
     label: "Customers served, across 500+ partner businesses"
 ---
 
-FLIZpay is a Berlin and London based payment company. You pay a shop straight from your bank account and FLIZ pays you a percentage back. Shops set that cashback themselves, in a separate merchant dashboard. I spent twelve weeks in the FLIZ team, under the design lead and next to the developers every day, working on both the app and the dashboard.
+FLIZpay is a Berlin and London based payment company. You pay a shop straight from your bank account and FLIZ pays you a percentage back. Shops set that cashback themselves, in a separate merchant dashboard. From March to June 2026 I worked in the FLIZ team, under the design lead and next to the developers every day, working on both the app and the dashboard.
 
 <p class="note">01 · The difference</p>
 
@@ -173,6 +173,12 @@ The identity had just taken a new direction under the design lead, and I helped 
 ## Use of AI at FLIZpay
 
 AI filled the competitor matrix, did the bulk of the layer renaming and drafted the localisation variants. Gemini generated icons for the new brand direction. I wrote the briefs, chose between the results and checked them one by one. Nothing AI produced shipped unreviewed.
+
+<p class="note">What shipped</p>
+
+## What shipped at FLIZpay
+
+Everything. What was designed one day was often live the next. The overhaul made the dashboard far clearer, down to the first-time hints. What I cannot give you is a figure: I left in June and have no numbers to show for it.
 
 <p class="note">What it taught me</p>
 

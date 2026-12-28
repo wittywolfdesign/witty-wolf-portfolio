@@ -102,6 +102,12 @@ Publicar para uno mismo significa responder ante tu propio yo crítico, y el mí
 
 El código está escrito por IA de principio a fin, bajo mi dirección. Las palabras son mías. Los textos vinieron conmigo desde la web en Framer, donde los escribí. Claude los repasó con ojo crítico, como lo haría un editor. Yo seguí siendo el editor jefe, y lo sigo siendo.
 
+<p class="note">Por el camino</p>
+
+## Lo que cambié en esta web por el camino
+
+Demasiado para enumerarlo, y esa es la gracia de que sea mía. Solo este caso ya se ha acortado y reescrito desde que salió. Aquí nada está terminado, solo está al día.
+
 <p class="note">Siendo honestos</p>
 
 ## La prueba más honesta que existe

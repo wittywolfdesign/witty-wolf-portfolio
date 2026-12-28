@@ -176,11 +176,17 @@ Lo que cambió en código:
 
 De dos tipos, y no conviene confundirlos. La build: la IA escribió toda la plataforma bajo mi dirección. El producto: Urbiqo depende de una IA que puede equivocarse, porque el OCR lee los documentos. Así que diseñé para los fallos: la revisión manual recoge los casos dudosos, la puntuación de riesgo escala a una persona y cada píldora de estado dice por qué está en rojo.
 
+<p class="note">Por el camino</p>
+
+## Lo que cambié en Urbiqo por el camino
+
+Casi todo. El diseño en Figma estaba terminado antes de que escribiera una línea de código, y la build no dejaba de llevarle la contraria. Probándolo yo mismo, una y otra vez, vi qué podía ser más sencillo. Simplifiqué los flujos de verificación más de una vez, porque cada paso extra que en un diagrama parecía riguroso era un obstáculo en una pantalla real. Si empezara de nuevo, construiría antes y dibujaría menos.
+
 <p class="note">Siendo honestos</p>
 
 ## Dónde está Urbiqo, y qué me enseñó
 
-Urbiqo está en staging desde el 6 de julio de 2026, en inglés y español, desde la búsqueda hasta la solicitud, con anuncios de muestra hasta que lleguen los reales. El lanzamiento está por delante, así que no hay cifras de uso que citar. Lo que me enseñó construirlo:
+Urbiqo está en staging desde el 6 de julio de 2026, en inglés y español, desde la búsqueda hasta la solicitud, con anuncios de muestra hasta que lleguen los reales. El lanzamiento está por delante: la parte legal tiene que estar lista primero para una posible nueva legislación de alquiler. Así que no hay cifras de uso que citar. Lo que me enseñó construirlo:
 
 - La confianza a dos lados es una disciplina propia. Todo lo que facilita la vida a los inquilinos pone más nerviosos a los hosts. Esa tensión dio forma a todo el producto.
 - La idea de un fundador y un producto construible están más lejos de lo que parece. El trabajo de diseño fue convertir una visión clara en condiciones, estados y casos límite.

@@ -6,7 +6,7 @@ summary: "Rediseñar el panel de comercios y la app de pago de FLIZpay en torno 
 year: "2026"
 publishDate: "2026-07-29"
 dateModified: "2026-12-28"
-role: "Product Designer, UX/UI · 12 semanas, con el equipo de diseño e ingeniería de FLIZ"
+role: "Product Designer, UX/UI · de marzo a junio de 2026, con el equipo de diseño e ingeniería de FLIZ"
 discipline: ["Research", "Diseño de producto", "Design system", "QA"]
 thumb: "/thumbs/fliz.svg"
 accent: "#80ed99"
@@ -16,7 +16,7 @@ featured: true
 status: "published"
 context: "Una empresa de pagos open-banking con sede en Berlín y Londres: una app de consumo que paga a los comercios directamente desde tu banco, y un panel de comercios donde se configura el cashback."
 problem: "Cada herramienta de pago compite en la misma checklist. Lo único que FLIZpay hacía distinto era justo de lo que menos hablaba el producto."
-outcome: "Doce semanas dentro del equipo de FLIZ en los dos productos: el panel de comercios reconstruido alrededor del cashback, más estrategia de producto, design system y QA."
+outcome: "De marzo a junio de 2026 dentro del equipo de FLIZ en los dos productos: el panel de comercios reconstruido alrededor del cashback, más estrategia de producto, design system y QA."
 metrics:
   - value: "2 productos"
     label: "Panel de comercios y app de pago de consumidor"
@@ -28,7 +28,7 @@ metrics:
     label: "Clientes atendidos, en más de 500 empresas asociadas"
 ---
 
-FLIZpay es una empresa de pagos con sede en Berlín y Londres. Pagas a una tienda directamente desde tu cuenta bancaria y FLIZ te devuelve un porcentaje. Las tiendas fijan ese cashback ellas mismas, en un panel de comercio aparte. Pasé doce semanas en el equipo de FLIZ, bajo la dirección de la design lead y junto a los desarrolladores cada día, trabajando en la app y en el panel.
+FLIZpay es una empresa de pagos con sede en Berlín y Londres. Pagas a una tienda directamente desde tu cuenta bancaria y FLIZ te devuelve un porcentaje. Las tiendas fijan ese cashback ellas mismas, en un panel de comercio aparte. De marzo a junio de 2026 trabajé en el equipo de FLIZ, bajo la dirección de la design lead y junto a los desarrolladores cada día, trabajando en la app y en el panel.
 
 <p class="note">01 · La diferencia</p>
 
@@ -174,6 +174,12 @@ La identidad acababa de tomar un rumbo nuevo bajo la dirección de la design lea
 ## Uso de IA en FLIZpay
 
 La IA rellenó la matriz de competidores, hizo el grueso del renombrado de capas y redactó las variantes de localización. Gemini generó iconos para el nuevo rumbo de la marca. Yo escribí los briefings, elegí entre los resultados y los revisé uno por uno. Nada de lo que produjo la IA salió sin revisar.
+
+<p class="note">Lo que salió</p>
+
+## Lo que salió a producción en FLIZpay
+
+Todo. Lo que se diseñaba un día solía estar en producción al siguiente. La renovación hizo el panel mucho más claro, hasta en las pistas de primer uso. Lo que no puedo darte es una cifra: me fui en junio y no tengo números que enseñar.
 
 <p class="note">Lo que me enseñó</p>
 

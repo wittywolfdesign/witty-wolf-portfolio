@@ -176,11 +176,17 @@ What changed in code:
 
 Two kinds, and they should not be confused. The build: AI wrote the whole platform under my direction. The product: Urbiqo itself relies on AI that can be wrong, because OCR reads the documents. So I designed for the misses: manual review catches the edge cases, risk scoring escalates to a human and every status pill says why it is red.
 
+<p class="note">Along the way</p>
+
+## What I changed on Urbiqo along the way
+
+Most of it. The Figma design was finished before I wrote a line of code, and the build kept disagreeing with it. Testing it myself, over and over, showed me what could be simpler. I simplified the verification flows more than once, because every extra step that looked thorough in a diagram felt like an obstacle on a real screen. If I started again, I would build sooner and draw less.
+
 <p class="note">Honestly, though</p>
 
 ## Where Urbiqo stands, and what it taught me
 
-Urbiqo has been on staging since 6 July 2026, in English and Spanish, from search to application, with sample listings until real ones arrive. Launch is still ahead, so there are no user numbers to quote. What building it taught me:
+Urbiqo has been on staging since 6 July 2026, in English and Spanish, from search to application, with sample listings until real ones arrive. Launch is still ahead: the legal side has to be ready for possible new rental legislation first. So there are no user numbers to quote. What building it taught me:
 
 - Two-sided trust is its own discipline. Everything that makes life easier for tenants makes hosts more nervous. That tension shaped the whole product.
 - A founder's idea and a buildable product are further apart than they look. The design work was turning a clear vision into conditions, states and edge cases.

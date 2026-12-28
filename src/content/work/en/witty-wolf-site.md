@@ -107,6 +107,12 @@ Shipping for yourself means answering to your own critical self, and mine is the
 
 The code is AI-written from start to finish, under my direction. The words are mine. The copy came with me from the Framer site, where I wrote it. Claude went through it critically, the way an editor would. I stayed editor-in-chief, and I still am.
 
+<p class="note">Along the way</p>
+
+## What I changed on this site along the way
+
+Too much to list, and that is the point of owning it. This case study alone has been shortened and rewritten since it went live. Nothing here is finished, it is just current.
+
 <p class="note">Honestly, though</p>
 
 ## The most honest test there is

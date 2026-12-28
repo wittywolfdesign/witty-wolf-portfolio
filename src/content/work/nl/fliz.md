@@ -6,7 +6,7 @@ summary: "Het merchant-dashboard en de betaalapp van FLIZpay opnieuw ontworpen, 
 year: "2026"
 publishDate: "2026-07-29"
 dateModified: "2026-12-28"
-role: "Product Designer, UX/UI · 12 weken, met het design- en engineeringteam van FLIZ"
+role: "Product Designer, UX/UI · maart tot juni 2026, met het design- en engineeringteam van FLIZ"
 discipline: ["Research", "Product design", "Design system", "QA"]
 thumb: "/thumbs/fliz.svg"
 accent: "#80ed99"
@@ -16,7 +16,7 @@ featured: true
 status: "published"
 context: "Een open-banking betaalbedrijf gevestigd in Berlijn en Londen: een consumentenapp die rechtstreeks vanaf je bank aan winkels betaalt, en een merchant-dashboard waar de cashback wordt ingesteld."
 problem: "Elke betaaltool concurreert op dezelfde checklist. Het enige dat FLIZpay anders deed dan de rest was nou net het ding waar het product het minst over sprak."
-outcome: "Twaalf weken binnen het FLIZ-team, op beide producten: het merchant-dashboard herbouwd rond de cashback, plus productstrategie, design system en QA."
+outcome: "Maart tot juni 2026 binnen het FLIZ-team, op beide producten: het merchant-dashboard herbouwd rond de cashback, plus productstrategie, design system en QA."
 metrics:
   - value: "2 producten"
     label: "Merchant-dashboard en consumenten-betaalapp"
@@ -28,7 +28,7 @@ metrics:
     label: "Klanten bediend, bij ruim 500 aangesloten bedrijven"
 ---
 
-FLIZpay is een betaalbedrijf uit Berlijn en Londen. Je betaalt een winkel rechtstreeks vanaf je bankrekening en FLIZ betaalt je een percentage terug. Winkels stellen die cashback zelf in, in een apart merchant-dashboard. Ik werkte twaalf weken in het FLIZ-team, onder de design lead en elke dag naast de developers, aan zowel de app als het dashboard.
+FLIZpay is een betaalbedrijf uit Berlijn en Londen. Je betaalt een winkel rechtstreeks vanaf je bankrekening en FLIZ betaalt je een percentage terug. Winkels stellen die cashback zelf in, in een apart merchant-dashboard. Van maart tot juni 2026 werkte ik in het FLIZ-team, onder de design lead en elke dag naast de developers, aan zowel de app als het dashboard.
 
 <p class="note">01 · Het verschil</p>
 
@@ -173,6 +173,12 @@ De identiteit had onder de design lead net een nieuwe richting gekregen, en ik h
 ## AI-gebruik bij FLIZpay
 
 AI vulde de concurrentiematrix, deed het grootste deel van het hernoemen van lagen en schreef de eerste lokalisatievarianten. Gemini genereerde iconen voor de nieuwe merkrichting. Ik schreef de briefings, koos tussen de resultaten en controleerde ze één voor één. Niets wat AI maakte ging ongezien live.
+
+<p class="note">Wat er live ging</p>
+
+## Wat er live ging bij FLIZpay
+
+Alles. Wat de ene dag werd ontworpen, stond de volgende vaak al live. De overhaul maakte het dashboard een stuk helderder, tot en met de first-time hints. Wat ik je niet kan geven is een cijfer: ik vertrok in juni en heb geen getallen om te laten zien.
 
 <p class="note">Wat ik ervan leerde</p>
 

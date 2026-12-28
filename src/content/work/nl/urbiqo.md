@@ -177,11 +177,17 @@ Wat er in code veranderde:
 
 Twee soorten, en die moet je niet door elkaar halen. De build: AI schreef het hele platform onder mijn regie. Het product: Urbiqo leunt zelf op AI die het mis kan hebben, want OCR leest de documenten. Dus heb ik ontworpen voor de missers: handmatige controle vangt de twijfelgevallen, risicoscoring schakelt een mens in en elke statuspil zegt waarom hij rood is.
 
+<p class="note">Onderweg</p>
+
+## Wat ik onderweg veranderde aan Urbiqo
+
+Het meeste. Het Figma-ontwerp was af voordat ik één regel code schreef, en de build was het er steeds mee oneens. Door het zelf eindeloos te testen zag ik wat simpeler kon. De verificatieflows heb ik meer dan eens versimpeld, omdat elke extra stap die in een diagram grondig leek, op een echt scherm een obstakel was. Als ik opnieuw begon, zou ik eerder bouwen en minder tekenen.
+
 <p class="note">Eerlijk gezegd</p>
 
 ## Waar Urbiqo staat, en wat het me leerde
 
-Urbiqo draait sinds 6 juli 2026 op staging, in het Engels en Spaans, van zoeken tot aanvragen, met voorbeeldadvertenties tot de echte komen. De lancering moet nog komen, dus er zijn geen gebruikscijfers om te noemen. Wat het bouwen me leerde:
+Urbiqo draait sinds 6 juli 2026 op staging, in het Engels en Spaans, van zoeken tot aanvragen, met voorbeeldadvertenties tot de echte komen. De lancering moet nog komen: de juridische kant moet eerst klaar zijn voor mogelijke nieuwe huurwetgeving. Er zijn dus geen gebruikscijfers om te noemen. Wat het bouwen me leerde:
 
 - Vertrouwen aan twee kanten is een vak apart. Alles wat het huurders makkelijker maakt, maakt hosts nerveuzer. Die spanning heeft het hele product gevormd.
 - Het idee van een oprichter en een bouwbaar product liggen verder uit elkaar dan het lijkt. Het ontwerpwerk was een heldere visie vertalen naar voorwaarden, statussen en uitzonderingen.
