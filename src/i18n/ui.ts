@@ -70,6 +70,7 @@ const en = {
     status: "Status",
     local: "local",
     cookies: "Cookies",
+    resume: "Download resume (PDF)",
   },
   home: {
     heroLine: [
@@ -280,6 +281,7 @@ const nl: typeof en = {
     status: "Status",
     local: "lokaal",
     cookies: "Cookies",
+    resume: "Download cv (pdf, Engels)",
   },
   home: {
     heroLine: [
@@ -486,6 +488,7 @@ const es: typeof en = {
     status: "Estado",
     local: "local",
     cookies: "Cookies",
+    resume: "Descargar CV (PDF, inglés)",
   },
   home: {
     heroLine: [

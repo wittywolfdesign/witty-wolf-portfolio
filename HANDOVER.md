@@ -137,6 +137,9 @@ from GitHub Desktop; local sessions have no push credentials.
   in the home hero, Three Kings in the footer; see the same section.
 - 23 December 2026: FLIZpay metric corrected, EN, NL and ES: 250,000+ are
   customers served across 500+ partner businesses, not users of the app.
+- 28 December 2026: resume download in the footer (the PDF sits in the root
+  of `public/` under its human file name, the href is encoded, the label is
+  per locale). Not in the sitemap.
 
 ## Open items, as last recorded in the log
 Not all of these were re-checked on 8 December 2026; see the log section

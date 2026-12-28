@@ -1567,3 +1567,10 @@ ring them, amber focus outline); reduced motion; no audio context and no
 oscillator before a click, also after load, scroll and hover; seven rapid
 clicks leave at most two rings' worth of oscillators alive and none two
 seconds later. Screenshots and scripts in `_qa/2026-12-23-christmas/`.
+
+Resume in the footer, 28 December 2026 (Claude Code). `Resume Marco Ramos
+Steinfort.pdf` copied into the root of `public/` with its name untouched; one
+link in the footer's contact column (`footer.resume` in `ui.ts`, EN, NL, ES)
+with an encoded href and a `download` attribute carrying the plain name. No
+new tab, no sitemap entry. The footer is one line taller (332 to 363px on
+desktop).
