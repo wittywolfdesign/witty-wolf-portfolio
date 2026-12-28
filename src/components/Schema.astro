@@ -20,6 +20,8 @@ interface Props {
 const { base, canonical, locale, pathname, breadcrumbLabel, extra = [] } = Astro.props;
 
 const abs = (path: string) => new URL(path, base).href;
+/* every offer points at the services page of the locale being read */
+const servicesUrl = abs(locale === "en" ? "/services/" : `/${locale}/services/`);
 
 const marcoId = "https://wittywolf.design/#marco";
 const studioId = "https://wittywolf.design/#studio";
@@ -73,6 +75,7 @@ const studio = {
   sameAs: [
     "https://www.linkedin.com/company/witty-wolf-design/",
     "https://www.instagram.com/wittywolfdesign/",
+    "https://maps.app.goo.gl/1SdeCae93rjBR8uRA",
   ],
   image: abs("/brand/og-image.png"),
   logo: abs("/brand/og-image.png"),
@@ -89,13 +92,16 @@ const studio = {
   description:
     "Product designer for products that don't need a manual. Clear systems, calm interfaces, real outcomes. Based in Madrid.",
   makesOffer: [
-    "User research",
-    "Product design",
+    "UX research",
+    "UX/UI design",
     "Design systems",
-    "Front-end development",
+    "Websites and front-end development",
+    "Brand identity",
+    "Product design",
   ].map((name) => ({
     "@type": "Service",
     name,
+    url: servicesUrl,
     provider: { "@id": studioId },
     areaServed: "Worldwide",
   })),
@@ -131,6 +137,7 @@ if (segments.length && segments[0] !== "404") {
     const isLast = i === segments.length - 1;
     const name =
       seg === "work" ? T.nav.work :
+      seg === "services" ? T.nav.services :
       seg === "about" ? T.nav.about :
       seg === "contact" ? T.nav.contact :
       seg === "faq" ? T.footer.faq :

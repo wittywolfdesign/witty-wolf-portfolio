@@ -8,6 +8,7 @@ const prefix = locale === "en" ? "" : `/${locale}`;
 const home = locale === "en" ? "/" : `/${locale}/`;
 const isActive = (href: string) => path.startsWith(href);
 const links = [
+  { href: `${prefix}/services/`, label: T.nav.services },
   { href: `${prefix}/about/`, label: T.nav.about },
   { href: `${prefix}/contact/`, label: T.nav.contact },
 ];
@@ -235,6 +236,19 @@ const switcher = locales.filter((l) => !onlyLocale || l === locale).map((l) => (
   @media (max-width: 640px) {
     .nav__wordmark { display: none; }
   }
+  /* Four links plus theme and languages: the longest label sets (ES, and NL
+     by a hair) run out of room just above the two lockup steps, so there the
+     lockup takes its smaller form a little longer. EN is untouched. */
+  @media (min-width: 641px) and (max-width: 719px) {
+    :global(html[lang="es"]) .nav__wordmark { display: none; }
+  }
+  @media (min-width: 641px) and (max-width: 655px) {
+    :global(html[lang="nl"]) .nav__wordmark { display: none; }
+  }
+  @media (min-width: 900px) and (max-width: 959px) {
+    :global(html[lang="es"]) .nav__brand { font-size: 0.95rem; font-weight: 600; gap: 0.6rem; }
+    :global(html[lang="es"]) .nav__wordmark-tail { display: none; }
+  }
 
   /* MENU BUTTON + PANEL, below 640px only. The button wears the theme
      toggle's exact type and hairline underline. */
@@ -256,7 +270,7 @@ const switcher = locales.filter((l) => !onlyLocale || l === locale).map((l) => (
 
     /* the row becomes a panel straight under the bar, full width, solid
        paper (dark surface in dark mode), hairline at the bottom. Stacked:
-       Work, About, Contact, then theme + languages on one row. */
+       Work, Services, About, Contact, then theme + languages on one row. */
     .nav__links {
       position: absolute; left: 0; right: 0; top: 100%;
       display: grid; grid-template-columns: auto 1fr; align-items: center;

@@ -1656,3 +1656,25 @@ new click starts the tune again.
 nothing: nothing told a visitor to click. Added a small text hint beside the
 bells in three languages, gone after the first click of the visit, and three
 soft notes on hover where the browser allows sound.
+
+Services page and keywords, 28 December 2026 (Claude Code), from Marco's
+prompt `20261228 Dienstenpagina en zoekwoorden - prompt voor Code.md`, copy
+verbatim. New `src/pages/services.astro` with thin `nl/` and `es/` wrappers:
+h1 through TypeLine like /work and /about, the intro as a `.lead`
+paragraph, six services as h2 plus paragraph in the `.faq faq--open`
+hairline rows, then the `.btn` CTA to /contact/ and the `.faq__more` link to
+/faq/. Copy in `ui.ts`: `meta.servicesTitle`, `meta.servicesDesc`,
+`nav.services` (also the breadcrumb and footer label) and a `services`
+block. Nav: Services sits between Work and About, no gag. The fourth link
+made the ES nav overflow by up to 53px between 641 and 712px and between 900
+and 952px (NL by 2px at 641 to 644px), so in those bands the lockup keeps
+its smaller form a little longer, scoped with `html[lang]` in `Nav.astro`;
+EN is untouched and the lockup and meta line measure the same as on the
+live site. The NL heading word "Productontwerp" was 1px too wide at 320px,
+so the services h1 drops to 2rem below 350px. Home `homeTitle` and
+`homeDesc` replaced in EN and NL. Schema: Google Business Profile added to
+the studio's `sameAs`, `makesOffer` is now six services each with the
+locale's /services/ URL, `knowsAbout` unchanged. llms.txt lists Services
+under Other pages, the sitemap has the three URLs with alternates. Built
+HTML checked: full text, one h1 and six h2s per locale. Seasonal checks
+rerun clean. Not committed, not pushed: Marco wants to see the nav first.

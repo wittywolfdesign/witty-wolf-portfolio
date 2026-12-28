@@ -50,6 +50,10 @@ lines, one amber accent, mono voice.
 - Nav: full lockup "Witty Wolf Design" in Geist Mono Medium + wolf mark,
   total width aligned with the meta line under it. Meta line reads
   "Marco Ramos Steinfort · Product designer & developer".
+  Links, in order: Work, Services, About, Contact, then theme and languages
+  (same order in the phone menu). In ES the lockup keeps its smaller form up
+  to 719px and from 900 to 959px, and in NL up to 655px, because the four
+  labels need the room.
 - WORK nav link hover gag: types "ATTEMPTS", strikes it, settles back
   (hover only, 2-3s cooldown, only WORK).
 - Case-study hero stamps: each project's brand mark as a faded rubber stamp
@@ -157,6 +161,12 @@ from GitHub Desktop; local sessions have no push credentials.
   in FLIZpay and "Along the way" in Urbiqo and Witty Wolf, each just before
   the closing section. FLIZpay is dated March to June 2026 everywhere, never
   "twelve weeks". Urbiqo's closing names the legal reason launch is ahead.
+- 28 December 2026: services page at /services/, /nl/services/ and
+  /es/services/ (copy in `ui.ts` under `services`, rows share the FAQ rules
+  in `global.css`), linked from the nav between Work and About and from the
+  footer. Home title and description keyword-shaped in EN and NL. Schema:
+  Google Business Profile in the studio's sameAs, six offers pointing at the
+  services page of the locale.
 
 ## Open items, as last recorded in the log
 Not all of these were re-checked on 8 December 2026; see the log section

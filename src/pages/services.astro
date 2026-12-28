@@ -1,0 +1,61 @@
+---
+import Base from "../layouts/Base.astro";
+import TypeLine from "../components/TypeLine.astro";
+import { t, type Locale } from "../i18n/ui";
+
+const locale = (Astro.currentLocale ?? "en") as Locale;
+const T = t(locale);
+const prefix = locale === "en" ? "" : `/${locale}`;
+---
+
+<Base title={T.meta.servicesTitle} description={T.meta.servicesDesc}>
+  <section class="section services-top">
+    <div class="wrap">
+      <h1 class="services-top__title">
+        <TypeLine segments={[{ text: T.services.heading }]} />
+      </h1>
+      <script is:inline data-astro-rerun>
+        if (!matchMedia("(prefers-reduced-motion: reduce)").matches) {
+          const f = document.querySelector(".tw-fallback");
+          if (f) f.style.visibility = "hidden";
+        }
+      </script>
+      <p class="lead services-top__intro">{T.services.intro}</p>
+    </div>
+  </section>
+
+  {/* every service a real h2 with one paragraph, in the FAQ page's hairline
+       rows (shared rules in global.css): plain text, nothing to click */}
+  <section class="section--tight">
+    <div class="wrap">
+      <div class="faq faq--open">
+        {T.services.items.map((item) => (
+          <div class="faq__item">
+            <h2 class="mono faq__q">{item.h}</h2>
+            <p class="faq__a">{item.p}</p>
+          </div>
+        ))}
+      </div>
+      <div class="services-end">
+        <a href={`${prefix}/contact/`} class="btn">
+          {T.services.cta} <span class="arrow" aria-hidden="true">&rarr;</span>
+        </a>
+        <a class="faq__more mono" href={`${prefix}/faq/`}>{T.services.faqLink} &rarr;</a>
+      </div>
+    </div>
+  </section>
+</Base>
+
+<style>
+  .services-top { padding-bottom: clamp(1rem, 3vw, 2rem); }
+  .services-top__title { max-width: 24ch; }
+  /* the narrowest phones: the longest single word of the heading (NL
+     "Productontwerp") has to fit the column */
+  @media (max-width: 349px) { .services-top__title { font-size: 2rem; } }
+  .services-top__intro { max-width: 62ch; margin-top: 1.25rem; }
+  .services-end {
+    display: flex; flex-wrap: wrap; align-items: center; gap: 1.25rem 2rem;
+    margin-top: 2.5rem;
+  }
+  .services-end .faq__more { margin-top: 0; }
+</style>

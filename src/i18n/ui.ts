@@ -32,9 +32,9 @@ const roleText = {
 
 const en = {
   meta: {
-    homeTitle: "Marco Ramos Steinfort · Product Designer · Witty Wolf Design",
+    homeTitle: "Freelance product designer (UX/UI) in Madrid · Marco Ramos Steinfort",
     homeDesc:
-      "Product designer for products that don't need a manual. Clear systems, calm interfaces, real outcomes. Based in Madrid.",
+      "Marco Ramos Steinfort is a freelance product designer in Madrid who also builds the front end. UX research, UX/UI design, design systems and websites for startups and small businesses, in Madrid or remote.",
     workTitle: "Product design case studies · Marco Ramos Steinfort · Witty Wolf Design",
     workDesc: "Six case studies from Witty Wolf Design: the problem, what I did about it and what changed.",
     aboutTitle: "About · Marco Ramos Steinfort · Witty Wolf Design",
@@ -46,6 +46,9 @@ const en = {
     faqTitle: "Questions about working with Marco Ramos Steinfort · Witty Wolf Design",
     faqDesc:
       "What you can hire Marco Ramos Steinfort for, what it costs, how a project starts and how he uses AI. Eleven straight answers.",
+    servicesTitle: "Freelance product design, UX/UI and web build in Madrid · Marco Ramos Steinfort",
+    servicesDesc:
+      "UX research, UX/UI design, design systems, websites and brand identity by Marco Ramos Steinfort, freelance product designer in Madrid. Day rate or fixed price, in Madrid or remote.",
     notFoundTitle: "Lost the scent · Witty Wolf Design",
     /* case-study <title> tail, and an optional sentence put in front of
        the case summary in the meta description */
@@ -56,6 +59,7 @@ const en = {
   nav: {
     work: "Work",
     gagWord: "Attempts",
+    services: "Services",
     about: "About",
     contact: "Contact",
     themeDark: "dark",
@@ -66,6 +70,20 @@ const en = {
     menuOpen: "menu",
     menuClose: "close",
     role: roleText.en,
+  },
+  services: {
+    heading: "Product design and build, freelance from Madrid",
+    intro: "I am Marco Ramos Steinfort, a freelance product designer (UX/UI) based in Madrid. I design digital products and websites and build the front end myself, so what you see designed is what ships. I work with companies, startups and autónomos, in Madrid or remote, in English and Dutch.",
+    items: [
+      { h: "UX research", p: "Getting to know the people who will use your product before I touch a screen. Interviews, competitor comparison and testing what already exists." },
+      { h: "UX/UI design", p: "Flows, wireframes and interfaces in Figma, for web apps, dashboards and mobile apps. Clear enough that nobody needs a manual." },
+      { h: "Design systems", p: "Tokens, components and variables, set up so the next designer or developer does not have to guess." },
+      { h: "Websites and front-end build", p: "Designed and built by the same person, in Astro, Next.js and React. No handoff document, no back-and-forth." },
+      { h: "Brand identity", p: "A logo, colours, type and tone of voice, when a product needs a face to go with it." },
+      { h: "What it costs", p: "A day rate or a fixed price per project, whichever suits the job. Send me a short description and you get an honest estimate back." },
+    ],
+    cta: "Tell me about your project",
+    faqLink: "Common questions",
   },
   footer: {
     contact: "Contact",
@@ -267,9 +285,9 @@ const en = {
 
 const nl: typeof en = {
   meta: {
-    homeTitle: "Marco Ramos Steinfort · Product Designer · Witty Wolf Design",
+    homeTitle: "Freelance productontwerper (UX/UI) in Madrid · Marco Ramos Steinfort",
     homeDesc:
-      "Product designer voor producten die geen handleiding nodig hebben. Heldere systemen, kalme interfaces, echte uitkomsten. Vanuit Madrid.",
+      "Marco Ramos Steinfort is een freelance productontwerper in Madrid die ook de front-end bouwt. UX-onderzoek, UX/UI-design, design systems en websites voor startups en kleine bedrijven, in Madrid of op afstand.",
     workTitle: "Cases productontwerp · Marco Ramos Steinfort · Witty Wolf Design",
     workDesc: "Zes cases van Witty Wolf Design: het probleem, wat ik eraan deed en wat er veranderde.",
     aboutTitle: "Over · Marco Ramos Steinfort · Witty Wolf Design",
@@ -281,6 +299,9 @@ const nl: typeof en = {
     faqTitle: "Vragen over samenwerken met Marco Ramos Steinfort · Witty Wolf Design",
     faqDesc:
       "Waarvoor je Marco Ramos Steinfort kunt inhuren, wat het kost, hoe een project begint en hoe hij AI gebruikt. Elf eerlijke antwoorden.",
+    servicesTitle: "Freelance productontwerp, UX/UI en webbouw vanuit Madrid · Marco Ramos Steinfort",
+    servicesDesc:
+      "UX-onderzoek, UX/UI-design, design systems, websites en huisstijl door Marco Ramos Steinfort, freelance productontwerper in Madrid. Dagtarief of vaste prijs, in Madrid of op afstand.",
     notFoundTitle: "Spoor kwijt · Witty Wolf Design",
     caseTitleTail: "Witty Wolf",
     caseDescLead: "",
@@ -289,6 +310,7 @@ const nl: typeof en = {
   nav: {
     work: "Werk",
     gagWord: "Pogingen",
+    services: "Diensten",
     about: "Over",
     contact: "Contact",
     themeDark: "donker",
@@ -299,6 +321,20 @@ const nl: typeof en = {
     menuOpen: "menu",
     menuClose: "sluiten",
     role: roleText.nl,
+  },
+  services: {
+    heading: "Productontwerp en bouw, freelance vanuit Madrid",
+    intro: "Ik ben Marco Ramos Steinfort, freelance productontwerper (UX/UI) in Madrid. Ik ontwerp digitale producten en websites en bouw de front-end zelf, dus wat je ontworpen ziet, is wat er live gaat. Ik werk met bedrijven, startups en autónomos, in Madrid of op afstand, in het Nederlands en Engels.",
+    items: [
+      { h: "UX-onderzoek", p: "De mensen leren kennen die je product gaan gebruiken, voordat ik een scherm aanraak. Interviews, concurrenten vergelijken en testen wat er al is." },
+      { h: "UX/UI-design", p: "Flows, wireframes en interfaces in Figma, voor webapps, dashboards en mobiele apps. Zo helder dat niemand een handleiding nodig heeft." },
+      { h: "Design systems", p: "Tokens, componenten en variabelen, zo opgezet dat de volgende ontwerper of developer niet hoeft te gokken." },
+      { h: "Websites en front-end", p: "Ontworpen en gebouwd door dezelfde persoon, in Astro, Next.js en React. Geen overdrachtsdocument, geen heen-en-weer." },
+      { h: "Huisstijl", p: "Een logo, kleuren, typografie en tone of voice, als een product er een gezicht bij nodig heeft." },
+      { h: "Wat het kost", p: "Een dagtarief of een vaste prijs per project, wat het beste bij de klus past. Stuur me een korte omschrijving en je krijgt een eerlijke schatting terug." },
+    ],
+    cta: "Vertel me over je project",
+    faqLink: "Veelgestelde vragen",
   },
   footer: {
     contact: "Contact",
@@ -508,6 +544,9 @@ const es: typeof en = {
     faqTitle: "Preguntas frecuentes sobre trabajar con Marco Ramos Steinfort · Diseñador de producto UX/UI en Madrid",
     faqDesc:
       "Para qué puedes contratar a Marco Ramos Steinfort, cuánto cuesta, cómo empieza un proyecto y cómo usa la IA. Once respuestas directas.",
+    servicesTitle: "Servicios de diseño de producto UX/UI y desarrollo web freelance en Madrid · Marco Ramos Steinfort",
+    servicesDesc:
+      "Investigación UX, diseño UX/UI, design systems, webs e identidad de marca por Marco Ramos Steinfort, diseñador de producto freelance en Madrid. Tarifa diaria o precio cerrado, en Madrid o en remoto.",
     notFoundTitle: "Rastro perdido · Witty Wolf Design",
     caseTitleTail: "Marco Ramos Steinfort, diseñador de producto en Madrid",
     caseDescLead: "Marco Ramos Steinfort, diseñador de producto UX/UI en Madrid.",
@@ -516,6 +555,7 @@ const es: typeof en = {
   nav: {
     work: "Trabajo",
     gagWord: "Intentos",
+    services: "Servicios",
     about: "Sobre mí",
     contact: "Contacto",
     themeDark: "oscuro",
@@ -526,6 +566,20 @@ const es: typeof en = {
     menuOpen: "menú",
     menuClose: "cerrar",
     role: roleText.es,
+  },
+  services: {
+    heading: "Diseño de producto y desarrollo, freelance desde Madrid",
+    intro: "Soy Marco Ramos Steinfort, diseñador de producto (UX/UI) freelance en Madrid. Diseño productos digitales y webs y construyo yo mismo el front-end, así que lo que ves diseñado es lo que se publica. Trabajo con empresas, startups y autónomos, en Madrid o en remoto, en inglés y neerlandés.",
+    items: [
+      { h: "Investigación UX", p: "Conocer a las personas que van a usar tu producto antes de tocar una pantalla. Entrevistas, comparación de competidores y pruebas de lo que ya existe." },
+      { h: "Diseño UX/UI", p: "Flujos, wireframes e interfaces en Figma, para aplicaciones web, paneles y apps móviles. Tan claro que nadie necesita un manual." },
+      { h: "Design systems", p: "Tokens, componentes y variables, organizados para que el siguiente diseñador o desarrollador no tenga que adivinar." },
+      { h: "Webs y desarrollo front-end", p: "Diseñadas y construidas por la misma persona, en Astro, Next.js y React. Sin documento de traspaso, sin idas y vueltas." },
+      { h: "Identidad de marca", p: "Logo, colores, tipografía y tono de voz, cuando un producto necesita una cara que lo acompañe." },
+      { h: "Cuánto cuesta", p: "Tarifa diaria o precio cerrado por proyecto, según lo que mejor encaje con el trabajo. Envíame una descripción breve y recibirás una estimación honesta." },
+    ],
+    cta: "Cuéntame tu proyecto",
+    faqLink: "Preguntas frecuentes",
   },
   footer: {
     contact: "Contacto",

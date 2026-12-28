@@ -56,6 +56,7 @@ ${faqLines.join("\n\n")}
 ## Other pages
 
 - [Work index](https://wittywolf.design/work/)
+- [Services](https://wittywolf.design/services/)
 - [About](https://wittywolf.design/about/)
 - [Contact](https://wittywolf.design/contact/)
 - [FAQ](https://wittywolf.design/faq/)

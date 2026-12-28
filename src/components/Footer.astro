@@ -38,6 +38,7 @@ const prefix = Astro.currentLocale && Astro.currentLocale !== "en" ? `/${Astro.c
       <XmasKings />
       <span>&copy; {year} Witty Wolf Design</span>
       <span>Designed &amp; built in Madrid. Pencils kept close.</span>
+      <a class="foot__link" href={`${prefix}/services/`}>{T.nav.services}</a>
       <a class="foot__link" href={`${prefix}/faq/`}>{T.footer.faq}</a>
       {/* reopens the consent banner so a visitor can change their mind */}
       <button class="foot__cookies" type="button" data-consent-reopen>{T.footer.cookies}</button>
