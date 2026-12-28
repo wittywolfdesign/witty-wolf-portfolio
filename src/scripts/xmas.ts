@@ -18,8 +18,13 @@ function jingle() {
     window.AudioContext ?? (window as any).webkitAudioContext;
   if (!AC) return;
   ctx ??= new AC();
-  if (ctx.state === "suspended") void ctx.resume();
-  const t0 = ctx.currentTime + 0.02;
+  // wait until the context really runs, so the first strikes are not lost
+  if (ctx.state === "running") ring(ctx);
+  else ctx.resume().then(() => ring(ctx!)).catch(() => {});
+}
+
+function ring(ctx: AudioContext) {
+  const t0 = ctx.currentTime + 0.06;
 
   // a new ring replaces the one still sounding: clicks never stack
   if (voice) {
@@ -29,30 +34,30 @@ function jingle() {
     window.setTimeout(() => old.out.disconnect(), 200);
   }
   const out = ctx.createGain();
-  out.gain.value = 0.05; // low on purpose
+  out.gain.value = 0.3; // clearly audible on laptop speakers; 0.05 was not
   out.connect(ctx.destination);
   const oscs: OscillatorNode[] = [];
   const mine = (voice = { out, oscs });
 
-  // six small strikes inside about a second, each a bright inharmonic
+  // six small strikes over a good second, each a bright inharmonic
   // "ting" with its own slight detune and timing drift
-  const pitches = [2950, 3520, 2640, 3940, 3130, 3520];
+  const pitches = [1760, 2093, 1568, 2349, 1865, 2093];
   let t = t0;
   pitches.forEach((base, i) => {
     const f = base * (1 + (Math.random() - 0.5) * 0.06);
     const level = (i === 0 ? 1 : 0.55 + Math.random() * 0.4) * (1 - i * 0.07);
-    const ring = 0.2 + Math.random() * 0.14;
+    const decay = 0.6 + Math.random() * 0.25;
     [[1, 1], [2.76, 0.42], [5.4, 0.16]].forEach(([ratio, amp]) => {
-      const osc = ctx!.createOscillator();
-      const g = ctx!.createGain();
+      const osc = ctx.createOscillator();
+      const g = ctx.createGain();
       osc.type = "sine";
       osc.frequency.value = f * ratio;
       g.gain.setValueAtTime(0, t);
       g.gain.linearRampToValueAtTime(level * amp, t + 0.004);
-      g.gain.exponentialRampToValueAtTime(0.0001, t + ring / Math.sqrt(ratio));
+      g.gain.exponentialRampToValueAtTime(0.0001, t + decay / Math.sqrt(ratio));
       osc.connect(g).connect(out);
       osc.start(t);
-      osc.stop(t + ring + 0.05);
+      osc.stop(t + decay + 0.05);
       oscs.push(osc);
     });
     t += 0.1 + Math.random() * 0.08;
@@ -60,7 +65,7 @@ function jingle() {
   window.setTimeout(() => {
     out.disconnect();
     if (voice === mine) voice = undefined;
-  }, 1500);
+  }, 2500);
 }
 
 /* ---------- swing (hover and click; the arrival swing is CSS) ---------- */

@@ -85,7 +85,7 @@ lines, one amber accent, mono voice.
   `.witty__fig`, which carries its size and tilt).
 - The bells are a real button (label in `ui.ts`, `a11y.bells`, EN, NL, ES):
   one swing on arrival, a silent swing on hover, and a click, tap, Enter or
-  Space swings them and plays a soft jingle of about one second. The sound
+  Space swings them and plays a jingle of just over a second. The sound
   is Web Audio, no file; the audio context is created on the first click and
   never before; a new ring replaces the one still sounding. With reduced
   motion the sound stays and the swing goes. One small bell in a 44px target

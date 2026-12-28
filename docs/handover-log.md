@@ -1640,3 +1640,9 @@ site along the way" before "The most honest test there is". Each new
 section has its margin label, anchor id and section index entry, checked in
 the built HTML of all nine pages. The FLIZpay metric from e5cc41c (customers
 served, across 500+ partner businesses) was merged in before this and stays.
+
+**28 December 2026, bell jingle made audible.** The click did start the
+jingle, but at about -40 dB RMS it could not be heard on normal speakers.
+Now about 20 dB louder (master gain 0.05 to 0.3), pitched lower with a longer
+decay, and it waits for the audio context to run so the first strikes are
+not lost. Measured in Chrome at 1440 and 390px; peak stays near -7 dB.
