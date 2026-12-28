@@ -1646,3 +1646,8 @@ jingle, but at about -40 dB RMS it could not be heard on normal speakers.
 Now about 20 dB louder (master gain 0.05 to 0.3), pitched lower with a longer
 decay, and it waits for the audio context to run so the first strikes are
 not lost. Measured in Chrome at 1440 and 390px; peak stays near -7 dB.
+
+**28 December 2026, bells play "Jingle Bells" (Marco's pick from four
+sounds).** A click plays the opening line of the tune (1857, public domain),
+3.7 seconds, in place of the six random strikes. Still Web Audio, no file; a
+new click starts the tune again.

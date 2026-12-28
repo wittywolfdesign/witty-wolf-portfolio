@@ -2,7 +2,7 @@
 //  - the footer tree draws on, and the Three Kings walk in, once, when they
 //    scroll into view
 //  - the bells are a button: hover swings them silently, a click or tap
-//    swings them and plays a short soft jingle
+//    swings them and plays the first line of "Jingle Bells"
 // Sound is made with Web Audio, no file. The audio context is created on
 // the first click and never before; nothing here makes sound on load,
 // scroll or hover. Out of season nothing is displayed, so nothing binds.
@@ -39,33 +39,37 @@ function ring(ctx: AudioContext) {
   const oscs: OscillatorNode[] = [];
   const mine = (voice = { out, oscs });
 
-  // six small strikes over a good second, each a bright inharmonic
-  // "ting" with its own slight detune and timing drift
-  const pitches = [1760, 2093, 1568, 2349, 1865, 2093];
-  let t = t0;
-  pitches.forEach((base, i) => {
-    const f = base * (1 + (Math.random() - 0.5) * 0.06);
-    const level = (i === 0 ? 1 : 0.55 + Math.random() * 0.4) * (1 - i * 0.07);
-    const decay = 0.6 + Math.random() * 0.25;
-    [[1, 1], [2.76, 0.42], [5.4, 0.16]].forEach(([ratio, amp]) => {
+  // the opening line of "Jingle Bells" (Pierpont, 1857, public domain) on a
+  // small bell: [frequency in Hz, beat, decay in seconds]
+  const C = 1046.5, D = 1174.7, E = 1318.5, G = 1568;
+  const beat = 0.2;
+  const notes = [
+    [E, 0, 0.7], [E, 1, 0.7], [E, 2, 0.7],
+    [E, 4, 0.7], [E, 5, 0.7], [E, 6, 0.7],
+    [E, 8, 0.7], [G, 9, 0.7], [C, 10, 0.7], [D, 11.5, 0.7], [E, 12, 1.2],
+  ];
+  notes.forEach(([f, at, decay]) => {
+    const t = t0 + at * beat;
+    // each strike: the note plus three quieter bell partials
+    [[1, 1], [2, 0.35], [2.76, 0.22], [5.4, 0.07]].forEach(([ratio, amp]) => {
+      const end = t + decay / Math.sqrt(ratio);
       const osc = ctx.createOscillator();
       const g = ctx.createGain();
       osc.type = "sine";
       osc.frequency.value = f * ratio;
       g.gain.setValueAtTime(0, t);
-      g.gain.linearRampToValueAtTime(level * amp, t + 0.004);
-      g.gain.exponentialRampToValueAtTime(0.0001, t + decay / Math.sqrt(ratio));
+      g.gain.linearRampToValueAtTime(amp, t + 0.004);
+      g.gain.exponentialRampToValueAtTime(amp * 0.0015, end);
       osc.connect(g).connect(out);
       osc.start(t);
-      osc.stop(t + decay + 0.05);
+      osc.stop(end);
       oscs.push(osc);
     });
-    t += 0.1 + Math.random() * 0.08;
   });
   window.setTimeout(() => {
     out.disconnect();
     if (voice === mine) voice = undefined;
-  }, 2500);
+  }, 4500);
 }
 
 /* ---------- swing (hover and click; the arrival swing is CSS) ---------- */
