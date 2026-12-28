@@ -1651,3 +1651,8 @@ not lost. Measured in Chrome at 1440 and 390px; peak stays near -7 dB.
 sounds).** A click plays the opening line of the tune (1857, public domain),
 3.7 seconds, in place of the six random strikes. Still Web Audio, no file; a
 new click starts the tune again.
+
+**28 December 2026, bells say they can be clicked.** Marco hovered and heard
+nothing: nothing told a visitor to click. Added a small text hint beside the
+bells in three languages, gone after the first click of the visit, and three
+soft notes on hover where the browser allows sound.

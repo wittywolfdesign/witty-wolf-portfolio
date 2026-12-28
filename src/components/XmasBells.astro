@@ -1,10 +1,12 @@
 ---
 /* Three small line-drawn bells hanging from the meta line's hairline. A real
    button: a click or tap swings them and plays the first line of "Jingle
-   Bells" with Web Audio (src/scripts/xmas.ts); hover swings them silently.
+   Bells" with Web Audio (src/scripts/xmas.ts); hover swings them and,
+   where the browser allows it, plays three soft notes. The hint says that
+   they can be clicked and goes after the first click of the visit.
    Shown, and focusable, only in season. */
-interface Props { label: string }
-const { label } = Astro.props;
+interface Props { label: string; hint: string }
+const { label, hint } = Astro.props;
 const bells = [
   { x: 13, len: 9, tilt: -5 },
   { x: 30, len: 19, tilt: 3 },
@@ -25,4 +27,5 @@ const bells = [
       </g>
     ))}
   </svg>
+  <span class="xbells__hint mono" aria-hidden="true">{hint}</span>
 </button>

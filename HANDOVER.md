@@ -84,10 +84,13 @@ lines, one amber accent, mono voice.
   so it takes the theme-flip beat with the wolf; Witty's image sits in
   `.witty__fig`, which carries its size and tilt).
 - The bells are a real button (label in `ui.ts`, `a11y.bells`, EN, NL, ES):
-  one swing on arrival, a silent swing on hover, and a click, tap, Enter or
+  one swing on arrival, and a click, tap, Enter or
   Space swings them and plays the first line of "Jingle Bells" (3.7s). The sound
-  is Web Audio, no file; the audio context is created on the first click and
-  never before; a new ring replaces the one still sounding. With reduced
+  is Web Audio, no file; a new ring replaces the one still sounding. Hover
+  swings them and plays the first three notes, softer, but only once the
+  visitor has clicked somewhere on the page (browsers block it before). A
+  small hint beside them (`a11y.bellsHint`: click me, klik maar, haz clic)
+  shows until the first click of the visit (sessionStorage `bells-rung`). With reduced
   motion the sound stays and the swing goes. One small bell in a 44px target
   below 640px, just left of centre so it clears the case-page back link.
 - Fireworks (`XmasFireworks.astro`, home hero only): five line bursts, 0.7s

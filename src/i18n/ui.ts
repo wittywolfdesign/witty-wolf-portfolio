@@ -52,7 +52,7 @@ const en = {
     caseTitleTail: "Witty Wolf",
     caseDescLead: "",
   },
-  a11y: { skip: "Skip to content", brandHome: "Witty Wolf Design, home", primaryNav: "Primary", bells: "Ring the bells" },
+  a11y: { skip: "Skip to content", brandHome: "Witty Wolf Design, home", primaryNav: "Primary", bells: "Ring the bells", bellsHint: "click me" },
   nav: {
     work: "Work",
     gagWord: "Attempts",
@@ -285,7 +285,7 @@ const nl: typeof en = {
     caseTitleTail: "Witty Wolf",
     caseDescLead: "",
   },
-  a11y: { skip: "Direct naar de inhoud", brandHome: "Witty Wolf Design, home", primaryNav: "Hoofdnavigatie", bells: "Laat de klokjes klinken" },
+  a11y: { skip: "Direct naar de inhoud", brandHome: "Witty Wolf Design, home", primaryNav: "Hoofdnavigatie", bells: "Laat de klokjes klinken", bellsHint: "klik maar" },
   nav: {
     work: "Werk",
     gagWord: "Pogingen",
@@ -512,7 +512,7 @@ const es: typeof en = {
     caseTitleTail: "Marco Ramos Steinfort, diseñador de producto en Madrid",
     caseDescLead: "Marco Ramos Steinfort, diseñador de producto UX/UI en Madrid.",
   },
-  a11y: { skip: "Saltar al contenido", brandHome: "Witty Wolf Design, inicio", primaryNav: "Navegación principal", bells: "Haz sonar las campanillas" },
+  a11y: { skip: "Saltar al contenido", brandHome: "Witty Wolf Design, inicio", primaryNav: "Navegación principal", bells: "Haz sonar las campanillas", bellsHint: "haz clic" },
   nav: {
     work: "Trabajo",
     gagWord: "Intentos",

@@ -1,11 +1,13 @@
 // Seasonal layer behaviour (see src/season.ts and src/styles/xmas.css).
 //  - the footer tree draws on, and the Three Kings walk in, once, when they
 //    scroll into view
-//  - the bells are a button: hover swings them silently, a click or tap
-//    swings them and plays the first line of "Jingle Bells"
+//  - the bells are a button: a click or tap swings them and plays the first
+//    line of "Jingle Bells"; hover swings them and plays its first three
+//    notes, softer
 // Sound is made with Web Audio, no file. The audio context is created on
-// the first click and never before; nothing here makes sound on load,
-// scroll or hover. Out of season nothing is displayed, so nothing binds.
+// demand. Browsers block sound until the visitor has clicked or typed
+// somewhere on the page, so hover stays silent before that; nothing here
+// makes sound on load or scroll. Out of season nothing is displayed, so nothing binds.
 const reduced = matchMedia("(prefers-reduced-motion: reduce)");
 let abort: AbortController | undefined;
 
@@ -13,17 +15,17 @@ let abort: AbortController | undefined;
 let ctx: AudioContext | undefined;
 let voice: { out: GainNode; oscs: OscillatorNode[] } | undefined; // the jingle now sounding, if any
 
-function jingle() {
+function jingle(teaser = false) {
   const AC: typeof AudioContext | undefined =
     window.AudioContext ?? (window as any).webkitAudioContext;
   if (!AC) return;
   ctx ??= new AC();
   // wait until the context really runs, so the first strikes are not lost
-  if (ctx.state === "running") ring(ctx);
-  else ctx.resume().then(() => ring(ctx!)).catch(() => {});
+  if (ctx.state === "running") ring(ctx, teaser);
+  else ctx.resume().then(() => ring(ctx!, teaser)).catch(() => {});
 }
 
-function ring(ctx: AudioContext) {
+function ring(ctx: AudioContext, teaser: boolean) {
   const t0 = ctx.currentTime + 0.06;
 
   // a new ring replaces the one still sounding: clicks never stack
@@ -34,7 +36,7 @@ function ring(ctx: AudioContext) {
     window.setTimeout(() => old.out.disconnect(), 200);
   }
   const out = ctx.createGain();
-  out.gain.value = 0.3; // clearly audible on laptop speakers; 0.05 was not
+  out.gain.value = teaser ? 0.15 : 0.3; // 0.3 is clearly audible on laptop speakers; 0.05 was not
   out.connect(ctx.destination);
   const oscs: OscillatorNode[] = [];
   const mine = (voice = { out, oscs });
@@ -48,7 +50,7 @@ function ring(ctx: AudioContext) {
     [E, 4, 0.7], [E, 5, 0.7], [E, 6, 0.7],
     [E, 8, 0.7], [G, 9, 0.7], [C, 10, 0.7], [D, 11.5, 0.7], [E, 12, 1.2],
   ];
-  notes.forEach(([f, at, decay]) => {
+  (teaser ? notes.slice(0, 3) : notes).forEach(([f, at, decay]) => {
     const t = t0 + at * beat;
     // each strike: the note plus three quieter bell partials
     [[1, 1], [2, 0.35], [2.76, 0.22], [5.4, 0.07]].forEach(([ratio, amp]) => {
@@ -69,7 +71,7 @@ function ring(ctx: AudioContext) {
   window.setTimeout(() => {
     out.disconnect();
     if (voice === mine) voice = undefined;
-  }, 4500);
+  }, teaser ? 1300 : 4500);
 }
 
 /* ---------- swing (hover and click; the arrival swing is CSS) ---------- */
@@ -90,10 +92,26 @@ function initXmas() {
 
   const bells = document.querySelector<HTMLElement>("[data-xmas-bells]");
   if (bells) {
-    bells.addEventListener("click", () => { swing(bells); jingle(); }, { signal });
+    let rung = false;
+    try { rung = sessionStorage.getItem("bells-rung") === "1"; } catch {}
+    bells.toggleAttribute("data-rung", rung);
+    bells.addEventListener("click", () => {
+      swing(bells);
+      jingle();
+      bells.setAttribute("data-rung", "");
+      try { sessionStorage.setItem("bells-rung", "1"); } catch {}
+    }, { signal });
     bells.addEventListener(
       "pointerenter",
-      (e) => { if (e.pointerType === "mouse") swing(bells); },
+      (e) => {
+        if (e.pointerType !== "mouse") return;
+        swing(bells);
+        // a short stay, so a mouse on its way to the menu makes no sound
+        window.setTimeout(() => {
+          if (!signal.aborted && !voice && bells.matches(":hover") && navigator.userActivation?.hasBeenActive)
+            jingle(true);
+        }, 150);
+      },
       { signal }
     );
   }
