@@ -5,7 +5,7 @@ tagline: "Verificar a hosts e inquilinos antes de que algo salga mal"
 summary: "Cómo inquilinos excluidos y hosts con aversión al riesgo acaban en la misma plataforma."
 year: "Desde 2025"
 publishDate: "2026-07-08"
-dateModified: "2026-07-29"
+dateModified: "2026-12-28"
 role: "Product Designer, Co-founder & Developer"
 discipline: ["Research", "Diseño de producto", "Design system", "Front-end"]
 thumb: "/thumbs/urbiqo.svg"
@@ -28,52 +28,13 @@ metrics:
     label: "Inquilinos y hosts, una plataforma"
 ---
 
-Madrid crece y su mercado de alquiler no le sigue el ritmo. Los filtros
-viven en otra década: sin contrato indefinido, no hay piso. Eso deja fuera
-a inquilinos solventes y obliga a los hosts a elegir de un grupo más
-pequeño y más uniforme.
+Madrid está en pleno auge y su mercado de alquiler no ha seguido el ritmo. Los filtros se quedaron en otra década: sin contrato indefinido, no hay piso. Eso deja fuera a inquilinos que pueden pagar perfectamente y deja a los hosts eligiendo entre menos candidatos. Urbiqo es la plataforma de alquiler que cofundé para arreglarlo. La diseñé y después la construí.
 
-<p class="note">El muro de papeleo</p>
+<p class="note">01 · El problema</p>
 
-## Solvente, y aun así fuera
+## El problema que resuelve Urbiqo: solvente, y aun así fuera
 
-En Urbiqo, freelancers y expats se dan contra puertas cerradas, rechazados por no
-tener una nómina estándar por muy solventes que sean. Los hosts también
-están atrapados: el papeleo rígido es la única herramienta de riesgo que
-existe, así que la usan. Urbiqo no tira ese papeleo; añade más formas de
-entrar. Un inquilino puede nombrar un avalista, la ayuda de la familia
-cuenta como respuesta real a cómo se cubre el alquiler, y un paso opcional
-de contexto le deja contar a los hosts quién es: por qué se muda, cómo
-vive, cómo alquiló antes. Los hosts deciden con más evidencia, y los
-inquilinos solventes no tradicionales cruzan la puerta.
-
-> El problema nunca fue el anuncio. Era el salto de fe a ambos lados del anuncio.
-
-<p class="note">Trabajo de base</p>
-
-## Mapear el recorrido completo
-
-Antes de cualquier pantalla, mapeé el flujo completo de Urbiqo para los dos lados:
-cada punto de decisión desde el primer login hasta la verificación, la
-solicitud y el pago. Se convirtió en la fuente de verdad de qué diseñar
-primero. También fijó tres reglas que el producto debía respetar: mirar
-anuncios sigue abierto sin cuenta, la verificación se vuelve obligatoria
-al solicitar o publicar, y un perfil verificado se reutiliza entre
-solicitudes.
-
-<figure class="fig fig--bleed fig--sheet">
-  <img src="/work/urbiqo/urbiqo-user-flow.png" alt="Flujo de usuario en carriles para inquilinos y hosts, desde el primer login hasta la verificación, la solicitud y el pago" loading="lazy" />
-  <figcaption>El flujo completo, ambos lados, del primer login al pago.</figcaption>
-</figure>
-
-<figure class="fig fig--mid fig--pin">
-  <img src="/work/urbiqo/urbiqo-user-flow-detail.png" alt="Detalle del flujo a tamaño de lectura: el host elige freemium o premium, paga con Visa, Bizum o PayPal, pasa la verificación y solo entonces llega al estado de host verificado" loading="lazy" />
-  <figcaption>El mismo mapa a tamaño de lectura: el host elige freemium o premium, paga, y solo un host verificado puede publicar.</figcaption>
-</figure>
-
-## Dos lados, un problema
-
-Urbiqo tiene que sostener dos realidades a la vez.
+A autónomos y expatriados los rechazan por no tener una nómina estándar, ganen lo que ganen. Los hosts también están atrapados: el papeleo es su única herramienta para medir el riesgo, así que la usan. Un mes vacío cuesta dinero, un mes impagado cuesta más.
 
 <div class="board">
   <div>
@@ -91,59 +52,39 @@ Urbiqo tiene que sostener dos realidades a la vez.
   </div>
 </div>
 
-La apuesta de Urbiqo: validar fiabilidad, no solo salario.
+Urbiqo mantiene el papeleo y añade más puertas de entrada. Los extractos bancarios y las facturas cuentan junto a la nómina, porque muestran los ingresos tal como son ahora. Las cartas de empresa y las declaraciones de la renta se consideraron y se descartaron: las dos van con retraso. Los inquilinos pueden indicar un avalista, y un paso opcional les permite contar a los hosts por qué se mudan y cómo alquilaron antes.
 
-<p class="note">01 · Verificación</p>
+> El problema nunca fue el anuncio. Era el salto de fe a ambos lados del anuncio.
 
-## Un filtro más justo
+<p class="note">02 · Verificación</p>
 
-En Urbiqo, puse pruebas alternativas junto a la nómina clásica: extractos bancarios y
-facturas. Las cartas del empleador y las declaraciones de impuestos se
-consideraron y se descartaron, ambas van por detrás del flujo de caja
-real. Los extractos y las facturas lo reflejan en tiempo real, y se
-validan con OCR y revisión manual para los casos límite.
+## Cómo funciona la verificación en Urbiqo
 
-Un service blueprint mapea la lógica de backend que adapta los requisitos
-de verificación al estado de la persona, aceptando facturas para
-freelancers, por ejemplo.
+Antes de cualquier pantalla, mapeé el flujo completo de ambos lados, desde el primer inicio de sesión hasta el pago. Ese mapa fijó tres reglas: se puede explorar sin cuenta, la verificación es obligatoria al solicitar o al publicar, y un perfil verificado sirve para todas las solicitudes.
+
+<figure class="fig fig--bleed fig--sheet">
+  <img src="/work/urbiqo/urbiqo-user-flow.png" alt="Flujo de usuario en carriles para inquilinos y hosts, desde el primer login hasta la verificación, la solicitud y el pago" loading="lazy" />
+  <figcaption>El flujo completo, ambos lados, del primer login al pago.</figcaption>
+</figure>
+
+<figure class="fig fig--mid fig--pin">
+  <img src="/work/urbiqo/urbiqo-user-flow-detail.png" alt="Detalle del flujo a tamaño de lectura: el host elige freemium o premium, paga con Visa, Bizum o PayPal, pasa la verificación y solo entonces llega al estado de host verificado" loading="lazy" />
+  <figcaption>El mismo mapa a tamaño de lectura: el host elige freemium o premium, paga, y solo un host verificado puede publicar.</figcaption>
+</figure>
+
+Los documentos se leen con OCR, y una persona revisa los casos dudosos. El host ve el resultado antes de cualquier encuentro: una tarjeta con email, teléfono, identidad y comprobación de antecedentes, cada uno con su propio estado. Los hosts también declaran quiénes son: propietario, inquilino o intermediario.
 
 <figure class="fig fig--paper fig--bleed">
   <img src="/work/urbiqo/urbiqo-service-blueprint.png" alt="Service blueprint que enfrenta las pantallas visibles con la lógica interna del sistema, con flujos condicionales para freelancers, validación OCR y una puntuación de riesgo que dispara revisión manual" loading="lazy" />
   <figcaption>El service blueprint: pantallas visibles frente a lógica interna, con flujos condicionales para freelancers, validación OCR y puntuación de riesgo que dispara revisión manual.</figcaption>
 </figure>
 
-<p class="note">02 · Confianza</p>
-
-## Humanizar la transacción
-
-En Urbiqo, un perfil verificado viaja por delante del inquilino. El host ve la misma
-tarjeta de verificación antes de cualquier encuentro: email, teléfono,
-identidad y comprobación de antecedentes. Los hosts declaran también su
-relación con el anuncio, propietario, inquilino o intermediario, para que
-quien solicita sepa con quién trata. La confianza es visible en ambos
-lados antes de que nadie reserve una visita.
-
 <figure class="fig fig--paper fig--card">
   <img src="/work/urbiqo/urbiqo-live-trust-step.png" alt="Tarjeta de Trust & Safety en un anuncio vivo de Urbiqo: email verificado, teléfono pendiente, identidad pendiente" loading="lazy" />
   <figcaption>La tarjeta de verificación que el host ve antes de cualquier encuentro: un estado por señal.</figcaption>
 </figure>
 
-<p class="note">03 · Claridad</p>
-
-## Desmitificar el proceso
-
-Alquilar en Urbiqo ya agobia bastante. La landing funciona como un filtro que da
-calma: el recorrido de verificación comprimido en cuatro pasos lineales,
-entendidos antes de que nadie cree una cuenta.
-
-<p class="note">Posicionamiento</p>
-
-## Dónde está Urbiqo
-
-Mapeé el mercado de Madrid en dos ejes: complejidad del servicio y
-especialización del público. El hueco: nadie combina verificación basada
-en confianza con precios accesibles para freelancers, expats e inquilinos
-no tradicionales.
+En el mercado de Madrid nadie más combina este tipo de verificación con precios que un autónomo pueda pagar.
 
 <figure class="fig">
   <img class="fig__theme fig__theme--light" src="/work/urbiqo/urbiqo-positioning-light.png" alt="Mapa de posicionamiento de mercado que sitúa a Urbiqo como el jugador más especializado frente a plataformas masivas como Idealista y proveedores de servicio completo como Vitalhouse. La leyenda aún dice Arcano, tapado con cinta y corregido a mano a Urbiqo" loading="lazy" />
@@ -151,46 +92,34 @@ no tradicionales.
   <figcaption>El mapa de posicionamiento es anterior al cambio de nombre, de ahí la cinta: antes Arcano, ahora Urbiqo, sosteniendo el nicho entre lo masivo y el servicio completo.</figcaption>
 </figure>
 
-<p class="note">La capa de oficio</p>
+<p class="note">03 · Identidad</p>
 
-## Detrás de las pantallas
+## La identidad de Urbiqo
 
-El sistema de Urbiqo por debajo: tokens, componentes y theming con variables para
-modo oscuro y localización inglés/español. Construido junto al producto,
-guardado como su propia referencia.
+Urbiqo trata de confianza, así que la identidad tenía que transmitir calma antes que ingenio. Una familia de tonos teal sostiene toda la interfaz. El terracota es el único color cálido y significa una sola cosa: estás aquí. Un elemento activo del menú, el área de cuenta, una llamada a la acción. Nada más.
+
+Dos decisiones hicieron la mayor parte del trabajo. Nada es redondo, ni siquiera los avatares, porque las esquinas rectas recuerdan a documentos y contratos, no a una app que quiere un abrazo. Y el color cálido se queda en torno al diez por ciento. Se probó un botón principal entero en terracota y se descartó por demasiado llamativo.
+
+Títulos en Raleway, texto en Source Sans 3. Las ilustraciones muestran Madrid tal como es: bloques de pisos, balcones de forja, tejados de terracota, nada de céspedes de urbanización.
 
 <figure class="fig fig--paper">
   <img src="/work/urbiqo/urbiqo-design-system.png" alt="Hoja de referencia del design system de Urbiqo con identidad de marca, tipografía, paleta de color y pantallas de UI móvil" loading="lazy" />
   <figcaption>El design system: identidad, tipografía, color y componentes en una sola referencia.</figcaption>
 </figure>
 
-<p class="note">Tercer acto</p>
+<p class="note">04 · El archivo</p>
 
-## Diseñarlo era la parte fácil
+## Cómo está construido Urbiqo en Figma
 
-El diseño de Urbiqo estaba definido, el sistema documentado, los flujos mapeados.
-Entonces lo construí, en Next.js, con toda la build desarrollada con IA y
-yo dirigiendo: la IA escribía el código, yo daba el encargo, revisaba y
-devolvía hasta que cuadraba con el diseño. Construir tu propio diseño es la
-prueba de usabilidad más honesta que va a tener jamás. Cada pantalla que yo había
-firmado como diseñador tuvo que ganarse el sitio pasando por componentes
-reales, datos reales y estados reales.
+Todo en la plataforma sale de un único archivo de Figma: primero tokens, luego componentes y por último pantallas. Color, tipografía y espaciado viven como variables, así que el modo oscuro y la versión en español son un cambio de modo, no un segundo archivo.
 
-Algunas decisiones no sobrevivieron al contacto con el código. Un flujo
-que en Figma parecía limpio se encontró con estados de carga, estados
-vacíos y contenido real incómodo. Yo era el diseñador que tenía que
-admitirlo y el developer que tenía que arreglarlo, así que el ciclo de
-iteración corría en minutos, no en sprints. El producto en staging es el
-resultado.
+La píldora de estado es el ejemplo más claro. Cuatro estados, un solo componente: Active, Pending, Attention, Issue. Un color y una etiqueta por estado, reutilizados en los anuncios, el panel del host y el flujo de verificación. Ninguna pantalla nueva puede inventarse lo que significa "casi verificado".
 
-Lo más grande que maté fue un diseño propio: los hosts tenían un flujo de
-verificación aparte. Lo fusioné con el flujo de publicación, una sola
-página. Poner un sitio online tiene que ser simple.
+<p class="note">05 · La build</p>
 
-Un detalle solo apareció cuando hubo un front-end donde ejecutarlo: cada
-título de sección se dibuja entrando desde la izquierda, detrás del
-skyline terracota. Una decisión de movimiento tomada en código, no en el
-archivo estático de diseño.
+## Diseñar Urbiqo era la parte fácil
+
+Después lo construí, en Next.js. La IA escribió el código; yo le di el briefing, lo revisé y lo devolví hasta que coincidió con el diseño. Construir tu propio diseño es la prueba de usabilidad más honesta que va a tener. Un flujo que en Figma se veía limpio se encontró con estados de carga, estados vacíos y contenido real incómodo. Yo era el diseñador que tenía que admitirlo y el desarrollador que tenía que arreglarlo, así que una ronda de cambios llevaba minutos, no sprints.
 
 <div class="skyline-head" data-skyline>
   <span class="skyline-break" aria-hidden="true">
@@ -200,15 +129,6 @@ archivo estático de diseño.
   </span>
   <p class="skyline-break-title">Por qué <span>Urbiqo</span></p>
 </div>
-
-Vivo en staging hoy: anuncios destacados; búsqueda con filtros de tipo,
-precio y tamaño junto a un mapa; páginas de anuncio con galería,
-comodidades y notas de barrio; solicitar y contactar al host; planes
-freemium y premium para hosts, inquilinos siempre gratis; inglés y español
-completos; un centro de ayuda, FAQs y un formulario de contacto que enruta
-por tema. Los anuncios son datos de muestra por ahora, marcadores para
-ejercitar los flujos de punta a punta hasta que llegue inventario real en
-el lanzamiento.
 
 <figure class="fig fig--paper">
   <img src="/work/urbiqo/urbiqo-live-search.png" alt="Página de búsqueda de Urbiqo: título, con filtros de tipo, precio y tamaño sobre la parrilla de resultados con seis anuncios de Madrid" loading="lazy" />
@@ -220,62 +140,30 @@ el lanzamiento.
   <figcaption>Un anuncio vivo: galería, comodidades, notas de barrio y mapa.</figcaption>
 </figure>
 
-Tres decisiones de la construcción se ganaron sus propias etiquetas.
+Lo que cambió en código:
 
-<p class="note">Build 01 · La tarjeta inquieta</p>
-
-## La tarjeta que no sabía estarse quieta
-
-En Urbiqo, las descripciones reales varían de largo, así que el botón 'Más detalles'
-clavado después del texto no podía estarse quieto. El título ahora se
-limita a una línea, la descripción a tres y la tarjeta entera se convirtió
-en el objetivo del clic.
+- **El flujo del host.** Los hosts tenían un flujo de verificación aparte. Lo integré en el flujo de publicación, una sola página, porque poner un piso online tiene que ser sencillo.
+- **La tarjeta inquieta.** Las descripciones reales varían de largo, así que el botón 'Más detalles' nunca se estaba quieto. Ahora el título se limita a una línea, la descripción a tres y toda la tarjeta es clicable.
 
 <figure class="fig fig--paper fig--duo">
   <figure class="fig__tile"><img src="/work/urbiqo/urbiqo-card-design.png" alt="Una tarjeta de anuncio de Urbiqo tal como se diseñó: foto, precio, título, una fila de ubicación con pin, tipo de habitación y tamaño, comodidades, luego una descripción y un botón de Más detalles" loading="lazy" /><figcaption>Tal como se diseñó: una fila de ubicación y un botón tras una descripción de largo desconocido.</figcaption></figure>
   <figure class="fig__tile"><img src="/work/urbiqo/urbiqo-card-rebuilt.png" alt="La tarjeta de anuncio reconstruida: foto, precio, un título de una línea, tipo de habitación y tamaño y una descripción recortada, sin botón" loading="lazy" /><figcaption>Tal como se construyó: título de una línea, descripción de tres, la propia tarjeta es el objetivo.</figcaption></figure>
 </figure>
 
-<p class="note">Build 02 · Píldoras honestas</p>
-
-## Una píldora nunca debería mentir sobre por qué está en rojo
-
-En Urbiqo, el pensamiento de verificación de antes sobrevivió en código
-como la tarjeta de trust & safety de cada anuncio. Cada señal tiene su propio estado: un
-perfil puede mostrar el email verificado mientras el teléfono y la
-identidad siguen pendientes.
-
-En el archivo de diseño los cuatro estados eran una leyenda: Active,
-Pending, Attention e Issue, una píldora por señal. En código, cada píldora
-necesitaba una fuente de verdad y una historia de fallo. Un usuario sin
-sesión dejó de tratarse como error, y un único 'algo salió mal' se separó
-en sus causas concretas, para que una píldora roja siempre signifique una
-cosa específica.
+- **Píldoras honestas.** En Figma los cuatro estados eran una leyenda. En código, cada píldora necesitaba una fuente de verdad. Un único 'algo salió mal' se separó en sus causas reales, así que una píldora roja siempre significa una cosa concreta.
 
 <figure class="fig fig--paper">
   <img src="/work/urbiqo/urbiqo-host-dashboard.png" alt="El panel del host de Urbiqo: las señales de email, teléfono, identidad, cobros y contrato llevan cada una su propio estado, junto a una leyenda con Active, Pending, Attention e Issue" loading="lazy" />
   <figcaption>El panel del host: cinco señales, cinco estados independientes, una leyenda.</figcaption>
 </figure>
 
-<p class="note">Build 03 · La mitad de las palabras</p>
-
-## Solo la mitad de las palabras son mías
-
-La localización de Urbiqo se diseñó como un modo de variables y salió como uno. Las
-mismas pantallas corren en inglés y español de punta a punta.
+- **La mitad de las palabras.** El archivo de diseño cambia cada texto con una variable. La build me corrigió: los textos de la interfaz se traducen, pero los anuncios viven en la base de datos, así que una página en español sigue hablando inglés donde lo hacen los datos. Y el español es lo bastante largo como para romper tarjetas que el inglés nunca puso a prueba.
 
 <figure class="fig fig--paper fig--duo">
   <span class="fig__tile"><img src="/work/urbiqo/urbiqo-live-listing.png" alt="El mismo anuncio de Urbiqo, en inglés" loading="lazy" /></span>
   <span class="fig__tile"><img src="/work/urbiqo/urbiqo-live-es.png" alt="El mismo anuncio de Urbiqo, en español" loading="lazy" /></span>
   <figcaption>El mismo anuncio, inglés y español, una sola build con variables.</figcaption>
 </figure>
-
-El archivo de diseño cambia cada string con un modo de variables. La
-construcción me corrigió: los textos de interfaz se traducen, pero el
-contenido de los anuncios vive en la base de datos, así que una página en
-español puede seguir hablando inglés allí donde lo hacen los datos. Y el
-español se alarga lo bastante como para recortar tarjetas que el inglés
-nunca puso a prueba.
 
 <figure class="fig fig--paper">
   <img src="/work/urbiqo/urbiqo-card-es-truncated.png" alt="Una tarjeta de anuncio de Urbiqo en español con el título recortado con puntos suspensivos donde el título inglés, más corto, sí cabía" loading="lazy" />
@@ -284,54 +172,22 @@ nunca puso a prueba.
 
 <p class="note">Uso de IA</p>
 
-## Uso de IA
+## Uso de IA en Urbiqo
 
-Urbiqo: dos usos, que no conviene confundir. La build: toda la plataforma
-desarrollada con IA bajo mi dirección, la IA escribía el código, yo daba
-el encargo, revisaba y devolvía hasta que cuadraba. El producto: el propio
-Urbiqo funciona con una IA que puede equivocarse, el OCR lee los
-documentos de verificación. Así que diseñé para cuando se equivoca:
-la revisión manual atrapa los casos límite, el risk scoring escala a una
-persona, y cada status pill dice la verdad sobre por qué está en rojo.
-
-## Lo que aprendí
-
-Urbiqo: diseñado de punta a punta y luego construido de punta a punta,
-por una persona dirigiendo a la IA, en Next.js. Ese es el resultado: una plataforma de dos lados
-corriendo en staging en dos idiomas, de la búsqueda a la solicitud. Sin
-métricas de usuarios todavía, el lanzamiento aún no ha llegado, así que lo
-que sigue es lo que me enseñó construirlo, no lo que dijo el mercado.
-
-Tres cosas que Urbiqo me enseñó:
-
-- La confianza de dos lados es una disciplina propia. Todo lo que quita
-  fricción a los inquilinos, menos documentos, comprobaciones más rápidas,
-  añade riesgo percibido para los hosts. Equilibrar esa tensión dio forma
-  a toda la estructura del producto.
-- La distancia entre el concepto de un founder y un producto construible
-  es mayor de lo que parece. La visión estaba clara. El trabajo de diseño
-  fue convertirla en lógica condicional de verificación, estados de
-  sistema y casos límite.
-- La capa visual carga más confianza de la que yo le reconocía. Aquí la
-  gente entrega documentos personales; cada color, interacción y línea de
-  texto construye confianza o la erosiona. La próxima vez le reservaría
-  más tiempo a esa capa.
+De dos tipos, y no conviene confundirlos. La build: la IA escribió toda la plataforma bajo mi dirección. El producto: Urbiqo depende de una IA que puede equivocarse, porque el OCR lee los documentos. Así que diseñé para los fallos: la revisión manual recoge los casos dudosos, la puntuación de riesgo escala a una persona y cada píldora de estado dice por qué está en rojo.
 
 <p class="note">Siendo honestos</p>
 
-## Estado y siguientes pasos
+## Dónde está Urbiqo, y qué me enseñó
 
-Staging se puso en marcha el 6 de julio de 2026 y la plataforma corre en
-staging.urbiqo.com, en inglés y español. Ahora está en QA activa; el día a
-día es corregir lo que las pantallas, los estados y el contenido reales
-destapan antes del lanzamiento. La apuesta: poner señales de confianza
-verificables junto a los requisitos rígidos de contrato y el mercado se
-abre por los dos lados. Sin demostrar hasta el lanzamiento, pero la lógica
-se sostiene. Si puedes verificar fiabilidad sin exigir un contrato
-indefinido, los hosts ganan seguridad y los inquilinos ganan acceso.
+Urbiqo está en staging desde el 6 de julio de 2026, en inglés y español, desde la búsqueda hasta la solicitud, con anuncios de muestra hasta que lleguen los reales. El lanzamiento está por delante, así que no hay cifras de uso que citar. Lo que me enseñó construirlo:
+
+- La confianza a dos lados es una disciplina propia. Todo lo que facilita la vida a los inquilinos pone más nerviosos a los hosts. Esa tensión dio forma a todo el producto.
+- La idea de un fundador y un producto construible están más lejos de lo que parece. El trabajo de diseño fue convertir una visión clara en condiciones, estados y casos límite.
+- El aspecto visual carga con más confianza de la que yo le daba. Aquí la gente entrega documentos personales. La próxima vez reservaría más tiempo para esa capa.
 
 <div class="stats">
   <div><span>Construido</span><span>vivo en staging, por mí, en Next.js</span></div>
   <div><span>6 jul 2026</span><span>salió a staging, ahora en QA</span></div>
-  <div><span>Q3 2026</span><span>lanzamiento previsto</span></div>
+  <div><span>Lanzamiento</span><span>por delante</span></div>
 </div>

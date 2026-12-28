@@ -1574,3 +1574,56 @@ link in the footer's contact column (`footer.resume` in `ui.ts`, EN, NL, ES)
 with an encoded href and a `download` attribute carrying the plain name. No
 new tab, no sitemap entry. The footer is one line taller (332 to 363px on
 desktop).
+
+Cases, FAQ and findability, 28 December 2026 (Claude Code), from Marco's
+prompt `20261228 Case studies, FAQ en vindbaarheid - prompt voor Code.md`.
+The body text of fliz, urbiqo and witty-wolf-site was replaced in all three
+locales with his approved copy, verbatim; the script that did it
+(`_qa/2026-12-28-cases/build_cases.py`) lifts every embedded block out of the
+old file and sets it back in the new section, and fails if one is left over.
+Placement choices Marco did not spell out: the two FLIZ marketing cards stay
+at the end of section 01; the high-fidelity dashboard follows the MVP figure
+after the first paragraph of section 02; the KPI tiles, status legend and
+discount figure each follow their bullet, which splits that list into three
+lists in the HTML; the app gallery follows the second paragraph of section
+03. Urbiqo: personas after the first paragraph of 01, the "Why Urbiqo"
+skyline heading and the two staging screenshots between the opening
+paragraph and "What changed in code" in 05, the stats block at the end of
+the last section. Left as found and reported to Marco: Urbiqo's stats block
+still says "Q3 2026, targeted live release". FLIZ `context` now says Berlin
+and London based. Shelly lost the duplicate redraw sentence. dateModified is
+2026-12-28 on all twelve files. The Witty Wolf option B note is gone from
+the open items.
+FAQ: two new questions (who do you work with, which tools), eleven in all.
+New page `src/pages/faq.astro` with thin nl and es wrappers; questions are
+h2s, answers paragraphs, nothing collapsed; FAQPage JSON-LD moved here from
+/contact. /contact filters on `short: true` and ends with an "All questions"
+link (`.faq__more`, the secondary mono link). Footer: "FAQ" in the base row
+before Cookies. Breadcrumb, hreflang, canonical and sitemap follow the other
+pages (`pageSources` in `astro.config.mjs` has a `faq/` entry). llms.txt
+lists the page and still reads the whole array.
+Facts: Person description, knowsLanguage and both availableLanguage arrays
+in `Schema.astro`; Background line and the AI note in llms.txt; aboutDesc in
+three locales. Titles: workTitle and contactTitle, EN and NL.
+Case meta: Published and Updated rows with `<time datetime>`, formatted per
+locale in UTC; Updated is left out when both dates are equal.
+Checked on the production build with `_qa/2026-12-28-cases/verify.py`: every
+paragraph, bullet, heading and label of the approved text is in the built
+HTML of all nine pages, every label has its id and its entry in the section
+index, both dates are there, /faq has eleven h2s and eleven schema entries
+in each locale, /contact has four questions and no FAQPage node. Screenshots
+at 1440 and 360px, light and dark, in `_qa/2026-12-28-cases/shots/`.
+
+**28 December 2026, follow-up on the pass above (same day, Marco's
+corrections, copy verbatim).** This supersedes two notes in the entry above.
+FLIZpay section 02 in all three locales: the three bullets are one list
+again, followed by the KPI tiles with their placeholder note, the status
+legend and the discount setup figure in that order, then the interface
+sentence, the onboarding paragraph and the installation guide. Urbiqo stats
+block, third row: "Launch / still ahead", "Lancering / moet nog komen",
+"Lanzamiento / por delante" (the Q3 2026 line is gone). FAQ array in
+`src/i18n/ui.ts`, three locales: new answer for "What do you believe good
+design is?", new opening for "How does working together start?" and a longer
+"That part is mine" sentence in the AI answer. Checked in the built HTML on
+/faq (text and FAQPage node), /contact and llms.txt. Not committed, not
+pushed.

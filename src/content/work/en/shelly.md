@@ -5,7 +5,7 @@ tagline: "Wellness app for people who hate wellness apps"
 summary: "Building health routines through flexibility, not pressure. Redrawn and set in motion, 2026."
 year: "2025"
 publishDate: "2026-07-08"
-dateModified: "2026-07-30"
+dateModified: "2026-12-28"
 role: "UX/UI Designer · 4-week team sprint, with Anna · 2026 redraw in 3 days, solo"
 discipline: ["Product design", "Behavioural UX", "Branding"]
 thumb: "/thumbs/shelly.svg"
@@ -81,9 +81,7 @@ character. Suggestions fit the day she is having, an exercise can be
 paused or skipped without penalty, and progress counts strawberries
 earned, not days survived. Around it, the identity from the research
 wall: nature greens, warm yellows, rounded type. All sixteen
-participants completed the core flow in the final usability round. In
-2026 I redrew the same six screens by hand with text markers and set
-them moving.
+participants completed the core flow in the final usability round.
 
 <p class="note">The 2026 redraw</p>
 

@@ -11,7 +11,7 @@ tagline: "The site you are reading is the case study"
 summary: "The portfolio itself: a Framer template retired in favour of an Astro site built with AI, directed by me. Same copy soul, new vessel, every call mine."
 year: "2026"
 publishDate: "2026-07-10"
-dateModified: "2026-07-30"
+dateModified: "2026-12-28"
 role: "Product designer & developer"
 discipline: ["Art direction", "Front-end", "Design system"]
 thumb: "/thumbs/witty-wolf.svg"
@@ -34,19 +34,13 @@ metrics:
     label: "Accent colour, spent carefully"
 ---
 
-The old portfolio lived in a Framer template. It did the job the way a
-rented flat does: everything works, nothing is yours. The copy was worth
-keeping; the platform was a monthly bill.
+The old portfolio lived in a Framer template. It did the job the way a rented flat does: everything works, nothing is really yours. You can repaint and move the furniture, but the walls stay where the landlord put them. The copy was worth keeping; the platform was a monthly bill.
 
-<p class="note">The vessel problem</p>
+<p class="note">01 · The vessel problem</p>
 
-## Someone else's vessel
+## Why the Witty Wolf site left Framer
 
-The Witty Wolf site began as a template full of stock. My own Houthavens sunset sat in the
-hero, but the work page opened on a 3D render from a photo library and
-contact hid behind a city skyline that could have sold anything. Under it
-sat a wordmark in a rounded display face that has since been retired from
-the brand entirely.
+It began as a template full of stock. My own Houthavens sunset sat in the hero, but the work page opened on a 3D render from a photo library and contact hid behind a skyline that could have sold anything. I redesigned it inside Framer first: my own images, a statement in the hero, a proper light and dark theme.
 
 <figure class="fig fig--paper fig--duo">
   <span class="fig__tile"><img src="/work/witty-wolf-site/framer-landing.png" alt="The 2025 Framer landing page: Marco's own sunset photo of sailing boats in the Houthavens, Amsterdam, with Witty Wolf Design set in the old rounded display face" loading="lazy" /></span>
@@ -54,19 +48,13 @@ the brand entirely.
   <figcaption>Where it started: my own sunset in the hero, stock atoms introducing the case studies.</figcaption>
 </figure>
 
-So I redesigned it inside Framer: my own imagery instead of the stock, the
-rounded face dropped, a statement in the hero and a proper light and dark
-theme.
-
 <figure class="fig fig--paper fig--duo">
   <span class="fig__tile"><img src="/work/witty-wolf-site/framer-final-light.png" alt="The last Framer design in the light theme: the line-art wolf mark, and the hero reading I don't care about your product, I care about the people trying to use it" loading="lazy" /></span>
   <span class="fig__tile"><img src="/work/witty-wolf-site/framer-final-dark.png" alt="The same last Framer design in the dark theme: the same hero on near-black, the second line in amber" loading="lazy" /></span>
   <figcaption>The last Framer state, both themes: no stock left anywhere.</figcaption>
 </figure>
 
-The brand thinking was real and worth keeping: wit as a working principle,
-plain language, personality in service of clarity. What it could not get
-from Framer was ownership.
+The thinking behind the brand survived: wit as a working principle, plain language, personality in service of clarity. What Framer could not give me was ownership.
 
 <figure class="fig fig--mid fig--pin">
   <img src="/work/witty-wolf-site/framer-brand-sheet.png" alt="The old brand guidelines sheet: branding vision, tone of voice and imagery principles for Witty Wolf Design" loading="lazy" />
@@ -78,59 +66,29 @@ from Framer was ownership.
   <figcaption>My site in someone else's editor, an upgrade button where a commit should be.</figcaption>
 </figure>
 
-<p class="note">The move</p>
+<p class="note">02 · The move</p>
 
 ## Same soul, new vessel
 
-The decision was to retire the Framer template and build a static Astro site, AI
-writing the code, me directing it: keep the copy's voice, replace
-everything it stood on. The art direction became
-field notes: warm paper, ink, a faint guide grid, thin line work and one
-amber accent, spent carefully. Two typefaces, both self-hosted: Geist Mono
-as the voice for headings, navigation, labels and numbers, Work Sans for
-long-form reading only. The old rounded display face was retired
-everywhere, including the brand itself.
-
-The build ran the same way: AI wrote the code, I directed it. Every
-component was briefed, reviewed and sent back until it behaved, and every
-decision this case describes, from the typewriter's mistake to the wolf's
-spook, was mine.
+So I retired the template and built a static Astro site. Parts of it I drew in Figma first, exactly the way I wanted them. Then AI wrote the code and I directed it: every component briefed, reviewed and sent back until it behaved. The look became field notes: warm paper, ink, a faint grid, thin lines and one amber accent, spent carefully. Two typefaces, both self-hosted: Geist Mono for headings, navigation and numbers, Work Sans for long reading.
 
 <figure class="fig fig--paper">
   <img src="/work/witty-wolf-site/astro-home-light.png" alt="The new Astro home page in the light theme: typewriter hero with pixels struck through, the line-art wolf drawn in on warm paper" loading="lazy" />
   <figcaption>After the move: paper, ink, the mono voice and the wolf drawn in strokes.</figcaption>
 </figure>
 
-<p class="note">01 · The craft</p>
+<p class="note">03 · The craft</p>
 
-## Details that earn their keep
+## Details on this site that earn their keep
 
-This site's hero types itself, makes a deliberate mistake, strikes it through and
-carries on: pixels becomes people. The wolf beside it is the real logo
-drawn as stroke-only line art that sketches itself in, no fills except the
-amber tongue. An amber scent trail draws down the page as you scroll, a
-live clock keeps Madrid time in the meta line and the footer answers in
-terminal. Dark mode arrives without a flash of the wrong theme, honours
-the system preference, and flipping it plays one short sequence: the wolf
-leans in, trembles, flashes an amber eye, then the lamp flickers and the
-theme switches. Every animation is disabled when reduced motion is on.
+The hero types itself, makes a deliberate mistake, strikes it through and carries on. The wolf beside it is the real logo as line art that sketches itself in, no fills except the amber tongue. An amber scent trail draws down the page as you scroll, a clock keeps Madrid time and the footer answers like a terminal. Flip to dark mode and the wolf leans in, trembles and flashes an amber eye before the lamp flickers. With reduced motion switched on, all of it stays still.
 
 <figure class="fig fig--paper">
   <img src="/work/witty-wolf-site/astro-home-dark.png" alt="The new Astro home page in the dark theme: the same hero with the wolf line work in paper tone on near-black" loading="lazy" />
   <figcaption>Dark mode is drawn as its own theme: the wolf's line work switches to paper tone.</figcaption>
 </figure>
 
-<p class="note">02 · The system</p>
-
-## One source of truth
-
-This site's case pages run on a small system. The margin labels on this page are
-the single source of truth for the section index: the scroll-spy rail on
-desktop, the floating pill on mobile and the anchor links that keep
-working with JavaScript off, stamped in at build by a rehype plugin.
-Figures share one field-notes treatment, tape and pins for images only,
-never for type. Each case opens under a rubber stamp of its client's mark,
-punched in after the title finishes typing.
+Under the show sits a small system. The margin labels on each case page generate the section index, on desktop, on mobile and with JavaScript off. Tape and pins are for images only, never for type.
 
 <figure class="fig fig--paper">
   <img src="/work/witty-wolf-site/astro-case-index.png" alt="A case-study spread on the new site: the section index rail on the left, a margin label and heading, and a live product screenshot below" loading="lazy" />
@@ -141,39 +99,16 @@ punched in after the title finishes typing.
 
 ## I am my worst client
 
-Shipping for yourself means answering to your own critical self, and mine
-is the hardest client I have: there is no brief to hide behind and nobody
-else to blame. A showcase also keeps you restrained, because the design has
-to stay out of the way of the work it presents.
-
-The Framer site took nearly four months. Most of that was deciding rather
-than building: what to show, what to cut, which images deserved a place,
-where the balance sat. This rebuild went faster because those decisions
-were already made. What remained was cutting, both the excess and a few
-things I was still attached to.
-
-Criticism from a client or an employer is easier to take than my own. I am
-merciless when reviewing my own work, and the polish on this site comes out
-of that.
+Shipping for yourself means answering to your own critical self, and mine is the hardest client I have: no brief to hide behind and nobody else to blame. The Framer site took nearly four months, most of it deciding rather than building: what to show, what to cut, which images deserved a place. The rebuild took days, because those decisions were already made. What remained was cutting, including a few things I was still attached to.
 
 <p class="note">Use of AI</p>
 
-## Use of AI
+## Use of AI on this site
 
-The code was AI-written from start to finish, with me directing every
-step; that story is above. The words are the exception: every text on this
-site is written by hand, most of the hours go into them, and I want it
-that way. The brand lives in a skill file that teaches the AI the house
-style once, tone, type, the wolf's rules, so no session starts from zero.
-The rebuild took days rather than months, because the thinking was already
-done and the code was the fast part.
+The code is AI-written from start to finish, under my direction. The words are mine. The copy came with me from the Framer site, where I wrote it. Claude went through it critically, the way an editor would. I stayed editor-in-chief, and I still am.
 
 <p class="note">Honestly, though</p>
 
 ## The most honest test there is
 
-A portfolio has no conversion numbers worth quoting, so I will not invent
-any. The outcome is ownership: every line of this site is mine to change,
-and a change takes minutes, not a support thread. Urbiqo taught me that
-building your own design is the most honest usability test there is. This
-time the client was me, and I notice everything.
+The outcome is ownership: every line of this site is mine to change, and a change takes minutes, not a support thread. Urbiqo taught me that building your own design is the most honest usability test there is. This time the client was me, and I notice everything.

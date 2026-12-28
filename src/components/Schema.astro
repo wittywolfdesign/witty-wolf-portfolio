@@ -36,9 +36,9 @@ const person = {
   url: abs("/about/"),
   email: "howl@wittywolf.design",
   description:
-    "Sixteen years as operations manager at an architecture firm in Amsterdam, combined for over a decade with visual design, before retraining in UX/UI and moving to Madrid. Now designs and builds products as Witty Wolf Design.",
+    "More than a decade at an architecture firm in Amsterdam, doing visual design and operations, before retraining in UX/UI and moving to Madrid. Now designs and builds products as Witty Wolf Design.",
   address: { "@type": "PostalAddress", addressLocality: "Madrid", addressCountry: "ES" },
-  knowsLanguage: ["en", "nl", "es"],
+  knowsLanguage: ["en", "nl"],
   sameAs: ["https://www.linkedin.com/in/marcorramos"],
   worksFor: { "@id": studioId },
 };
@@ -58,7 +58,7 @@ const studio = {
       telephone: "+34624225011",
       contactType: "customer support",
       areaServed: "ES",
-      availableLanguage: ["en", "nl", "es"],
+      availableLanguage: ["en", "nl"],
     },
     {
       "@type": "ContactPoint",
@@ -66,7 +66,7 @@ const studio = {
       contactType: "customer support",
       areaServed: "NL",
       description: "Signal, WhatsApp",
-      availableLanguage: ["en", "nl", "es"],
+      availableLanguage: ["en", "nl"],
     },
   ],
   address: { "@type": "PostalAddress", addressLocality: "Madrid", addressCountry: "ES" },
@@ -133,6 +133,7 @@ if (segments.length && segments[0] !== "404") {
       seg === "work" ? T.nav.work :
       seg === "about" ? T.nav.about :
       seg === "contact" ? T.nav.contact :
+      seg === "faq" ? T.footer.faq :
       isLast && breadcrumbLabel ? breadcrumbLabel : seg;
     const url = locale === "en" ? `${acc}/` : `/${locale}${acc}/`;
     items.push({ name, url: abs(url) });

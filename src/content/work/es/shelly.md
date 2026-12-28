@@ -5,7 +5,7 @@ tagline: "Una app de bienestar para gente que odia las apps de bienestar"
 summary: "Construir rutinas de salud con flexibilidad, no con presión. Redibujada y puesta en movimiento, 2026."
 year: "2025"
 publishDate: "2026-07-08"
-dateModified: "2026-07-30"
+dateModified: "2026-12-28"
 role: "UX/UI Designer · Sprint de equipo de 4 semanas, con Anna · Rediseño 2026 en 3 días, en solitario"
 discipline: ["Diseño de producto", "UX conductual", "Branding"]
 thumb: "/thumbs/shelly.svg"
@@ -83,9 +83,7 @@ que está teniendo, un ejercicio se puede pausar o saltar sin castigo, y
 el progreso cuenta fresas ganadas, no días sobrevividos. Alrededor, la
 identidad del muro de research: verdes naturales, amarillos cálidos,
 letra redondeada. Los dieciséis participantes completaron el flujo
-principal en la última ronda de usabilidad. En 2026 volví a dibujar a
-mano las mismas seis pantallas con rotuladores y las puse en
-movimiento.
+principal en la última ronda de usabilidad.
 
 <p class="note">El rediseño de 2026</p>
 

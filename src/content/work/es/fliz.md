@@ -5,7 +5,7 @@ tagline: "Vende la diferencia, no la checklist"
 summary: "Rediseñar el panel de comercios y la app de pago de FLIZpay en torno al cashback que los distingue."
 year: "2026"
 publishDate: "2026-07-29"
-dateModified: "2026-08-03"
+dateModified: "2026-12-28"
 role: "Product Designer, UX/UI · 12 semanas, con el equipo de diseño e ingeniería de FLIZ"
 discipline: ["Research", "Diseño de producto", "Design system", "QA"]
 thumb: "/thumbs/fliz.svg"
@@ -14,7 +14,7 @@ ink: "#001f3f"
 order: 1.5
 featured: true
 status: "published"
-context: "Una empresa alemana de pagos open-banking: una app de consumo que paga a los comercios directamente desde tu banco, y un panel de comercios donde se configura el cashback."
+context: "Una empresa de pagos open-banking con sede en Berlín y Londres: una app de consumo que paga a los comercios directamente desde tu banco, y un panel de comercios donde se configura el cashback."
 problem: "Cada herramienta de pago compite en la misma checklist. Lo único que FLIZpay hacía distinto era justo de lo que menos hablaba el producto."
 outcome: "Doce semanas dentro del equipo de FLIZ en los dos productos: el panel de comercios reconstruido alrededor del cashback, más estrategia de producto, design system y QA."
 metrics:
@@ -28,61 +28,29 @@ metrics:
     label: "Clientes atendidos, en más de 500 empresas asociadas"
 ---
 
-FLIZpay es una empresa alemana de pagos por open banking. La app de consumidor es
-el sistema de pago en sí: pagas a una tienda directamente desde tu banco, y FLIZ te
-devuelve después un porcentaje como cashback. Los comercios ofrecen ese cashback
-para atraer pagos hacia FLIZ, y un panel de comercios aparte es donde lo configuran
-y lo siguen. Pasé doce semanas dentro del equipo de FLIZ, trabajando de cerca bajo
-la dirección de la design lead y en colaboración diaria con los desarrolladores, en
-dos productos con trabajos muy distintos. El ritmo lo marcaban los lanzamientos
-constantes. El mayor fue la renovación del panel de comercios, y por el camino
-asumí la estrategia de producto, el design system y QA.
+FLIZpay es una empresa de pagos con sede en Berlín y Londres. Pagas a una tienda directamente desde tu cuenta bancaria y FLIZ te devuelve un porcentaje. Las tiendas fijan ese cashback ellas mismas, en un panel de comercio aparte. Pasé doce semanas en el equipo de FLIZ, bajo la dirección de la design lead y junto a los desarrolladores cada día, trabajando en la app y en el panel.
 
-<p class="note">01 · El diferenciador</p>
+<p class="note">01 · La diferencia</p>
 
-## El diferenciador que estaba escondido
+## Lo que FLIZpay hace y nadie más
 
-Toda herramienta de pago compite en la misma checklist: facturación, informes,
-permisos, roles. Útil, esperado, y nunca la razón por la que alguien cambia. En
-las primeras semanas desmenucé ese campo, feature a feature: primero un vistazo
-de cerca a los rivales más próximos, por mi cuenta; después la IA rellenando la
-matriz de comparación según parámetros que yo había fijado, que me enseñó los
-que se me habían escapado; y al final un último repaso recorriendo yo mismo las
-apps y las webs de la competencia, porque una matriz sin verificar es una
-opinión. El patrón se repetía en todas partes. La checklist era lo mínimo. Nunca
-fue el campo de batalla.
+Toda herramienta de pagos tiene facturación, informes, permisos y roles. Útil, esperado y nunca la razón por la que alguien cambia. Comparé a los competidores función por función: primero a mano, después con IA rellenando una matriz sobre parámetros que yo había fijado, y por último recorriendo sus apps yo mismo, porque una matriz sin verificar es una opinión.
 
 > Lo único que FLIZpay hacía que nadie más hacía era aquello de lo que el producto
 > menos hablaba.
 
-La ventaja es el cashback: FLIZ devuelve dinero a los clientes por pagar con open
-banking, y los comercios fijan el porcentaje para atraer compradores. Ese mecanismo
-estaba enterrado, una sola historia perdida entre una docena de features de
-paridad. Así que el brief se reescribió solo: dejar de seguir la checklist, y poner
-el diferenciador donde no se pueda pasar por alto.
+El cashback estaba enterrado entre una docena de funciones que todos tienen. Así que el encargo cambió: dejar de igualar la checklist y poner la diferencia donde nadie pueda pasarla por alto.
 
 <div class="fz-cards" data-fz-in>
   <figure class="fz-card"><img src="/work/fliz/fliz-card-discount-system.png" alt="Tarjeta de marketing de FLIZpay: el sistema de descuentos, que atrae a los primeros compradores con un porcentaje de bienvenida y los mantiene con un porcentaje recurrente" loading="lazy" /><figcaption>Discount system</figcaption></figure>
   <figure class="fz-card"><img src="/work/fliz/fliz-card-self-service.png" alt="Tarjeta de marketing de FLIZpay: configuración self-service, ajustar descuentos y aceptar pagos sin llamadas de onboarding" loading="lazy" /><figcaption>Self service</figcaption></figure>
 </div>
 
-<p class="note">02 · La renovación</p>
+<p class="note">02 · El panel</p>
 
-## La cuenta de empresa, reconstruida en torno al cashback
+## El panel de comercio de FLIZpay, reconstruido en torno al cashback
 
-Un comercio de FLIZ no debería entrar para *mirar* su cuenta. Debería entrar para
-*gestionarla*. El panel tiene un solo trabajo, y no es aceptar pagos, eso lo hace la
-app. Es donde un comercio fija su cashback, ve cómo rinde y mantiene la tienda
-conectada. Así que reconstruimos el FLIZ Company Account en torno a
-ese trabajo: el
-cashback, su rendimiento y su configuración, todo a un golpe de vista. Yo me
-encargué de buena parte del trabajo inicial, la research, la estructura y el MVP que
-probó la dirección, siempre bajo la guía de la design lead y con ingeniería en la
-mesa. (La interfaz llama a ese porcentaje *discount*; el cliente lo recibe como
-cashback.)
-
-Empezó como el **MVP para la renovación**: el rediseño reducido a su estructura, lo
-justo para probar la dirección antes del pase a alta fidelidad.
+Los comercios no cobran en el panel, eso lo hace la app. Entran para fijar su cashback, ver si funciona y mantener la tienda conectada. Reconstruimos el panel en torno a esa única tarea. Buena parte del trabajo inicial fue mío: la investigación, la estructura y una primera versión reducida al mínimo que demostró la dirección antes de que nadie puliera un píxel.
 
 <figure class="fig fig--bare fz-shot fz-shot--wire" data-fz-parallax>
   <span class="fz-browser">
@@ -92,11 +60,6 @@ justo para probar la dirección antes del pase a alta fidelidad.
   <figcaption>El MVP para la renovación: la estructura del panel, antes del pase a alta fidelidad.</figcaption>
 </figure>
 
-Las áreas de verdad hacen el trabajo: una franja de KPIs, una tabla de transacciones
-filtrable, el rendimiento del descuento, una guía de instalación y una línea de
-estado de la plataforma en vivo. Toda la cuenta legible y manejable desde una
-sola pantalla.
-
 <figure class="fig fig--bare fz-shot" data-fz-parallax>
   <span class="fz-browser">
     <span class="fz-browser__bar" aria-hidden="true"><i></i><i></i><i></i><b>FLIZ Company Account · Dashboard</b></span>
@@ -105,13 +68,11 @@ sola pantalla.
   <figcaption>El panel en alta fidelidad: KPIs, transacciones, configuración y rendimiento del descuento, una sola pantalla desde la que actuar.</figcaption>
 </figure>
 
-<p class="note">El momento KPI</p>
+Tres decisiones lo sostienen:
 
-## Un número, antes que nada
-
-Lo primero que muestra el panel de FLIZ no es un menú. Son cuatro números. Esa fue la
-decisión de diseño: un valor honesto debería recibir al comercio antes de que haga
-nada, para que la cuenta responda a *¿cómo vamos?* de un vistazo.
+- **Primero, cuatro cifras.** Ingresos, transacciones, el descuento activo y clientes nuevos. "¿Cómo vamos?" queda respondido antes de que el comercio haga clic en nada.
+- **Un solo sistema de estados.** Verde es liquidado, ámbar está en espera, rojo ha fallado, gris se detuvo. Igual en todas partes, para que nadie tenga que adivinar si un pago se hizo.
+- **El descuento tiene su propio sitio.** Lo único que hace diferente a FLIZ vivía en una fila dentro de los ajustes. Propuse sacarlo de ahí, y salió. El comercio fija un porcentaje para la primera compra y otro estándar, comprueba la vista previa en directo y publica.
 
 <div class="fz-kpi-pin" data-fz-kpi>
   <p class="fz-kpi-note">Los valores de muestra son cifras de placeholder del archivo de diseño, no resultados de negocio.</p>
@@ -139,15 +100,6 @@ nada, para que la cuenta responda a *¿cómo vamos?* de un vistazo.
   </dl>
 </div>
 
-<p class="note">03 · Estados</p>
-
-## Un estado en el que confiar de un vistazo
-
-Un pago de FLIZ ocurrió o no, y un comercio no debería tener que adivinar cuál. La tabla de
-transacciones funciona con un solo sistema de estados y un mapeo de color fijo, de
-modo que un estado significa lo mismo cada vez que lo ves: verde liquidado, ámbar
-esperando, rojo fallido, gris detenido.
-
 <dl class="fz-status" data-fz-in>
   <div class="fz-status__card">
     <dt class="fz-pill fz-pill--done">Completed</dt>
@@ -167,17 +119,6 @@ esperando, rojo fallido, gris detenido.
   </div>
 </dl>
 
-<p class="note">04 · Configurar el descuento</p>
-
-## El descuento, ascendido a área de primer nivel
-
-El mecanismo que hace distinto a FLIZ vivía donde nadie mira: una fila dentro de
-ajustes. Propuse sacarlo a su propio espacio en el panel, y ahí fue. Un
-comercio fija dos porcentajes, un cashback de primera compra para atraer clientes
-nuevos y un porcentaje estándar para después, ve el efecto en una vista previa en
-vivo, y publica. Aquello en lo que la empresa es mejor es ahora lo más fácil de
-hacer en el panel.
-
 <figure class="fig fig--bare fz-shot" data-fz-parallax>
   <span class="fz-browser">
     <span class="fz-browser__bar" aria-hidden="true"><i></i><i></i><i></i><b>Set discount</b></span>
@@ -186,16 +127,9 @@ hacer en el panel.
   <figcaption>Configurar el descuento como su propia área: primera compra frente a estándar, con una vista previa en vivo antes de publicar.</figcaption>
 </figure>
 
-<p class="note">05 · Guía para comercios</p>
+La interfaz llama descuento al porcentaje. El cliente lo recibe como cashback.
 
-## Una guía para comercios que vale la pena leer
-
-Dar de alta una tienda en FLIZ era un tutorial pesado y saltable. Siguiendo la dirección de
-la design lead, lo rediseñé como una guía estática bien hecha y de baja tecnología,
-el tipo de documentación que de verdad lees, con los docs de Stripe como referencia
-visual: tranquila, secuencial, sin vídeo que aguantar. Se dibujó primero como
-wireframe y solo después se llevó a alta fidelidad, para que la estructura estuviera
-bien antes de pulirla.
+El onboarding también cambió. Un tutorial pesado que la gente se saltaba pasó a ser una guía tranquila, paso a paso, con la documentación de Stripe como referencia. Primero wireframes, después el acabado.
 
 <figure class="fig fig--bare fz-shot fz-shot--tall" data-fz-parallax>
   <span class="fz-browser">
@@ -205,31 +139,13 @@ bien antes de pulirla.
   <figcaption>La guía de instalación: documentación estática y secuencial en vez de un tutorial que nadie terminaba.</figcaption>
 </figure>
 
-<p class="note">06 · La app de consumidor</p>
+<p class="note">03 · La app</p>
 
-## La app de consumidor: hacer visibles las saved offers
+## La app de FLIZpay: saved offers que nadie encontraba
 
-La app es el sistema de pago de FLIZpay: es cómo paga la gente de verdad,
-directamente desde su banco. Las ofertas de cashback van encima, y esa capa estaba
-enterrada. El catálogo, las saved offers y los filtros estaban a dos o tres taps de
-distancia, sin entrada desde la homepage, así que la mejor razón para abrir la app
-era lo más difícil de alcanzar. La afirmación necesitaba prueba, así que construí el flujo completo de la
-app en FigJam y lo convertí en un ticket: la función más importante estaba
-demasiado enterrada para encontrarla. El CEO, el CTO y la design lead lo
-confirmaron los tres, y traerla al primer plano se convirtió en el trabajo:
-en el homescreen, y prominente en un menú.
+En la app, el catálogo, las saved offers y los filtros estaban a dos o tres toques de profundidad, sin acceso desde la pantalla de inicio. La mejor razón para abrir la app era lo más difícil de alcanzar. Dibujé el flujo de usuario completo en FigJam para demostrarlo y lo convertí en un ticket. El CEO, el CTO y la design lead lo confirmaron, y traer las ofertas al frente pasó a ser el trabajo.
 
-Mi primera propuesta fue un botón de hub. Maté mi propio concepto a favor
-de una bottom nav (**Balance · Catalogue · QR · Send**), con las funciones
-aburridas, ajustes y perfil, detrás de un botón de perfil arriba.
-Alrededor: entradas en la homepage que ponen las ofertas en la primera
-pantalla (chips de categoría, un tile de saved offers, una tarjeta de deal
-of the week), un hub de catálogo, y un flujo *keep browsing?* tras la
-compra, para que un pago completado lleve a algún sitio en vez de terminar.
-La dirección la validó de forma independiente el lead engineer, y más tarde
-evolucionó hacia una iteración con efecto glass. El corte más duro no fue
-mío: el product manager y el CEO eliminaron por completo las funciones de
-enviar y recibir de la app.
+Mi primera propuesta fue un botón hub. La descarté por una navegación inferior, con ajustes y perfil detrás de un botón de perfil arriba. Las ofertas pasaron a la primera pantalla: chips de categoría, un acceso a las saved offers y una oferta de la semana. El lead engineer llegó a la misma dirección por su cuenta. El recorte más drástico no fue mío: el product manager y el CEO eliminaron por completo de la app el envío y la recepción de dinero.
 
 <div class="fz-gallery" data-fz-gallery>
   <div class="fz-gallery__track" data-fz-track>
@@ -243,59 +159,26 @@ enviar y recibir de la app.
   <p class="fz-gallery__hint" aria-hidden="true">Desliza →</p>
 </div>
 
-<p class="note">07 · Decisiones pequeñas</p>
+Las señales pequeñas también contaron. Guardar una oferta era un clip, que dice "adjuntar", así que pasó a ser un corazón. La oferta de la semana recibió una llama, porque caduca.
 
-## Decisiones pequeñas, fricción real
+<p class="note">04 · El archivo</p>
 
-La gran estructura de la app de FLIZ solo funciona si las señales pequeñas son honestas. Guardar una
-oferta se marcaba con un clip, que se lee como *adjuntar*, no *guardar*, así que pasó
-a ser un corazón. Eso liberó la señal de urgencia que el clip enturbiaba, y el deal
-of the week tomó una llama para decir *esto caduca*.
+## Ordenar el archivo de Figma de FLIZpay
 
-<p class="note">Bajo el capó</p>
+Antes de diseñar nada nuevo, había que poner orden en el archivo. Unas 1.150 capas renombradas con mayúscula solo al inicio, unas 50 cadenas en inglés y alemán corregidas y dos guías escritas, una sobre variables y otra sobre localización, para que el siguiente diseñador no tenga que adivinar.
 
-## Bajo el capó
-
-Bajo el trabajo visible de FLIZpay estaba el tipo poco lucido, y ahí es donde mi reparto de
-tareas con la IA fue más nítido. Unas **1.150 capas** renombradas a sentence case
-y cerca de **50 cadenas de localización** arregladas en EN/DE, con una pasada por
-las mayúsculas: la IA hizo el grueso con un encargo preciso y propuso las
-variantes de idioma, yo elegía entre ellas y comprobaba el resultado capa a
-capa, para que el design system se leyera con una sola voz en vez de cinco. Y
-para que siguiera así sin mí, escribí las guías que lo acompañan: cómo trabajar
-con las variables, cómo manejar la localisation. Documentación que hace más
-rápido al siguiente diseñador sin nadie en la sala. El
-mismo reparto llevó el trabajo de marca. La identidad acababa de tomar una nueva
-dirección bajo la design lead, y trabajé con ella para llevarla a todas partes,
-iconografía incluida, con Gemini generando y yo filtrando. Hice QA a mano en TestFlight y llevé tests de Clarity de principio a fin:
-la research, la interpretación, el informe. Y presenté
-**cinco y pico tareas de UX post-lanzamiento sin que me lo pidieran**, cada una
-planteada no como un bug sino como un problema de retención o activación que
-valía la pena resolver.
+La identidad acababa de tomar un rumbo nuevo bajo la dirección de la design lead, y ayudé a llevarla a todo el producto, iconos incluidos. También probé builds en TestFlight, hice las pruebas con Clarity y, tras el lanzamiento, abrí más de cinco incidencias de UX sin que nadie me lo pidiera, cada una planteada como un problema de retención o de activación.
 
 <p class="note">Uso de IA</p>
 
-## Uso de IA
+## Uso de IA en FLIZpay
 
-La IA atravesó casi todas las partes del proyecto de FLIZpay, de la research al
-QA. Los ejemplos más claros: rellenó la matriz competitiva con parámetros
-que fijé yo, y verifiqué cada conclusión en las apps de los propios
-rivales. Hizo el grueso del renombrado de 1.150 capas y de los arreglos de
-localisation, con encargos precisos, y yo elegía entre sus variantes y
-comprobaba capa a capa. Gemini generó iconografía para la nueva dirección
-de marca, y la design lead y yo dirigimos y filtramos. Nada producido por
-la IA salió sin revisar.
+La IA rellenó la matriz de competidores, hizo el grueso del renombrado de capas y redactó las variantes de localización. Gemini generó iconos para el nuevo rumbo de la marca. Yo escribí los briefings, elegí entre los resultados y los revisé uno por uno. Nada de lo que produjo la IA salió sin revisar.
 
 <p class="note">Lo que me enseñó</p>
 
-## Lo que me enseñó
+## Lo que me enseñó FLIZpay
 
-- **Vende la diferencia, no la checklist.** Nadie se cambia porque tengas las
-  mismas features que los demás. El trabajo de diseño era mover el verdadero
-  diferenciador de las notas al pie al titular.
-- **Para un público que ya está dentro, muestra valor, no repitas el pitch.** A un
-  comercio que ya se ha registrado no hay que convencerlo otra vez; necesita que la
-  recompensa sea fácil de alcanzar y fácil de leer.
-- **Asciende el mecanismo central a su propio lugar.** Aquello en lo que un producto
-  es mejor no debería vivir nunca en una fila de ajustes. Dale una superficie, y el
-  producto entero apunta a lo que lo hace distinto.
+- Nadie cambia por las funciones que todos tienen. El trabajo fue llevar la única diferencia real de la nota al pie al titular.
+- Un comercio que ya se ha dado de alta no necesita que le repitan el discurso. Necesita tener el beneficio a mano.
+- Aquello en lo que un producto es mejor nunca debería vivir en una fila de los ajustes.

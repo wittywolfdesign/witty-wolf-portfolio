@@ -95,6 +95,7 @@ const pageSources = {
   'work/': { files: ['src/pages/work/index.astro', 'src/components/WorkIndex.astro'], cases: true },
   'about/': { files: ['src/pages/about.astro'], cases: false },
   'contact/': { files: ['src/pages/contact.astro'], cases: false },
+  'faq/': { files: ['src/pages/faq.astro'], cases: false },
 };
 const newestCase = (loc) =>
   latest(

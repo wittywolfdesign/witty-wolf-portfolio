@@ -140,6 +140,16 @@ from GitHub Desktop; local sessions have no push credentials.
 - 28 December 2026: resume download in the footer (the PDF sits in the root
   of `public/` under its human file name, the href is encoded, the label is
   per locale). Not in the sitemap.
+- 28 December 2026: FLIZpay, Urbiqo and Witty Wolf cases rewritten shorter
+  from Marco's approved text, EN, NL and ES; every figure kept and moved into
+  the new sections. FAQ has its own page (/faq/, /nl/faq/, /es/faq/) with
+  eleven questions as h2s and the FAQPage schema; /contact shows four
+  (`short: true` in `ui.ts`) and links on. Case pages show Published and
+  Updated dates in the meta block. The FAQ rows' styles moved from
+  `contact.astro` to `global.css` so both pages share them. Fixed wording for
+  the background: more than a decade at an architecture firm in Amsterdam,
+  doing visual design and operations (Schema, llms.txt, about description);
+  the About hero line is Marco's to decide and was left alone.
 
 ## Open items, as last recorded in the log
 Not all of these were re-checked on 8 December 2026; see the log section
@@ -150,12 +160,6 @@ named for the detail.
   https://www.humanoffice.nl/en/ and update `liveLabel`, fill in the Live date
   in the stats block, confirm the copy credit wording ("Human Office, with
   concept copy by me"), add photographer names once agreed.
-- Witty Wolf case closing (moved here from a comment in
-  `src/content/work/en/witty-wolf-site.md`): the current text is option A.
-  Option B was: "Urbiqo taught me that building your own design is the most
-  honest usability test it gets. This site made it personal: the designer,
-  the developer and the client finally share one desk, and none of them can
-  blame the template."
 - Cross-browser test, 12 November 2026: FLIZ gallery pans
   sideways on phones, Witty contact link has no accessible name while
   typing. Real iPhone Safari untested.

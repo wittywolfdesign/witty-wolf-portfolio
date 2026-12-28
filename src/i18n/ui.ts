@@ -35,14 +35,17 @@ const en = {
     homeTitle: "Marco Ramos Steinfort · Product Designer · Witty Wolf Design",
     homeDesc:
       "Product designer for products that don't need a manual. Clear systems, calm interfaces, real outcomes. Based in Madrid.",
-    workTitle: "Work · Witty Wolf Design",
+    workTitle: "Product design case studies · Marco Ramos Steinfort · Witty Wolf Design",
     workDesc: "Six case studies from Witty Wolf Design: the problem, what I did about it and what changed.",
     aboutTitle: "About · Marco Ramos Steinfort · Witty Wolf Design",
     aboutDesc:
-      "Sixteen years running operations at an Amsterdam architecture firm, with visual design alongside. Retrained in UX/UI, now designs and builds products in Madrid.",
-    contactTitle: "Contact · Witty Wolf Design",
+      "More than a decade at an Amsterdam architecture firm, doing visual design and operations. Retrained in UX/UI, now designs and builds products in Madrid.",
+    contactTitle: "Contact · Marco Ramos Steinfort, product designer in Madrid · Witty Wolf Design",
     contactDesc:
       "A project, a collaboration or just an idea worth talking through. The inbox is open, and I answer.",
+    faqTitle: "Questions about working with Marco Ramos Steinfort · Witty Wolf Design",
+    faqDesc:
+      "What you can hire Marco Ramos Steinfort for, what it costs, how a project starts and how he uses AI. Eleven straight answers.",
     notFoundTitle: "Lost the scent · Witty Wolf Design",
     /* case-study <title> tail, and an optional sentence put in front of
        the case summary in the meta description */
@@ -71,6 +74,7 @@ const en = {
     local: "local",
     cookies: "Cookies",
     resume: "Download resume (PDF)",
+    faq: "FAQ",
   },
   home: {
     heroLine: [
@@ -121,6 +125,8 @@ const en = {
     duration: "Duration",
     status: "Status",
     audience: "Audience",
+    published: "Published",
+    updated: "Updated",
   },
   about: {
     hero: "Sixteen years of making sense of messy systems.",
@@ -177,10 +183,19 @@ const en = {
     sent: "Sent.",
     failed: "Didn't send. Try howl@wittywolf.design",
     faqLabel: "Common questions",
+    faqHeading: "Questions, answered plainly.",
+    faqAll: "All questions",
+    /* short: true marks the four questions /contact shows; the FAQ page,
+       its FAQPage schema and llms.txt read the whole array */
     faq: [
       {
         q: "What can I hire you for?",
+        short: true,
         a: "Product design from the first question to live code: user research, interface design, design systems and the front end to ship it. Brand identity and social media too, when a product needs a face to go with it. All of it or just one part, both work. If it has users and a screen, I am probably interested. Client and freelance projects through Witty Wolf Design. Open to early-stage SaaS and marketplace roles, remote or Madrid.",
+      },
+      {
+        q: "Who do you work with?",
+        a: "Any company, startup or autónomo with a product or a website that should make sense to the people using it. Where you are matters little: I am based in Madrid and have worked with teams in Germany, the Netherlands and Spain. A big team or just you, both fine. Next to client work I keep developing my own apps, alone and with people from my network. There is simply too much worth building.",
       },
       {
         q: "What makes you different from other product designers?",
@@ -188,15 +203,17 @@ const en = {
       },
       {
         q: "What do you believe good design is?",
-        a: "Structure that lets a product explain itself in seconds, in plain language, no manual needed. It starts with the people using it, not with the product. Making it look good comes after making it work. It does come, I am still a designer.",
+        a: "Structure that lets a product explain itself in seconds, in plain language, no manual needed. It starts with the people using it, not with the product. And a first impression should show why you do what you do. Most companies can tell you what they make and how. People fall for the reason behind it. Making it look good comes after making it work. It does come, I am still a designer.",
       },
       {
         q: "What does it cost?",
+        short: true,
         a: "It depends on what you need. I work on a day rate or a fixed price per project, whichever suits the job. A fixed price needs a clear scope, so that is where we start. Send me a short description and you get an honest estimate back. No surprises, apart from the good kind.",
       },
       {
         q: "How does working together start?",
-        a: "Preferably with a coffee and a good conversation. After that it depends on what already exists. For a new site or product, I start with research: getting to know the people who will use it before I touch a screen. If something is already live, I start with an honest look at what is there: what works, what doesn't and what could be better. If I join a team with its own design system or a lead designer, I work within what is there and still speak up when something doesn't hold up.",
+        short: true,
+        a: "With a good conversation. Over coffee if we are in the same city, on a call if we are not. The coffee is optional, the conversation is not. After that it depends on what already exists. For a new site or product, I start with research: getting to know the people who will use it before I touch a screen. If something is already live, I start with an honest look at what is there: what works, what doesn't and what could be better. If I join a team with its own design system or a lead designer, I work within what is there and still speak up when something doesn't hold up.",
       },
       {
         q: "What happens after launch?",
@@ -208,10 +225,15 @@ const en = {
       },
       {
         q: "Do you use AI in your work?",
-        a: "Yes, every day. In research it now does a large part of the legwork: transcribing interviews, sorting what people said, comparing competitors and drafting first findings. What it cannot do is decide which questions are worth asking, notice what someone leaves unsaid or stand behind the result. That part is mine. I value research as much as ever, because a product built on the wrong question is wrong very efficiently.",
+        a: "Yes, every day. In research it now does a large part of the legwork: transcribing interviews, sorting what people said, comparing competitors and drafting first findings. What it cannot do is decide which questions are worth asking, notice what someone leaves unsaid or stand behind the result. That part is mine, and so is the last word: I decide what needs researching and whether the research was done well. I value research as much as ever, because a product built on the wrong question is wrong very efficiently.",
+      },
+      {
+        q: "Which tools do you use?",
+        a: "Figma for design. Astro, Next.js and React for the build. AI for the legwork. Pencils, kept close. And my brain, when I am away from my laptop. My most valuable asset, and where the ideas are born.",
       },
       {
         q: "Where are you based, and which languages do you work in?",
+        short: true,
         a: "Madrid, Spain. My working languages are English and Dutch. German sits at a solid B1, useful in a working conversation but not yet independent. Spanish is A2 and climbing: enough for the neighbourhood, not yet for running a design review. The site is published in English, Dutch and Spanish.",
       },
     ],
@@ -248,14 +270,17 @@ const nl: typeof en = {
     homeTitle: "Marco Ramos Steinfort · Product Designer · Witty Wolf Design",
     homeDesc:
       "Product designer voor producten die geen handleiding nodig hebben. Heldere systemen, kalme interfaces, echte uitkomsten. Vanuit Madrid.",
-    workTitle: "Werk · Witty Wolf Design",
+    workTitle: "Cases productontwerp · Marco Ramos Steinfort · Witty Wolf Design",
     workDesc: "Zes cases van Witty Wolf Design: het probleem, wat ik eraan deed en wat er veranderde.",
     aboutTitle: "Over · Marco Ramos Steinfort · Witty Wolf Design",
     aboutDesc:
-      "Zestien jaar operations bij een architectenbureau in Amsterdam, met visueel ontwerp ernaast. Omgeschoold in UX/UI, ontwerpt en bouwt nu producten in Madrid.",
-    contactTitle: "Contact · Witty Wolf Design",
+      "Meer dan tien jaar bij een architectenbureau in Amsterdam, in visueel ontwerp en operations. Omgeschoold in UX/UI, ontwerpt en bouwt nu producten in Madrid.",
+    contactTitle: "Contact · Marco Ramos Steinfort, productontwerper in Madrid · Witty Wolf Design",
     contactDesc:
       "Een project, een samenwerking of gewoon een idee dat het bespreken waard is. De inbox staat open, en ik antwoord.",
+    faqTitle: "Vragen over samenwerken met Marco Ramos Steinfort · Witty Wolf Design",
+    faqDesc:
+      "Waarvoor je Marco Ramos Steinfort kunt inhuren, wat het kost, hoe een project begint en hoe hij AI gebruikt. Elf eerlijke antwoorden.",
     notFoundTitle: "Spoor kwijt · Witty Wolf Design",
     caseTitleTail: "Witty Wolf",
     caseDescLead: "",
@@ -282,6 +307,7 @@ const nl: typeof en = {
     local: "lokaal",
     cookies: "Cookies",
     resume: "Download cv (pdf, Engels)",
+    faq: "FAQ",
   },
   home: {
     heroLine: [
@@ -330,6 +356,8 @@ const nl: typeof en = {
     duration: "Duur",
     status: "Status",
     audience: "Publiek",
+    published: "Gepubliceerd",
+    updated: "Bijgewerkt",
   },
   about: {
     hero: "Zestien jaar orde scheppen in rommelige systemen.",
@@ -383,10 +411,17 @@ const nl: typeof en = {
     sent: "Verstuurd.",
     failed: "Niet gelukt. Probeer howl@wittywolf.design",
     faqLabel: "Veelgestelde vragen",
+    faqHeading: "Vragen, gewoon beantwoord.",
+    faqAll: "Alle vragen",
     faq: [
       {
         q: "Waarvoor kan ik je inhuren?",
+        short: true,
         a: "Product design van de eerste vraag tot live code: gebruikersonderzoek, interface design, design systems en de front-end om het te lanceren. Ook huisstijl en social media, als een product er een gezicht bij nodig heeft. Alles of één onderdeel, het kan allebei. Heeft het gebruikers en een scherm, dan ben ik waarschijnlijk geïnteresseerd. Klant- en freelanceprojecten via Witty Wolf Design. Open voor rollen bij early-stage SaaS en marktplaatsen, remote of in Madrid.",
+      },
+      {
+        q: "Met wie werk je?",
+        a: "Elk bedrijf, elke startup of autónomo met een product of website die logisch moet zijn voor de mensen die hem gebruiken. Waar je zit maakt weinig uit: ik werk vanuit Madrid en heb gewerkt met teams in Duitsland, Nederland en Spanje. Een groot team of alleen jij, allebei prima. Naast klantwerk blijf ik mijn eigen apps ontwikkelen, alleen en met mensen uit mijn netwerk. Er valt simpelweg te veel te bouwen.",
       },
       {
         q: "Wat maakt jou anders dan andere product designers?",
@@ -394,15 +429,17 @@ const nl: typeof en = {
       },
       {
         q: "Wat is goed design volgens jou?",
-        a: "Structuur waardoor een product zichzelf in een paar seconden uitlegt, in gewone taal, zonder handleiding. Het begint bij de mensen die het gebruiken, niet bij het product. Mooi maken komt na werkend maken. Het komt wel, ik blijf een designer.",
+        a: "Structuur waardoor een product zichzelf in een paar seconden uitlegt, in gewone taal, zonder handleiding. Het begint bij de mensen die het gebruiken, niet bij het product. En een eerste indruk moet laten zien waarom je doet wat je doet. De meeste bedrijven kunnen vertellen wat ze maken en hoe. Mensen vallen voor de reden erachter. Mooi maken komt na werkend maken. Het komt wel, ik blijf een designer.",
       },
       {
         q: "Wat kost het?",
+        short: true,
         a: "Dat hangt af van wat je nodig hebt. Ik werk met een dagtarief of een vaste prijs per project, wat het beste bij de klus past. Een vaste prijs vraagt om een duidelijke scope, dus daar beginnen we. Stuur me een korte omschrijving en je krijgt een eerlijke schatting terug. Geen verrassingen, behalve de leuke.",
       },
       {
         q: "Hoe begint een samenwerking?",
-        a: "Het liefst met een kop koffie en een goed gesprek. Daarna hangt het af van wat er al is. Bij een nieuwe site of een nieuw product begin ik met onderzoek: de mensen leren kennen die het gaan gebruiken, voordat ik een scherm aanraak. Staat er al iets live, dan begin ik met een eerlijke blik op wat er is: wat werkt, wat niet en wat beter kan. Kom ik in een team met een eigen design system of een lead designer, dan werk ik binnen wat er is en zeg ik het nog steeds als iets niet klopt.",
+        short: true,
+        a: "Met een goed gesprek. Bij een kop koffie als we in dezelfde stad zijn, in een call als dat niet zo is. De koffie is optioneel, het gesprek niet. Daarna hangt het af van wat er al is. Bij een nieuwe site of een nieuw product begin ik met onderzoek: de mensen leren kennen die het gaan gebruiken, voordat ik een scherm aanraak. Staat er al iets live, dan begin ik met een eerlijke blik op wat er is: wat werkt, wat niet en wat beter kan. Kom ik in een team met een eigen design system of een lead designer, dan werk ik binnen wat er is en zeg ik het nog steeds als iets niet klopt.",
       },
       {
         q: "Wat gebeurt er na de lancering?",
@@ -414,10 +451,15 @@ const nl: typeof en = {
       },
       {
         q: "Gebruik je AI in je werk?",
-        a: "Ja, elke dag. In onderzoek doet het nu een groot deel van het voorwerk: interviews uitschrijven, ordenen wat mensen zeiden, concurrenten vergelijken en eerste bevindingen opstellen. Wat het niet kan, is bepalen welke vragen het stellen waard zijn, merken wat iemand niet zegt of instaan voor het resultaat. Dat deel is van mij. Ik hecht net zoveel waarde aan onderzoek als altijd, want een product dat op de verkeerde vraag is gebouwd, is heel efficiënt verkeerd.",
+        a: "Ja, elke dag. In onderzoek doet het nu een groot deel van het voorwerk: interviews uitschrijven, ordenen wat mensen zeiden, concurrenten vergelijken en eerste bevindingen opstellen. Wat het niet kan, is bepalen welke vragen het stellen waard zijn, merken wat iemand niet zegt of instaan voor het resultaat. Dat deel is van mij, en het laatste woord ook: ik bepaal wat er onderzocht moet worden en of het onderzoek goed is gedaan. Ik hecht net zoveel waarde aan onderzoek als altijd, want een product dat op de verkeerde vraag is gebouwd, is heel efficiënt verkeerd.",
+      },
+      {
+        q: "Met welke tools werk je?",
+        a: "Figma voor het ontwerp. Astro, Next.js en React voor de build. AI voor het voorwerk. Potloden, binnen handbereik. En mijn brein, als ik niet achter mijn laptop zit. Mijn waardevolste bezit, en de plek waar ideeën ontstaan.",
       },
       {
         q: "Waar zit je, en in welke talen werk je?",
+        short: true,
         a: "Madrid, Spanje. Mijn werktalen zijn Engels en Nederlands. Duits zit op een stevige B1, genoeg voor een werkgesprek maar nog niet zelfstandig. Spaans zit op A2 en groeit: genoeg voor de buurtwinkel, nog niet voor een design review. Deze site staat in het Engels, Nederlands en Spaans.",
       },
     ],
@@ -459,10 +501,13 @@ const es: typeof en = {
       "Seis casos de Marco Ramos Steinfort, diseñador de producto UX/UI freelance en Madrid: el problema, lo que hice y lo que cambió.",
     aboutTitle: "Sobre mí · Diseñador de producto UX/UI en Madrid · Marco Ramos Steinfort",
     aboutDesc:
-      "Marco Ramos Steinfort, diseñador de producto UX/UI freelance en Madrid. Dieciséis años en operaciones en un estudio de arquitectura en Ámsterdam antes de pasarse al UX/UI.",
+      "Marco Ramos Steinfort, diseñador de producto UX/UI freelance en Madrid. Más de una década en un estudio de arquitectura en Ámsterdam, entre diseño visual y operaciones, antes de pasarse al UX/UI.",
     contactTitle: "Contacto · Diseñador de producto UX/UI freelance en Madrid · Marco Ramos Steinfort",
     contactDesc:
       "Contacta con Marco Ramos Steinfort, diseñador de producto UX/UI freelance en Madrid, para un proyecto, una colaboración o una idea a medio hacer. Contesto.",
+    faqTitle: "Preguntas frecuentes sobre trabajar con Marco Ramos Steinfort · Diseñador de producto UX/UI en Madrid",
+    faqDesc:
+      "Para qué puedes contratar a Marco Ramos Steinfort, cuánto cuesta, cómo empieza un proyecto y cómo usa la IA. Once respuestas directas.",
     notFoundTitle: "Rastro perdido · Witty Wolf Design",
     caseTitleTail: "Marco Ramos Steinfort, diseñador de producto en Madrid",
     caseDescLead: "Marco Ramos Steinfort, diseñador de producto UX/UI en Madrid.",
@@ -489,6 +534,7 @@ const es: typeof en = {
     local: "local",
     cookies: "Cookies",
     resume: "Descargar CV (PDF, inglés)",
+    faq: "FAQ",
   },
   home: {
     heroLine: [
@@ -537,6 +583,8 @@ const es: typeof en = {
     duration: "Duración",
     status: "Estado",
     audience: "Público",
+    published: "Publicado",
+    updated: "Actualizado",
   },
   about: {
     hero: "Dieciséis años poniendo orden en sistemas caóticos.",
@@ -590,10 +638,17 @@ const es: typeof en = {
     sent: "Enviado.",
     failed: "No se envió. Prueba howl@wittywolf.design",
     faqLabel: "Preguntas frecuentes",
+    faqHeading: "Preguntas, respondidas sin rodeos.",
+    faqAll: "Todas las preguntas",
     faq: [
       {
         q: "¿Para qué puedo contratarte?",
+        short: true,
         a: "Diseño de producto desde la primera pregunta hasta el código en vivo: investigación de usuarios, diseño de interfaces, design systems y el front-end para lanzarlo. También identidad de marca y redes sociales, cuando un producto necesita una cara que lo acompañe. Todo o solo una parte, las dos opciones valen. Si tiene usuarios y una pantalla, probablemente me interesa. Proyectos de clientes y freelance a través de Witty Wolf Design. Abierto a roles en SaaS y marketplaces en fase temprana, en remoto o en Madrid.",
+      },
+      {
+        q: "¿Con quién trabajas?",
+        a: "Cualquier empresa, startup o autónomo con un producto o una web que deba tener sentido para quien la usa. Dónde estés importa poco: trabajo desde Madrid y he trabajado con equipos en Alemania, Países Bajos y España. Un equipo grande o solo tú, las dos cosas me valen. Además del trabajo para clientes sigo desarrollando mis propias apps, solo y con gente de mi red. Sencillamente, hay demasiado que merece construirse.",
       },
       {
         q: "¿Qué te diferencia de otros diseñadores de producto?",
@@ -601,15 +656,17 @@ const es: typeof en = {
       },
       {
         q: "¿Qué es para ti el buen diseño?",
-        a: "Estructura que permite que un producto se explique solo en segundos, en lenguaje llano y sin manual. Empieza por las personas que lo usan, no por el producto. Que se vea bien viene después de que funcione. Pero viene, sigo siendo diseñador.",
+        a: "Estructura que permite que un producto se explique solo en segundos, en lenguaje llano y sin manual. Empieza por las personas que lo usan, no por el producto. Y una primera impresión debería mostrar por qué haces lo que haces. La mayoría de las empresas sabe contar qué hace y cómo. La gente se enamora del motivo que hay detrás. Que se vea bien viene después de que funcione. Pero viene, sigo siendo diseñador.",
       },
       {
         q: "¿Cuánto cuesta?",
+        short: true,
         a: "Depende de lo que necesites. Trabajo con tarifa diaria o con precio cerrado por proyecto, lo que mejor encaje. Un precio cerrado necesita un alcance claro, así que empezamos por ahí. Mándame una descripción breve y te devuelvo una estimación honesta. Sin sorpresas, salvo las buenas.",
       },
       {
         q: "¿Cómo empieza una colaboración?",
-        a: "A ser posible, con un café y una buena conversación. Después depende de lo que ya exista. Para una web o un producto nuevo, empiezo investigando: conocer a las personas que lo van a usar antes de tocar una pantalla. Si ya hay algo en línea, empiezo con una mirada honesta a lo que hay: qué funciona, qué no y qué se puede mejorar. Si me sumo a un equipo con su propio design system o un lead designer, trabajo dentro de lo que hay y aun así lo digo cuando algo no se sostiene.",
+        short: true,
+        a: "Con una buena conversación. Con un café si estamos en la misma ciudad, por videollamada si no. El café es opcional, la conversación no. Después depende de lo que ya exista. Para una web o un producto nuevo, empiezo investigando: conocer a las personas que lo van a usar antes de tocar una pantalla. Si ya hay algo en línea, empiezo con una mirada honesta a lo que hay: qué funciona, qué no y qué se puede mejorar. Si me sumo a un equipo con su propio design system o un lead designer, trabajo dentro de lo que hay y aun así lo digo cuando algo no se sostiene.",
       },
       {
         q: "¿Qué pasa después del lanzamiento?",
@@ -621,10 +678,15 @@ const es: typeof en = {
       },
       {
         q: "¿Usas IA en tu trabajo?",
-        a: "Sí, todos los días. En la investigación ya hace buena parte del trabajo de base: transcribir entrevistas, ordenar lo que dice la gente, comparar competidores y redactar los primeros hallazgos. Lo que no puede hacer es decidir qué preguntas vale la pena hacer, notar lo que alguien no dice o responder por el resultado. Esa parte es mía. Valoro la investigación tanto como siempre, porque un producto construido sobre la pregunta equivocada se equivoca con mucha eficiencia.",
+        a: "Sí, todos los días. En la investigación ya hace buena parte del trabajo de base: transcribir entrevistas, ordenar lo que dice la gente, comparar competidores y redactar los primeros hallazgos. Lo que no puede hacer es decidir qué preguntas vale la pena hacer, notar lo que alguien no dice o responder por el resultado. Esa parte es mía, y la última palabra también: yo decido qué hay que investigar y si la investigación está bien hecha. Valoro la investigación tanto como siempre, porque un producto construido sobre la pregunta equivocada se equivoca con mucha eficiencia.",
+      },
+      {
+        q: "¿Qué herramientas usas?",
+        a: "Figma para el diseño. Astro, Next.js y React para la build. IA para el trabajo de fondo. Lápices, siempre a mano. Y mi cerebro, cuando no estoy delante del portátil. Mi activo más valioso, y donde nacen las ideas.",
       },
       {
         q: "¿Dónde estás, y en qué idiomas trabajas?",
+        short: true,
         a: "Madrid, España. Mis idiomas de trabajo son inglés y neerlandés. El alemán lo tengo en un B1 sólido, suficiente para una conversación de trabajo pero todavía no independiente. El español está en A2 y va mejorando: me sirve para el barrio, todavía no para llevar una design review. La web está publicada en inglés, neerlandés y español.",
       },
     ],

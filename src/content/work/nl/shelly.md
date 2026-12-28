@@ -5,7 +5,7 @@ tagline: "Wellness-app voor mensen die wellness-apps haten"
 summary: "Gezonde routines opbouwen met flexibiliteit, niet met druk. Herschetst en in beweging gezet, 2026."
 year: "2025"
 publishDate: "2026-07-08"
-dateModified: "2026-07-30"
+dateModified: "2026-12-28"
 role: "UX/UI Designer · 4 weken teamsprint, met Anna · 2026-herschets in 3 dagen, solo"
 discipline: ["Product design", "Behavioural UX", "Branding"]
 thumb: "/thumbs/shelly.svg"
@@ -83,8 +83,7 @@ heeft, een oefening kan zonder straf gepauzeerd of overgeslagen worden,
 en voortgang telt verdiende aardbeien, geen overleefde dagen.
 Daaromheen de identiteit van de researchmuur: natuurlijke groenen,
 warme gelen, afgeronde letters. Alle zestien deelnemers voltooiden de
-kernflow in de laatste usabilityronde. In 2026 tekende ik dezelfde zes
-schermen opnieuw met de hand met stiften en zette ze in beweging.
+kernflow in de laatste usabilityronde.
 
 <p class="note">De herschets van 2026</p>
 

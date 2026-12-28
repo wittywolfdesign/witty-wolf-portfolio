@@ -1,0 +1,44 @@
+---
+import Base from "../layouts/Base.astro";
+import { t, type Locale } from "../i18n/ui";
+
+const locale = (Astro.currentLocale ?? "en") as Locale;
+const T = t(locale);
+
+/* FAQPage schema built from the same array the visible page renders below
+   (and that /contact and llms.txt read), so they can never drift apart. */
+const schemaBase = Astro.site ?? new URL("https://wittywolf.design");
+const schemaCanonical = new URL(Astro.url.pathname, schemaBase).href;
+const faqPage = {
+  "@type": "FAQPage",
+  "@id": `${schemaCanonical}#faq`,
+  inLanguage: locale,
+  mainEntity: T.contact.faq.map((item) => ({
+    "@type": "Question",
+    name: item.q,
+    acceptedAnswer: { "@type": "Answer", text: item.a },
+  })),
+};
+---
+
+<Base title={T.meta.faqTitle} description={T.meta.faqDesc} schema={[faqPage]}>
+  {/* every question a real h2, every answer a paragraph, all open: plain
+       text in the HTML, nothing to click */}
+  <section class="section">
+    <div class="wrap">
+      <h1 class="faq-title" data-reveal>{T.contact.faqHeading}</h1>
+      <div class="faq faq--open">
+        {T.contact.faq.map((item) => (
+          <div class="faq__item">
+            <h2 class="mono faq__q">{item.q}</h2>
+            <p class="faq__a">{item.a}</p>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+</Base>
+
+<style>
+  .faq-title { margin: 1rem 0 2.5rem; }
+</style>

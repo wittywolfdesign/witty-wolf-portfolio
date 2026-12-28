@@ -5,7 +5,7 @@ tagline: "Sell the difference, not the checklist"
 summary: "Redesigning FLIZpay's merchant dashboard and payment app around the cashback that sets them apart."
 year: "2026"
 publishDate: "2026-07-29"
-dateModified: "2026-08-03"
+dateModified: "2026-12-28"
 role: "Product Designer, UX/UI · 12-week engagement, with the FLIZ design and engineering team"
 discipline: ["Research", "Product design", "Design system", "QA"]
 thumb: "/thumbs/fliz.svg"
@@ -14,7 +14,7 @@ ink: "#001f3f"
 order: 1.5
 featured: true
 status: "published"
-context: "A German open-banking payment company: a consumer app that pays merchants straight from your bank, and a merchant dashboard where the cashback is set up."
+context: "A Berlin and London based open-banking payment company: a consumer app that pays merchants straight from your bank, and a merchant dashboard where the cashback is set up."
 problem: "Every payment tool competes on the same checklist. The one thing FLIZpay did that nobody else did was the thing the product talked about least."
 outcome: "Twelve weeks inside the FLIZ team across both surfaces: the merchant dashboard rebuilt around the cashback, plus product strategy, design system and QA."
 metrics:
@@ -28,58 +28,28 @@ metrics:
     label: "Customers served, across 500+ partner businesses"
 ---
 
-FLIZpay is a German open-banking payment company. The consumer app is the payment
-system itself: you pay a shop straight from your bank, and FLIZ pays you a
-percentage back as cashback afterwards. Merchants offer that cashback to pull
-payments onto FLIZ, and a separate merchant dashboard is where they set it up and
-watch it work. I spent twelve weeks inside the FLIZ team, working closely under
-the design lead and in daily collaboration with the developers, across both
-surfaces, two products with very different jobs. The pace was set by constant
-releases. The largest of them was the overhaul of the merchant dashboard, and
-along the way I took on product strategy, the design system and QA.
+FLIZpay is a Berlin and London based payment company. You pay a shop straight from your bank account and FLIZ pays you a percentage back. Shops set that cashback themselves, in a separate merchant dashboard. I spent twelve weeks in the FLIZ team, under the design lead and next to the developers every day, working on both the app and the dashboard.
 
-<p class="note">01 · The differentiator</p>
+<p class="note">01 · The difference</p>
 
-## The differentiator that was hiding
+## What FLIZpay does that nobody else does
 
-Every payment tool competes on the same checklist: invoicing, reporting,
-permissions, roles. Useful, expected, and never the reason anyone switches. I
-spent the early weeks pulling that field apart feature by feature: first my own
-close look at the nearest rivals, then AI filling the comparison matrix against
-parameters I had fixed, which showed me the ones I had missed, then a last pass
-where I walked the competitors' apps and sites myself, because an unverified
-matrix is an opinion. The pattern was the same everywhere. The checklist was
-table stakes. It was never the battleground.
+Every payment tool has invoicing, reporting, permissions and roles. Useful, expected and never the reason anyone switches. I compared the competitors feature by feature: first by hand, then with AI filling a matrix on parameters I had set, then by walking through their apps myself, because an unverified matrix is an opinion.
 
-> The one thing FLIZpay did that nobody else did was the thing the product talked
-> about least.
+> The one thing FLIZpay did that nobody else did was the thing the product talked about least.
 
-The edge is the cashback: FLIZ pays customers back for paying by open banking, and
-merchants set the rate to bring shoppers in. That mechanic was buried, one value
-story lost among a dozen parity features. So the brief rewrote itself: stop
-matching the checklist, and put the difference where it cannot be missed.
+The cashback sat buried among a dozen features everyone has. So the job changed: stop matching the checklist and put the difference where nobody can miss it.
 
 <div class="fz-cards" data-fz-in>
   <figure class="fz-card"><img src="/work/fliz/fliz-card-discount-system.png" alt="FLIZpay marketing card: the discount system, attracting first-time buyers with a welcome discount and keeping them with a recurring rate" loading="lazy" /><figcaption>Discount system</figcaption></figure>
   <figure class="fz-card"><img src="/work/fliz/fliz-card-self-service.png" alt="FLIZpay marketing card: self-service setup, configuring discounts and accepting payments without onboarding calls" loading="lazy" /><figcaption>Self service</figcaption></figure>
 </div>
 
-<p class="note">02 · The overhaul</p>
+<p class="note">02 · The dashboard</p>
 
-## The company account, rebuilt around the cashback
+## The FLIZpay merchant dashboard, rebuilt around the cashback
 
-A FLIZ merchant should not log in to *look* at their account. They should log in to
-*run* it. The dashboard has one job, and it is not taking payments, the app does
-that. It is where a merchant sets their cashback rate, watches it perform and
-keeps the shop connected. So we rebuilt the FLIZ Company
-Account around that one job: the cashback, its performance and its setup all one glance away. I owned
-much of the early work, the research, the structure and the MVP that proved the
-direction, always under the design lead's guidance and with engineering at the
-table. (The interface labels the rate a *discount*; the customer receives it as
-cashback.)
-
-It started as the **MVP for the overhaul**: the redesign pared back to its
-structure, enough to prove the direction before the high-fidelity pass.
+Merchants do not take payments in the dashboard, the app does that. They come to set their cashback, see whether it works and keep the shop connected. We rebuilt the dashboard around that one job. I did much of the early work: the research, the structure and a stripped-down first version that proved the direction before anyone polished a pixel.
 
 <figure class="fig fig--bare fz-shot fz-shot--wire" data-fz-parallax>
   <span class="fz-browser">
@@ -89,10 +59,6 @@ structure, enough to prove the direction before the high-fidelity pass.
   <figcaption>The MVP for the overhaul: the dashboard structure, before the high-fidelity pass.</figcaption>
 </figure>
 
-The real areas do the work: a KPI strip, a filterable transactions table, discount
-performance, an installation guide, and a live platform-status line, the whole
-account readable and runnable from one screen.
-
 <figure class="fig fig--bare fz-shot" data-fz-parallax>
   <span class="fz-browser">
     <span class="fz-browser__bar" aria-hidden="true"><i></i><i></i><i></i><b>FLIZ Company Account · Dashboard</b></span>
@@ -101,13 +67,11 @@ account readable and runnable from one screen.
   <figcaption>The dashboard in high fidelity: KPIs, transactions, discount setup and performance, one screen you act from.</figcaption>
 </figure>
 
-<p class="note">The KPI moment</p>
+Three decisions carry it:
 
-## A number, before anything else
-
-The first thing the FLIZ dashboard shows is not a menu. It is four numbers. That was
-the design decision: a single, honest value should greet the merchant before they
-do anything, so the account answers *how are we doing?* on sight.
+- **Four numbers first.** Revenue, transactions, the active discount and new customers. "How are we doing?" is answered before the merchant clicks anything.
+- **One status system.** Green is settled, amber is waiting, red has failed, grey was stopped. The same everywhere, so nobody has to guess whether a payment happened.
+- **The discount gets its own place.** The one thing that makes FLIZ different lived in a row inside settings. I proposed moving it out, and it moved. A merchant sets a first-purchase rate and a standard rate, checks the live preview and publishes.
 
 <div class="fz-kpi-pin" data-fz-kpi>
   <p class="fz-kpi-note">The sample values shown are the placeholder figures from the design file, not business results.</p>
@@ -135,15 +99,6 @@ do anything, so the account answers *how are we doing?* on sight.
   </dl>
 </div>
 
-<p class="note">03 · Status</p>
-
-## Status you can trust at a glance
-
-A FLIZ payment either happened or it did not, and a merchant should never have to guess
-which. The transactions table runs on one status system with a fixed colour
-mapping, so a state means the same thing every time you see it: green settled,
-amber waiting, red failed, grey stopped.
-
 <dl class="fz-status" data-fz-in>
   <div class="fz-status__card">
     <dt class="fz-pill fz-pill--done">Completed</dt>
@@ -163,18 +118,6 @@ amber waiting, red failed, grey stopped.
   </div>
 </dl>
 
-<p class="note">04 · Discount setup</p>
-
-## Discount, promoted to a first-class area
-
-The mechanic that makes FLIZ different used to live where nobody looks: a row
-inside settings. I proposed pulling it out into its own space on the
-dashboard, and that is where it went. A
-merchant sets two rates, a **first-purchase** cashback to pull new customers in
-and a **standard** rate for everyone after, sees the effect in a live preview, and
-publishes. What the company is best at is now the easiest thing to do in the
-dashboard.
-
 <figure class="fig fig--bare fz-shot" data-fz-parallax>
   <span class="fz-browser">
     <span class="fz-browser__bar" aria-hidden="true"><i></i><i></i><i></i><b>Set discount</b></span>
@@ -183,15 +126,9 @@ dashboard.
   <figcaption>Discount setup as its own area: first-purchase versus standard, with a live preview before publish.</figcaption>
 </figure>
 
-<p class="note">05 · Merchant guide</p>
+The interface calls the rate a discount. The customer receives it as cashback.
 
-## A merchant guide worth reading
-
-Onboarding a shop onto FLIZ was a heavy, skippable tutorial. Working from the design
-lead's direction, I redesigned it as a well-made, low-tech static guide, the kind
-of documentation you actually read, with Stripe's docs as the visual reference:
-calm, sequential, no video to sit through. It was drawn as wireframes first and only then raised to high fidelity,
-so the structure was right before the polish went on.
+Onboarding changed too. A heavy tutorial that people skipped became a calm, step-by-step guide, with Stripe's documentation as the reference. Wireframes first, polish second.
 
 <figure class="fig fig--bare fz-shot fz-shot--tall" data-fz-parallax>
   <span class="fz-browser">
@@ -201,29 +138,13 @@ so the structure was right before the polish went on.
   <figcaption>The installation guide: static, sequential documentation over a tutorial nobody finished.</figcaption>
 </figure>
 
-<p class="note">06 · The consumer app</p>
+<p class="note">03 · The app</p>
 
-## The consumer app: making saved offers findable
+## The FLIZpay app: saved offers nobody could find
 
-The app is FLIZpay's payment system: it is how people actually pay, straight from
-their bank. The cashback offers ride on top of it, and that layer was buried. The
-catalogue, saved offers and filters all sat two or three taps deep, with no way in
-from the homepage, so the best reason to open the app was the hardest thing to
-reach. The claim needed proof, so I built the app's full user flow in FigJam and
-turned it into a ticket: the most important function sat too deep to find.
-The CEO, the CTO and the design lead all confirmed it, and bringing it to
-the foreground became the work: on the homescreen, and prominent in a menu.
+In the app, the catalogue, saved offers and filters sat two or three taps deep, with no way in from the home screen. The best reason to open the app was the hardest thing to reach. I mapped the full user flow in FigJam to prove it and turned it into a ticket. The CEO, the CTO and the design lead confirmed it, and bringing offers to the front became the work.
 
-My first proposal was a hub button. I killed my own concept for a bottom
-nav (**Balance · Catalogue · QR · Send**), with the boring functions,
-settings and profile, tucked behind a profile button up top. Around it:
-homepage entry points that put offers on the first screen (category chips,
-a saved-offers tile, a deal-of-the-week card), a catalogue hub, and a
-post-purchase *keep browsing?* return flow so a completed payment leads
-somewhere instead of ending. The direction was independently validated by
-the lead engineer, and later evolved toward a glass-effect iteration. The
-sharpest cut was not mine: the product manager and the CEO scrapped the
-app's send and receive functions entirely.
+My first proposal was a hub button. I dropped it for a bottom navigation, with settings and profile behind a profile button at the top. Offers moved to the first screen: category chips, a saved-offers tile and a deal of the week. The lead engineer arrived at the same direction on his own. The sharpest cut was not mine: the product manager and the CEO removed sending and receiving money from the app altogether.
 
 <div class="fz-gallery" data-fz-gallery>
   <div class="fz-gallery__track" data-fz-track>
@@ -237,57 +158,26 @@ app's send and receive functions entirely.
   <p class="fz-gallery__hint" aria-hidden="true">Scroll →</p>
 </div>
 
-<p class="note">07 · Small decisions</p>
+Small signals mattered as well. Saving an offer was a paperclip, which says "attach", so it became a heart. The deal of the week got a flame, because it expires.
 
-## Small decisions, real friction
+<p class="note">04 · The file</p>
 
-The FLIZ app's big structure only works if its small signals are honest. Saving an offer was
-marked with a paperclip, which reads as *attach*, not *keep*, so it became a
-heart. That freed up the urgency signal the paperclip had been muddying, and the
-deal of the week took a flame to say *this expires*.
+## Cleaning the FLIZpay Figma file
 
-<p class="note">Under the hood</p>
+Before I could design anything new, the file needed tidying. Around 1,150 layers renamed to sentence case, around 50 English and German strings fixed, and two written guides, one on variables and one on localisation, so the next designer does not have to guess.
 
-## Under the hood
-
-Under FLIZpay's visible work sat the unglamorous kind, and it is where my division of
-labour with AI was sharpest. Roughly **1,150 layers** renamed to sentence case
-and around **50 localisation strings** fixed across EN/DE, with a pass over
-capitalisation throughout: AI did the bulk on a precise brief and proposed the
-language variants, I chose between them and checked the result layer by layer,
-so the design system read as one voice instead of five. And so it would stay
-that way without me, I wrote the guides to go with it: how to work with the
-variables, how to handle localisation. Documentation that makes the next
-designer faster with nobody in the room. The same split carried
-the brand work. The identity had just taken a new direction under the design
-lead, and I worked with her to push it through everywhere, iconography included,
-Gemini generating, me curating. I did hands-on QA on TestFlight and ran Clarity tests end to end: the
-research, the interpretation, the reporting. And I filed **five-plus post-release UX tasks
-unprompted**, each framed not as a bug but as a retention or activation problem
-worth fixing.
+The identity had just taken a new direction under the design lead, and I helped push it through the product, icons included. I also tested builds on TestFlight, ran the Clarity tests and filed more than five UX issues after release without being asked, each written up as a retention or activation problem.
 
 <p class="note">Use of AI</p>
 
-## Use of AI
+## Use of AI at FLIZpay
 
-AI ran through almost every part of the FLIZpay engagement, from research to QA. The
-clearest examples: it filled the competitive matrix on parameters I fixed,
-and I verified every conclusion in the rivals' own apps. It did the bulk
-of the 1,150-layer rename and the localisation fixes on precise briefs,
-and I chose between its variants and checked the result layer by layer.
-Gemini generated iconography for the brand's new direction, and the design
-lead and I directed and curated. Nothing AI produced shipped unreviewed.
+AI filled the competitor matrix, did the bulk of the layer renaming and drafted the localisation variants. Gemini generated icons for the new brand direction. I wrote the briefs, chose between the results and checked them one by one. Nothing AI produced shipped unreviewed.
 
 <p class="note">What it taught me</p>
 
-## What it taught me
+## What FLIZpay taught me
 
-- **Sell the difference, not the checklist.** Nobody switches because you have
-  the same features as everyone else. The design job was to move the one true
-  differentiator from the footnotes to the headline.
-- **For an already-onboarded audience, show value, don't repeat the pitch.** A
-  merchant who has signed up does not need convincing again; they need the payoff
-  made easy to reach and easy to read.
-- **Promote the core mechanic into its own place.** The thing a product is best at
-  should never live in a settings row. Give it a surface, and the whole product
-  points at what makes it different.
+- Nobody switches for the features everyone has. The job was moving the one real difference from the footnote to the headline.
+- A merchant who has signed up does not need the pitch again. They need the payoff within reach.
+- What a product is best at should never live in a settings row.

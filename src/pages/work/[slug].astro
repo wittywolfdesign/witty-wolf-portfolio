@@ -32,6 +32,12 @@ const cleanSlug = entry.slug.split("/").pop();
    bare 4-digit year from strings like "Since 2025" so <time datetime> stays
    a valid year while the human copy ("Since 2025") is untouched */
 const yearIso = d.year.match(/\d{4}/)?.[0] ?? d.year;
+/* visible publish and last-modified dates, written out per locale; the
+   front matter dates are plain days, so they are formatted in UTC */
+const fmtDate = (iso: string) =>
+  new Intl.DateTimeFormat({ en: "en-GB", nl: "nl-NL", es: "es-ES" }[locale], {
+    day: "numeric", month: "long", year: "numeric", timeZone: "UTC",
+  }).format(new Date(`${iso}T00:00:00Z`));
 const nextSlug = next.slug.split("/").pop();
 /* FLIZ is the one case that opts into the Emote-style scroll layer (Lenis +
    GSAP): a pinned KPI moment, scrubbed horizontal gallery, heading wipes and
@@ -211,6 +217,8 @@ const article = {
           {d.duration && <div><dt>{T.caseUi.duration}</dt><dd>{d.duration}</dd></div>}
           {d.projectStatus && <div><dt>{T.caseUi.status}</dt><dd>{d.projectStatus}</dd></div>}
           {d.audience && <div><dt>{T.caseUi.audience}</dt><dd>{d.audience}</dd></div>}
+          <div><dt>{T.caseUi.published}</dt><dd><time datetime={d.publishDate}>{fmtDate(d.publishDate)}</time></dd></div>
+          {d.dateModified !== d.publishDate && <div><dt>{T.caseUi.updated}</dt><dd><time datetime={d.dateModified}>{fmtDate(d.dateModified)}</time></dd></div>}
         </dl>
 
         {/* live-site CTA, URL read from frontmatter (single source, see liveUrl) */}

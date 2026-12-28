@@ -8,7 +8,7 @@ tagline: "La web que estás leyendo es el caso de estudio"
 summary: "El propio portfolio: una plantilla de Framer jubilada a favor de una web Astro construida con IA, dirigida por mí. La misma alma en los textos, un envase nuevo, cada decisión mía."
 year: "2026"
 publishDate: "2026-07-10"
-dateModified: "2026-07-30"
+dateModified: "2026-12-28"
 role: "Product designer & developer"
 discipline: ["Dirección de arte", "Front-end", "Design system"]
 thumb: "/thumbs/witty-wolf.svg"
@@ -29,20 +29,13 @@ metrics:
     label: "Color de acento, gastado con cuidado"
 ---
 
-El portfolio antiguo vivía en una plantilla de Framer. Cumplía como cumple
-un piso de alquiler: todo funciona, nada es tuyo. Los textos merecían
-conservarse; la plataforma era una factura mensual.
+El portfolio antiguo vivía en una plantilla de Framer. Cumplía como cumple un piso de alquiler: todo funciona, nada es tuyo de verdad. Puedes pintar y mover los muebles, pero las paredes se quedan donde las puso el casero. Los textos merecían conservarse; la plataforma era una factura mensual.
 
-<p class="note">El problema del envase</p>
+<p class="note">01 · El problema del envase</p>
 
-## El envase de otro
+## Por qué la web de Witty Wolf dejó Framer
 
-La web de Witty Wolf empezó como una plantilla llena de stock. Mi propio atardecer de los
-Houthavens estaba en el hero, pero la página de trabajo abría con un render
-3D de una fototeca y el contacto se escondía tras un skyline de ciudad que
-podría haber vendido cualquier cosa. Debajo había un logotipo en una
-tipografía display redondeada que ya ha sido retirada de la marca por
-completo.
+Empezó como una plantilla llena de imágenes de stock. Mi propia puesta de sol en Houthavens estaba en el hero, pero la página de trabajo abría con un render 3D de un banco de imágenes y contacto se escondía tras un skyline que podría haber vendido cualquier cosa. Primero la rediseñé dentro de Framer: imágenes propias, una declaración en el hero, un tema claro y otro oscuro de verdad.
 
 <figure class="fig fig--paper fig--duo">
   <span class="fig__tile"><img src="/work/witty-wolf-site/framer-landing.png" alt="La landing de Framer de 2025: la foto de atardecer con veleros que Marco hizo en los Houthavens de Ámsterdam, con Witty Wolf Design en la antigua tipografía display redondeada" loading="lazy" /></span>
@@ -50,19 +43,13 @@ completo.
   <figcaption>Donde empezó: mi propio atardecer en el hero, átomos de stock presentando los casos.</figcaption>
 </figure>
 
-Así que lo rediseñé dentro de Framer: imágenes propias en lugar del stock,
-la display redondeada fuera, un statement en el hero y un tema claro y uno
-oscuro como es debido.
-
 <figure class="fig fig--paper fig--duo">
   <span class="fig__tile"><img src="/work/witty-wolf-site/framer-final-light.png" alt="El último diseño en Framer en tema claro: la marca del lobo en línea y el hero que dice I don't care about your product, I care about the people trying to use it" loading="lazy" /></span>
   <span class="fig__tile"><img src="/work/witty-wolf-site/framer-final-dark.png" alt="El mismo último diseño en Framer en tema oscuro: el mismo hero sobre casi negro, la segunda línea en ámbar" loading="lazy" /></span>
   <figcaption>La última versión en Framer, ambos temas: sin stock en ninguna parte.</figcaption>
 </figure>
 
-El pensamiento de marca era real y merecía conservarse: el ingenio como
-principio de trabajo, lenguaje llano, personalidad al servicio de la
-claridad. Lo que no podía conseguir en Framer era la propiedad.
+La idea detrás de la marca sobrevivió: el ingenio como principio de trabajo, lenguaje claro, personalidad al servicio de la claridad. Lo que Framer no podía darme era la propiedad.
 
 <figure class="fig fig--mid fig--pin">
   <img src="/work/witty-wolf-site/framer-brand-sheet.png" alt="La antigua hoja de marca: visión de marca, tono de voz y principios de imagen de Witty Wolf Design" loading="lazy" />
@@ -74,62 +61,29 @@ claridad. Lo que no podía conseguir en Framer era la propiedad.
   <figcaption>Mi web en el editor de otro, un botón de upgrade donde debería haber un commit.</figcaption>
 </figure>
 
-<p class="note">La mudanza</p>
+<p class="note">02 · La mudanza</p>
 
 ## La misma alma, un envase nuevo
 
-La decisión fue jubilar la plantilla de Framer y construir una web Astro estática,
-la IA escribiendo el código, yo dirigiendo: conservar la voz de los
-textos, sustituir todo lo que la sostenía. La dirección de arte se volvió
-field notes: papel cálido, tinta,
-una cuadrícula tenue, línea fina y un solo acento ámbar, gastado con
-cuidado. Dos tipografías, ambas self-hosted: Geist Mono como voz para
-títulos, navegación, etiquetas y números, Work Sans solo para lectura
-larga. La antigua display redondeada se jubiló en todas partes, también en
-la propia marca.
-
-La build corrió de la misma manera: la IA escribió el código, yo dirigí.
-Cada componente con su encargo, revisado y devuelto hasta que se
-comportaba, y cada decisión que describe este caso, de la errata de la
-máquina de escribir al susto del lobo, fue mía.
+Así que jubilé la plantilla y construí una web estática en Astro. Algunas partes las dibujé primero en Figma, exactamente como las quería. Después la IA escribió el código y yo lo dirigí: cada componente con su briefing, revisado y devuelto hasta que se comportó. El estilo pasó a ser field notes: papel cálido, tinta, una retícula tenue, líneas finas y un solo acento ámbar, usado con cuidado. Dos tipografías, ambas autoalojadas: Geist Mono para títulos, navegación y cifras, Work Sans para la lectura larga.
 
 <figure class="fig fig--paper">
   <img src="/work/witty-wolf-site/astro-home-light.png" alt="La nueva home en Astro con el tema claro: hero de máquina de escribir con la palabra tachada, el lobo de línea dibujado sobre papel cálido" loading="lazy" />
   <figcaption>Después de la mudanza: papel, tinta, la voz mono y el lobo dibujado a trazos.</figcaption>
 </figure>
 
-<p class="note">01 · El oficio</p>
+<p class="note">03 · El oficio</p>
 
-## Detalles que se ganan el sitio
+## Detalles de esta web que se ganan el sitio
 
-El hero de esta web se escribe solo, comete un error a propósito, lo tacha y sigue:
-pantallas se convierte en personas. El lobo de al lado es el logo real
-dibujado como línea pura que se esboza a sí misma, sin rellenos salvo la
-lengua ámbar. Un rastro ámbar se dibuja página abajo mientras haces
-scroll, un reloj vivo marca la hora de Madrid en la línea de metadatos y
-el footer contesta en modo terminal. El modo oscuro llega sin destello del
-tema equivocado, respeta la preferencia del sistema, y cambiarlo reproduce
-una secuencia corta: el lobo se inclina, tiembla, enciende un ojo ámbar,
-la lámpara parpadea y el tema cambia. Toda animación se desactiva cuando
-reduced motion está activo.
+El hero se escribe solo, comete un error a propósito, lo tacha y sigue. El lobo de al lado es el logo real en dibujo de línea que se traza a sí mismo, sin rellenos salvo la lengua ámbar. Un rastro ámbar se dibuja página abajo al hacer scroll, un reloj marca la hora de Madrid y el footer responde como una terminal. Cambia a modo oscuro y el lobo se inclina, tiembla y enciende un ojo ámbar antes de que la lámpara parpadee. Con el movimiento reducido activado, todo se queda quieto.
 
 <figure class="fig fig--paper">
   <img src="/work/witty-wolf-site/astro-home-dark.png" alt="La nueva home en Astro con el tema oscuro: el mismo hero con la línea del lobo en tono papel sobre casi negro" loading="lazy" />
   <figcaption>El modo oscuro está dibujado como tema propio: la línea del lobo pasa a tono papel.</figcaption>
 </figure>
 
-<p class="note">02 · El sistema</p>
-
-## Una sola fuente de verdad
-
-Las páginas de caso de esta web corren sobre un sistema pequeño. Las etiquetas de
-margen de esta página son la única fuente de verdad del índice de
-secciones: el raíl con scroll-spy en escritorio, la píldora flotante en
-móvil y los enlaces ancla que siguen funcionando sin JavaScript, sellados
-en la build por un plugin de rehype. Las figuras comparten un solo
-tratamiento field-notes, cinta y chinchetas solo para imágenes, nunca para
-el texto. Cada caso abre bajo un sello de goma con la marca de su cliente,
-estampado cuando el título termina de escribirse.
+Debajo del espectáculo hay un sistema pequeño. Las etiquetas del margen de cada caso generan el índice de secciones, en escritorio, en móvil y con JavaScript desactivado. La cinta y las chinchetas son solo para las imágenes, nunca para el texto.
 
 <figure class="fig fig--paper">
   <img src="/work/witty-wolf-site/astro-case-index.png" alt="Una doble página de caso en la nueva web: el raíl del índice a la izquierda, una etiqueta de margen y un título, y debajo una captura del producto vivo" loading="lazy" />
@@ -140,40 +94,16 @@ estampado cuando el título termina de escribirse.
 
 ## Soy mi peor cliente
 
-Publicar para ti mismo significa responder ante tu propio yo crítico, y el
-mío es el cliente más difícil que tengo: no hay briefing tras el que
-esconderse ni nadie más a quien culpar. Un escaparate también te frena,
-porque el diseño tiene que apartarse del camino del trabajo que enseña.
-
-La web de Framer llevó casi cuatro meses. La mayor parte fue decidir, no
-construir: qué enseñar, qué cortar, qué imágenes merecían un sitio, dónde
-estaba el equilibrio. Esta reconstrucción fue más rápida porque esas
-decisiones ya estaban tomadas. Lo que quedaba era cortar, tanto lo que
-sobraba como algunas cosas a las que aún tenía cariño.
-
-La crítica de un cliente o de un jefe la encajo mejor que la mía. Soy
-implacable cuando juzgo mi propio trabajo, y de ahí sale el acabado de
-esta web.
+Publicar para uno mismo significa responder ante tu propio yo crítico, y el mío es el cliente más difícil que tengo: no hay briefing tras el que esconderse ni nadie más a quien culpar. La web en Framer llevó casi cuatro meses, la mayor parte decidiendo y no construyendo: qué enseñar, qué cortar, qué imágenes merecían un sitio. La reconstrucción llevó días, porque esas decisiones ya estaban tomadas. Lo que quedaba era cortar, incluidas algunas cosas a las que todavía tenía cariño.
 
 <p class="note">Uso de IA</p>
 
-## Uso de IA
+## Uso de IA en esta web
 
-El código lo escribió la IA de principio a fin, conmigo dirigiendo cada
-paso; esa historia está arriba. Las palabras son la excepción: cada texto
-de esta web está escrito a mano, ahí se van la mayoría de las horas, y así
-lo quiero. La marca vive en un archivo de skill que le enseña a la IA el
-estilo de la casa una sola vez, tono, tipografía, las reglas del lobo,
-para que ninguna sesión empiece de cero. La reconstrucción llevó días en
-lugar de meses, porque el pensamiento ya estaba hecho y el código era la
-parte rápida.
+El código está escrito por IA de principio a fin, bajo mi dirección. Las palabras son mías. Los textos vinieron conmigo desde la web en Framer, donde los escribí. Claude los repasó con ojo crítico, como lo haría un editor. Yo seguí siendo el editor jefe, y lo sigo siendo.
 
 <p class="note">Siendo honestos</p>
 
 ## La prueba más honesta que existe
 
-Un portfolio no tiene cifras de conversión que merezcan citarse, así que
-no pienso inventarlas. El resultado es propiedad: cada línea de esta web
-es mía y un cambio lleva minutos, no un ticket de soporte. Urbiqo me
-enseñó que construir tu propio diseño es la prueba de usabilidad más
-honesta que existe. Esta vez el cliente era yo, y yo me fijo en todo.
+El resultado es la propiedad: cada línea de esta web es mía para cambiarla, y un cambio lleva minutos, no un hilo de soporte. Urbiqo me enseñó que construir tu propio diseño es la prueba de usabilidad más honesta que existe. Esta vez el cliente era yo, y a mí no se me escapa nada.

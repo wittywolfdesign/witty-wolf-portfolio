@@ -4,6 +4,7 @@ import XmasTree from "./XmasTree.astro";
 import XmasKings from "./XmasKings.astro";
 const T = t((Astro.currentLocale ?? "en") as Locale);
 const year = new Date().getFullYear();
+const prefix = Astro.currentLocale && Astro.currentLocale !== "en" ? `/${Astro.currentLocale}` : "";
 ---
 
 {/* Terminal-style status footer: mono directory, live time, one wink */}
@@ -37,6 +38,7 @@ const year = new Date().getFullYear();
       <XmasKings />
       <span>&copy; {year} Witty Wolf Design</span>
       <span>Designed &amp; built in Madrid. Pencils kept close.</span>
+      <a class="foot__link" href={`${prefix}/faq/`}>{T.footer.faq}</a>
       {/* reopens the consent banner so a visitor can change their mind */}
       <button class="foot__cookies" type="button" data-consent-reopen>{T.footer.cookies}</button>
     </div>
