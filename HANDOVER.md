@@ -167,6 +167,10 @@ from GitHub Desktop; local sessions have no push credentials.
   footer. Home title and description keyword-shaped in EN and NL. Schema:
   Google Business Profile in the studio's sameAs, six offers pointing at the
   services page of the locale.
+- 30 December 2026: home lead and answer block and the services intro now say
+  that AI writes most of the code under Marco's direction, in line with the
+  FAQ and the Witty Wolf case (EN, NL and ES). New AI row on /services just
+  before the price (`services.ai` in `ui.ts`). Not committed, not pushed.
 
 ## Open items, as last recorded in the log
 Not all of these were re-checked on 8 December 2026; see the log section

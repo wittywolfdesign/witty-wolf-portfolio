@@ -73,7 +73,7 @@ const en = {
   },
   services: {
     heading: "Product design and build, freelance from Madrid",
-    intro: "I am Marco Ramos Steinfort, a freelance product designer (UX/UI) based in Madrid. I design digital products and websites and build the front end myself, so what you see designed is what ships. I work with companies, startups and autónomos, in Madrid or remote, in English and Dutch.",
+    intro: "I am Marco Ramos Steinfort, a freelance product designer (UX/UI) based in Madrid. I design digital products and websites and direct AI to build the front end, so what I design is what ships. I work with companies, startups and autónomos, in Madrid or remote, in English and Dutch.",
     items: [
       { h: "UX research", p: "Getting to know the people who will use your product before I touch a screen. Interviews, competitor comparison and testing what already exists." },
       { h: "UX/UI design", p: "Flows, wireframes and interfaces in Figma, for web apps, dashboards and mobile apps. Clear enough that nobody needs a manual." },
@@ -82,6 +82,17 @@ const en = {
       { h: "Brand identity", p: "A logo, colours, type and tone of voice, when a product needs a face to go with it." },
       { h: "What it costs", p: "A day rate or a fixed price per project, whichever suits the job. Send me a short description and you get an honest estimate back." },
     ],
+    /* how AI is used, shown as one row before the price */
+    ai: {
+      h: "AI does the legwork. I answer for the result.",
+      p: "You see your product working in a browser early, while changing it is still easy.",
+      steps: [
+        { h: "Ask", p: "I decide which questions are worth asking. AI transcribes, sorts and compares." },
+        { h: "Build", p: "I design it. AI writes most of the code and I send it back until it matches." },
+        { h: "Check", p: "I go through the result myself. Nothing ships unreviewed." },
+      ],
+      example: "At FLIZpay, AI filled a competitor matrix on parameters I had set. Then I walked through the apps myself, because an unverified matrix is an opinion. It showed that the one thing nobody else did, the cashback, was what the product talked about least. We rebuilt the dashboard around it.",
+    },
     cta: "Tell me about your project",
     faqLink: "Common questions",
   },
@@ -103,9 +114,9 @@ const en = {
     /* optional plain-text line straight under the hero H1 (who, what,
        where); rendered only when non-empty */
     intro: "",
-    lead: "I design products and build them in code, so no detail depends on someone else's interpretation.",
+    lead: "I design digital products and see them through to working code, so what I design is what ships.",
     answerBlock:
-      "I'm Marco Ramos Steinfort, a product designer in Madrid who also writes the front-end code, so what you see designed is what ships. Recent work: Urbiqo, a rental marketplace I co-founded and built, and FLIZpay's merchant payments dashboard. New products start with research. Live ones start with an honest look at what's already there.",
+      "I'm Marco Ramos Steinfort, a product designer in Madrid. AI writes most of the code. I brief it, review it and send it back until it matches the design. Recent work: FLIZpay's merchant dashboard and Urbiqo, a rental platform I co-founded. New products start with research. Live ones start with an honest look at what's already there.",
     selectedWork: "Selected work",
     projects: "projects",
     approachNote: "The short version",
@@ -324,7 +335,7 @@ const nl: typeof en = {
   },
   services: {
     heading: "Productontwerp en bouw, freelance vanuit Madrid",
-    intro: "Ik ben Marco Ramos Steinfort, freelance productontwerper (UX/UI) in Madrid. Ik ontwerp digitale producten en websites en bouw de front-end zelf, dus wat je ontworpen ziet, is wat er live gaat. Ik werk met bedrijven, startups en autónomos, in Madrid of op afstand, in het Nederlands en Engels.",
+    intro: "Ik ben Marco Ramos Steinfort, freelance productontwerper (UX/UI) in Madrid. Ik ontwerp digitale producten en websites en laat AI onder mijn regie de front-end bouwen. Wat ik ontwerp, is wat er live komt. Ik werk met bedrijven, startups en autónomos, in Madrid of op afstand, in het Nederlands en Engels.",
     items: [
       { h: "UX-onderzoek", p: "De mensen leren kennen die je product gaan gebruiken, voordat ik een scherm aanraak. Interviews, concurrenten vergelijken en testen wat er al is." },
       { h: "UX/UI-design", p: "Flows, wireframes en interfaces in Figma, voor webapps, dashboards en mobiele apps. Zo helder dat niemand een handleiding nodig heeft." },
@@ -333,6 +344,17 @@ const nl: typeof en = {
       { h: "Huisstijl", p: "Een logo, kleuren, typografie en tone of voice, als een product er een gezicht bij nodig heeft." },
       { h: "Wat het kost", p: "Een dagtarief of een vaste prijs per project, wat het beste bij de klus past. Stuur me een korte omschrijving en je krijgt een eerlijke schatting terug." },
     ],
+    /* how AI is used, shown as one row before the price */
+    ai: {
+      h: "AI doet het voorwerk. Ik sta voor het resultaat.",
+      p: "Je ziet je product al vroeg werken in een browser, als aanpassen nog makkelijk is.",
+      steps: [
+        { h: "Vragen", p: "Ik bepaal welke vragen de moeite waard zijn. AI schrijft uit, sorteert en vergelijkt." },
+        { h: "Bouwen", p: "Ik maak het ontwerp. AI schrijft het grootste deel van de code en ik stuur het terug tot het klopt." },
+        { h: "Controleren", p: "Ik loop het resultaat zelf na. Er gaat niets live dat ik niet heb bekeken." },
+      ],
+      example: "Bij FLIZpay vulde AI een concurrentiematrix in op punten die ik had bepaald. Daarna liep ik zelf door de apps, want een matrix die niemand heeft gecontroleerd is een mening. Wat niemand anders deed, was de cashback, en daar vertelde het product het minst over. We hebben het dashboard eromheen herbouwd.",
+    },
     cta: "Vertel me over je project",
     faqLink: "Veelgestelde vragen",
   },
@@ -352,9 +374,9 @@ const nl: typeof en = {
       { text: " designer het niet begrepen." },
     ] as Seg[],
     intro: "",
-    lead: "Ik ontwerp producten en bouw ze in code, zodat geen detail afhangt van andermans interpretatie.",
+    lead: "Ik ontwerp digitale producten en breng ze tot werkende code. Wat ik ontwerp, is wat er live komt.",
     answerBlock:
-      "Ik ben Marco Ramos Steinfort, product designer in Madrid, en ik schrijf ook de front-end code, dus wat je ziet ontworpen is ook wat er gebouwd wordt. Recent werk: Urbiqo, een verhuurplatform dat ik als co-founder heb opgezet en gebouwd, en het merchant-dashboard van FLIZpay. Nieuwe producten beginnen met research. Bestaande producten beginnen met een eerlijke blik op wat er al is.",
+      "Ik ben Marco Ramos Steinfort, product designer in Madrid. AI schrijft het grootste deel van de code. Ik geef de opdracht, controleer het resultaat en stuur het terug tot het klopt met het ontwerp. Recent werk: het merchant-dashboard van FLIZpay en Urbiqo, een verhuurplatform waarvan ik medeoprichter ben. Nieuwe producten beginnen met research. Bestaande producten beginnen met een eerlijke blik op wat er al is.",
     selectedWork: "Geselecteerd werk",
     projects: "projecten",
     approachNote: "De korte versie",
@@ -569,7 +591,7 @@ const es: typeof en = {
   },
   services: {
     heading: "Diseño de producto y desarrollo, freelance desde Madrid",
-    intro: "Soy Marco Ramos Steinfort, diseñador de producto (UX/UI) freelance en Madrid. Diseño productos digitales y webs y construyo yo mismo el front-end, así que lo que ves diseñado es lo que se publica. Trabajo con empresas, startups y autónomos, en Madrid o en remoto, en inglés y neerlandés.",
+    intro: "Soy Marco Ramos Steinfort, diseñador de producto (UX/UI) freelance en Madrid. Diseño productos digitales y webs y dirijo la IA que construye el front-end, así que lo que diseño es lo que se publica. Trabajo con empresas, startups y autónomos, en Madrid o en remoto, en inglés y neerlandés.",
     items: [
       { h: "Investigación UX", p: "Conocer a las personas que van a usar tu producto antes de tocar una pantalla. Entrevistas, comparación de competidores y pruebas de lo que ya existe." },
       { h: "Diseño UX/UI", p: "Flujos, wireframes e interfaces en Figma, para aplicaciones web, paneles y apps móviles. Tan claro que nadie necesita un manual." },
@@ -578,6 +600,17 @@ const es: typeof en = {
       { h: "Identidad de marca", p: "Logo, colores, tipografía y tono de voz, cuando un producto necesita una cara que lo acompañe." },
       { h: "Cuánto cuesta", p: "Tarifa diaria o precio cerrado por proyecto, según lo que mejor encaje con el trabajo. Envíame una descripción breve y recibirás una estimación honesta." },
     ],
+    /* how AI is used, shown as one row before the price */
+    ai: {
+      h: "La IA hace el trabajo de fondo. Yo respondo del resultado.",
+      p: "Ves tu producto funcionando en el navegador muy pronto, cuando cambiarlo todavía es fácil.",
+      steps: [
+        { h: "Preguntar", p: "Yo decido qué preguntas merecen la pena. La IA transcribe, ordena y compara." },
+        { h: "Construir", p: "Yo lo diseño. La IA escribe la mayor parte del código y lo devuelvo hasta que coincide." },
+        { h: "Comprobar", p: "Reviso el resultado yo mismo. Nada se publica sin revisar." },
+      ],
+      example: "En FLIZpay, la IA rellenó una matriz de competidores con los parámetros que yo había fijado. Después recorrí las apps yo mismo, porque una matriz sin verificar es una opinión. Mostró que lo único que nadie más hacía, el cashback, era de lo que menos hablaba el producto. Reconstruimos el panel en torno a eso.",
+    },
     cta: "Cuéntame tu proyecto",
     faqLink: "Preguntas frecuentes",
   },
@@ -597,9 +630,9 @@ const es: typeof en = {
       { text: " diseñador quien no lo ha entendido." },
     ] as Seg[],
     intro: "Soy Marco Ramos Steinfort, diseñador de producto UX/UI freelance en Madrid.",
-    lead: "Diseño productos y los construyo en código, para que ningún detalle dependa de la interpretación de otra persona.",
+    lead: "Diseño productos digitales y los llevo hasta el código en funcionamiento, así que lo que diseño es lo que se lanza.",
     answerBlock:
-      "También escribo el código front-end, así que lo que ves diseñado es lo que se lanza. Trabajo reciente: Urbiqo, un marketplace de alquiler que cofundé y construí, y el panel de pagos para comercios de FLIZpay. Los productos nuevos empiezan con research. Los que ya están en marcha empiezan con una mirada honesta a lo que ya existe.",
+      "La IA escribe la mayor parte del código. Yo le doy las instrucciones, lo reviso y lo devuelvo hasta que coincide con el diseño. Trabajo reciente: el panel para comercios de FLIZpay y Urbiqo, una plataforma de alquiler que cofundé. Los productos nuevos empiezan con research. Los que ya están en marcha empiezan con una mirada honesta a lo que ya existe.",
     selectedWork: "Trabajo seleccionado",
     projects: "proyectos",
     approachNote: "La versión corta",

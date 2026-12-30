@@ -29,11 +29,28 @@ const prefix = locale === "en" ? "" : `/${locale}`;
   <section class="section--tight">
     <div class="wrap">
       <div class="faq faq--open">
-        {T.services.items.map((item) => (
-          <div class="faq__item">
-            <h2 class="mono faq__q">{item.h}</h2>
-            <p class="faq__a">{item.p}</p>
-          </div>
+        {T.services.items.map((item, i) => (
+          <>
+            {/* the AI row sits just before the last one, the price */}
+            {i === T.services.items.length - 1 && (
+              <div class="faq__item">
+                <h2 class="mono faq__q">{T.services.ai.h}</h2>
+                <div class="faq__a services-ai">
+                  <p>{T.services.ai.p}</p>
+                  <ol>
+                    {T.services.ai.steps.map((s) => (
+                      <li><strong>{s.h}.</strong> {s.p}</li>
+                    ))}
+                  </ol>
+                  <p>{T.services.ai.example}</p>
+                </div>
+              </div>
+            )}
+            <div class="faq__item">
+              <h2 class="mono faq__q">{item.h}</h2>
+              <p class="faq__a">{item.p}</p>
+            </div>
+          </>
         ))}
       </div>
       <div class="services-end">
@@ -53,6 +70,11 @@ const prefix = locale === "en" ? "" : `/${locale}`;
      "Productontwerp") has to fit the column */
   @media (max-width: 349px) { .services-top__title { font-size: 2rem; } }
   .services-top__intro { max-width: 62ch; margin-top: 1.25rem; }
+  .services-ai > * { margin: 0; }
+  .services-ai > * + * { margin-top: 1rem; }
+  .services-ai ol { padding-left: 1.4em; }
+  .services-ai li + li { margin-top: 0.4rem; }
+  .services-ai strong { color: var(--ink); font-weight: 600; }
   .services-end {
     display: flex; flex-wrap: wrap; align-items: center; gap: 1.25rem 2rem;
     margin-top: 2.5rem;
