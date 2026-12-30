@@ -11,7 +11,7 @@ discipline: ["Research", "Diseño de producto", "Design system", "QA"]
 thumb: "/thumbs/fliz.svg"
 accent: "#80ed99"
 ink: "#001f3f"
-order: 1.5
+order: 1
 featured: true
 status: "published"
 context: "Una empresa de pagos open-banking con sede en Berlín y Londres: una app de consumo que paga a los comercios directamente desde tu banco, y un panel de comercios donde se configura el cashback."

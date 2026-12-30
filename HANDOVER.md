@@ -177,6 +177,8 @@ from GitHub Desktop; local sessions have no push credentials.
   meetings removed. The positioning map is version 2
   (`ho-positioning-map-v2-en.webp` and `-nl.webp`); ES uses the English one.
   Going public now means `hidden: false` in all three files.
+- 30 December 2026: case order changed, FLIZpay first, then Witty Wolf
+  (`order` in the front matter, EN, NL and ES).
 
 ## Open items, as last recorded in the log
 Not all of these were re-checked on 8 December 2026; see the log section

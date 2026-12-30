@@ -19,7 +19,7 @@ accent: "#E3993D"
 ink: "#1A1714"
 # Curation decided (10 July 2026, revised): the case OPENS the set as the
 # statement; the rest follow by recency.
-order: 1
+order: 1.5
 featured: true
 status: "published"
 context: "The portfolio you are looking at, rebuilt from a Framer template into an Astro site built with AI under my direction."

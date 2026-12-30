@@ -11,7 +11,7 @@ discipline: ["Research", "Product design", "Design system", "QA"]
 thumb: "/thumbs/fliz.svg"
 accent: "#80ed99"
 ink: "#001f3f"
-order: 1.5
+order: 1
 featured: true
 status: "published"
 context: "A Berlin and London based open-banking payment company: a consumer app that pays merchants straight from your bank, and a merchant dashboard where the cashback is set up."

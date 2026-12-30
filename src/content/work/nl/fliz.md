@@ -11,7 +11,7 @@ discipline: ["Research", "Product design", "Design system", "QA"]
 thumb: "/thumbs/fliz.svg"
 accent: "#80ed99"
 ink: "#001f3f"
-order: 1.5
+order: 1
 featured: true
 status: "published"
 context: "Een open-banking betaalbedrijf gevestigd in Berlijn en Londen: een consumentenapp die rechtstreeks vanaf je bank aan winkels betaalt, en een merchant-dashboard waar de cashback wordt ingesteld."

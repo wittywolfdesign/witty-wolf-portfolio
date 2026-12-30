@@ -14,7 +14,7 @@ discipline: ["Dirección de arte", "Front-end", "Design system"]
 thumb: "/thumbs/witty-wolf.svg"
 accent: "#E3993D"
 ink: "#1A1714"
-order: 1
+order: 1.5
 featured: true
 status: "published"
 context: "El portfolio que estás mirando, reconstruido de una plantilla de Framer a una web Astro construida con IA bajo mi dirección."
