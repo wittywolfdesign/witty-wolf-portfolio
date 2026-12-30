@@ -602,11 +602,11 @@ const es: typeof en = {
     ],
     /* how AI is used, shown as one row before the price */
     ai: {
-      h: "La IA hace el trabajo de fondo. Yo respondo del resultado.",
+      h: "La IA hace el trabajo previo. Yo respondo del resultado.",
       p: "Ves tu producto funcionando en el navegador muy pronto, cuando cambiarlo todavía es fácil.",
       steps: [
         { h: "Preguntar", p: "Yo decido qué preguntas merecen la pena. La IA transcribe, ordena y compara." },
-        { h: "Construir", p: "Yo lo diseño. La IA escribe la mayor parte del código y lo devuelvo hasta que coincide." },
+        { h: "Construir", p: "Yo lo diseño. La IA escribe la mayor parte del código y lo devuelvo hasta que coincide con el diseño." },
         { h: "Comprobar", p: "Reviso el resultado yo mismo. Nada se publica sin revisar." },
       ],
       example: "En FLIZpay, la IA rellenó una matriz de competidores con los parámetros que yo había fijado. Después recorrí las apps yo mismo, porque una matriz sin verificar es una opinión. Mostró que lo único que nadie más hacía, el cashback, era de lo que menos hablaba el producto. Reconstruimos el panel en torno a eso.",
@@ -630,9 +630,9 @@ const es: typeof en = {
       { text: " diseñador quien no lo ha entendido." },
     ] as Seg[],
     intro: "Soy Marco Ramos Steinfort, diseñador de producto UX/UI freelance en Madrid.",
-    lead: "Diseño productos digitales y los llevo hasta el código en funcionamiento, así que lo que diseño es lo que se lanza.",
+    lead: "Diseño productos digitales y los llevo hasta un código que funciona, así que lo que diseño es lo que se publica.",
     answerBlock:
-      "La IA escribe la mayor parte del código. Yo le doy las instrucciones, lo reviso y lo devuelvo hasta que coincide con el diseño. Trabajo reciente: el panel para comercios de FLIZpay y Urbiqo, una plataforma de alquiler que cofundé. Los productos nuevos empiezan con research. Los que ya están en marcha empiezan con una mirada honesta a lo que ya existe.",
+      "La IA escribe la mayor parte del código. Yo le doy las instrucciones, lo reviso y lo devuelvo hasta que coincide con el diseño. Trabajo reciente: el panel para comercios de FLIZpay y Urbiqo, una plataforma de alquiler que cofundé. Los productos nuevos empiezan con investigación. Los que ya están en marcha empiezan con una mirada honesta a lo que ya existe.",
     selectedWork: "Trabajo seleccionado",
     projects: "proyectos",
     approachNote: "La versión corta",

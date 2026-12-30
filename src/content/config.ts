@@ -22,7 +22,7 @@ const work = defineCollection({
        of every list (home, /work, next-case ring, sitemap, llms.txt, schema),
        carries noindex, nofollow and no hreflang alternates. Do NOT add it to
        robots.txt: a Disallow line would advertise the URL. To make a hidden
-       case public: set hidden to false and add its nl/ and es/ files. */
+       case public: set hidden to false in its en/, nl/ and es/ files. */
     hidden: z.boolean().default(false),
     /* optional extras, used by human-office first; other cases leave them out */
     clientLocation: z.string().optional(),  // shown after the client in the kicker

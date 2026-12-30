@@ -170,7 +170,13 @@ from GitHub Desktop; local sessions have no push credentials.
 - 30 December 2026: home lead and answer block and the services intro now say
   that AI writes most of the code under Marco's direction, in line with the
   FAQ and the Witty Wolf case (EN, NL and ES). New AI row on /services just
-  before the price (`services.ai` in `ui.ts`). Not committed, not pushed.
+  before the price (`services.ai` in `ui.ts`). Live since commit f5d91fa;
+  four Spanish phrases corrected afterwards.
+- 30 December 2026: Human Office case cut from about 3,750 to 1,400 words, now
+  in EN, NL and ES, still hidden in all three. Direct quotes from client
+  meetings removed. The positioning map is version 2
+  (`ho-positioning-map-v2-en.webp` and `-nl.webp`); ES uses the English one.
+  Going public now means `hidden: false` in all three files.
 
 ## Open items, as last recorded in the log
 Not all of these were re-checked on 8 December 2026; see the log section
