@@ -97,9 +97,11 @@ lines, one amber accent, mono voice.
   shows until the first click of the visit (sessionStorage `bells-rung`). With reduced
   motion the sound stays and the swing goes. One small bell in a 44px target
   below 640px, just left of centre so it clears the case-page back link.
-- Fireworks (`XmasFireworks.astro`, home hero only): five line bursts, 0.7s
-  apart, once per page visit, pure CSS, behind the text and the wolf. With
-  reduced motion two still bursts.
+- Fireworks (`XmasFireworks.astro`, home hero only): ten rockets on
+  a canvas, about ten seconds, once per page visit, behind the text and the
+  wolf: climb with a tail, flash, a sphere of sparks that sags and goes out,
+  a finale. Colours per theme and the running order sit at the top of
+  `src/scripts/fireworks.ts`. With reduced motion three still bursts.
 - Kings (`XmasKings.astro`, footer, every page): three figures walk in once
   beside the tree when the footer scrolls into view, then stand still;
   scaled down below 720px. Amber on crowns and gifts only.
@@ -179,6 +181,8 @@ from GitHub Desktop; local sessions have no push credentials.
   Going public now means `hidden: false` in all three files.
 - 30 December 2026: case order changed, FLIZpay first, then Witty Wolf
   (`order` in the front matter, EN, NL and ES).
+- 31 December 2026: New Year fireworks redone on canvas; Marco found the thin
+  CSS line bursts hard to spot and not recognisable as fireworks.
 
 ## Open items, as last recorded in the log
 Not all of these were re-checked on 8 December 2026; see the log section
